@@ -84,7 +84,7 @@ let width = innerWidth;
 addEventListener('resize', () => { if (data && innerWidth !== width) { width = innerWidth; draw(); } });
 document.fonts?.ready.then(() => data && draw());
 document.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { target = b.dataset.t; draw(); });
-fetch('data.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+fetch('data.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
   data = d;
   const day = new Date(d.day + 'T00:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
   $('day').textContent = `${day}, °C`;
