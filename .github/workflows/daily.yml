@@ -2,6 +2,7 @@ name: forecast tomorrow
 on:
   schedule:
     - cron: "30 12 * * *"   # 18:00 in India
+    - cron: "47 14 * * *"   # 20:17, in case GitHub skipped the first one. A saved forecast is never replaced.
   workflow_dispatch:
 permissions:
   contents: write
