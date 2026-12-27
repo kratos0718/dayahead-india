@@ -34,3 +34,10 @@ airports are not independent. The 80% range is judged by how often the measureme
 
 **What counts as success.** The interval for the gap to number 3 must exclude zero. If it doesn't, the README says
 so in the first paragraph.
+
+## The version I chose, on 2025 only
+
+Boosted trees, one linear model for all airports and one linear model per airport, averaged. I tried six versions on
+July to December 2025 (trees, trees with more inputs, each linear model, and two blends) on the nine airports
+collected by then, and this blend had the smallest error for both the high and the low. The range asks the trees for
+the 7% and 93% points instead of 10% and 90%, because the plain setting caught too few days in 2025.

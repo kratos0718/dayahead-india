@@ -59,7 +59,20 @@ def page_data(live: pd.DataFrame, day: str) -> dict:
         places.append({"id": station, **s,
                        **{t: {k: float(now.loc[t, k]) for k in KEEP} | {"models": dict(zip(said["model"], said[t]))}
                           for t in model.TARGETS}})
-    return {"day": day, "issued": live.loc[live["date"] == day, "issued"].iloc[0], "places": places, "record": record}
+    test = json.loads((model.DATA / "result_test.json").read_text())
+    return {"day": day, "issued": live.loc[live["date"] == day, "issued"].iloc[0], "live_since": live["date"].min(),
+            "verdict": verdict(test), "test": test, "places": places, "record": record}
+
+
+def verdict(test: dict) -> str:
+    """One sentence about the 2026 test. It has to work for a bad result too."""
+    error, (gain, low, high) = test["highest"]["error"], test["highest"]["gain_over_corrected"]
+    single = min(v for k, v in error.items() if k in collect.MODELS)
+    text = (f"For the day's high, Repu missed by {error['repu']:.2f}° on average. "
+            f"The best single weather model missed by {single:.2f}°. ")
+    if low > 0:
+        return text + f"Compared with the simple correction, it was {gain:.2f}° better (95% interval {low:.2f}° to {high:.2f}°)."
+    return text + "It was not clearly better than the simple correction."
 
 
 if __name__ == "__main__":

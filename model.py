@@ -13,10 +13,14 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from sklearn.ensemble import HistGradientBoostingRegressor
+from sklearn.linear_model import RidgeCV
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 DATA = Path(__file__).parent / "data"
 TARGETS = {"tmax": "highest", "tmin": "lowest"}
 WINDOW, MIN_DAYS = 30, 10
+RANGE = (0.07, 0.93)
 PERIODS = {"choose": ("2025-07-01", "2025-12-31"), "test": ("2026-01-01", "2026-12-26")}
 
 
@@ -58,16 +62,35 @@ def table(target: str) -> tuple[pd.DataFrame, list[str]]:
 
 
 def fit_predict(train: pd.DataFrame, new: pd.DataFrame, features: list[str]) -> pd.DataFrame:
-    """Middle forecast and an 80% range. The model learns what is left after the simple correction."""
+    """Middle forecast and an 80% range. Everything learns what is left after the simple correction."""
     train = train.dropna(subset=["observed"])
-    out = {}
-    for name, q in (("low", 0.1), ("forecast", 0.5), ("high", 0.9)):
+    y = train["observed"] - train["corrected"]
+
+    def trees(q: float) -> np.ndarray:
         gb = HistGradientBoostingRegressor(loss="quantile", quantile=q, learning_rate=0.05, max_iter=250,
                                            max_leaf_nodes=15, min_samples_leaf=60, l2_regularization=5.0,
                                            random_state=0)
-        gb.fit(train[features], train["observed"] - train["corrected"])
-        out[name] = new["corrected"] + gb.predict(new[features])
-    return pd.DataFrame(out, index=new.index)
+        return gb.fit(train[features], y).predict(new[features])
+
+    def straight(t: pd.DataFrame) -> pd.DataFrame:
+        """Each model after removing its own recent error, for the linear fits. A missing model counts as average."""
+        models = [c[:-4] for c in features if c.endswith("_gap")]
+        x = pd.DataFrame({m: t[m] + t[f"{m}_bias"] - t["corrected"] for m in models})
+        return x.join(t[["bias", "bias_week", "change", "spread", "season_sin", "season_cos"]]).fillna(0)
+
+    def line(rows: pd.Index, at: pd.Index) -> np.ndarray:
+        ridge = make_pipeline(StandardScaler(), RidgeCV(np.logspace(0, 4, 9)))
+        return ridge.fit(x_train.loc[rows], y[rows]).predict(x_new.loc[at])
+
+    x_train, x_new = straight(train), straight(new)
+    everywhere, own = line(train.index, new.index), pd.Series(0.0, index=new.index)
+    for station, rows in new.groupby("station"):
+        own[rows.index] = line(train.index[train["station"] == station], rows.index)
+    middle = (trees(0.5) + everywhere + own) / 3
+    # Trees make the range too narrow on new data, so they are asked for a wider one (picked on 2025).
+    low, high = trees(RANGE[0]), trees(RANGE[1])
+    out = pd.DataFrame({"low": np.minimum(low, middle), "forecast": middle, "high": np.maximum(high, middle)}, index=new.index)
+    return out.add(new["corrected"], axis=0)
 
 
 def walk_forward(target: str, start: str, end: str) -> tuple[pd.DataFrame, list[str]]:
