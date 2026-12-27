@@ -1,7 +1,8 @@
 # DayAhead India
 
 Tomorrow's highest and lowest temperature at 24 Indian airports, how wrong each forecast was, and an open benchmark for
-testing your own. **[See tomorrow's forecast](https://kratos0718.github.io/dayahead-india/)**
+testing your own. **[See tomorrow's forecast](https://kratos0718.github.io/dayahead-india/)** or read
+[how it was tested](https://www.abhinavbuilds.online/writing/correcting-weather-forecasts-india/).
 
 Big weather models often disagree about India. On 10 June 2026 the day-ahead forecasts for Visakhapatnam's high ran
 from 35.0 to 41.5 °C. DayAhead looks at eight of them, learns where each one tends to go wrong at each airport and season,
