@@ -10,7 +10,7 @@ and corrects for it.
 
 ## Did it work?
 
-I wrote the [rules of the test](PROTOCOL.md) and picked the model on 2025 data, then ran it once on 2026: 24 airports,
+I wrote the [rules of the test](PROTOCOL.md) and picked the model on 2025 data, then ran it on 2026 (the first run, before any repairs): 24 airports,
 about 8,300 forecasts of the high and as many of the low. Average miss in °C:
 
 | | High | Low |
@@ -39,7 +39,7 @@ the first run, as the rules promised.
 ## Two and three days ahead
 
 Later I asked whether the same model still helps further ahead. The [rules](PROTOCOL.md#two-and-three-days-ahead-rules-written-before-collecting-any-of-it)
-were published before I collected the data, and nothing in the model was changed. Average miss in 2026, in °C:
+were published before I collected the data. The model's settings were not changed, but a training-date bug was fixed while writing this test (see below). Average miss in 2026, in °C:
 
 | Forecast made | High: DayAhead | Simple correction | Best single model | Low: DayAhead | Simple correction | Best single model |
 |---|---|---|---|---|---|---|
@@ -62,8 +62,9 @@ That is fixed. It moved the averages by 0.001 °C.
 
 ## The live record
 
-A test on past data can always hide a mistake. So every evening GitHub runs `daily.py`, which adds forecasts for the
-next three days to [`data/live.csv`](data/live.csv) before those days start. A forecast is never changed after it is made (there is
+A test on past data can always hide a mistake. So GitHub is set to run `daily.py` every evening, which adds forecasts for the
+next three days to [`data/live.csv`](data/live.csv) before those days start. No scheduled run had appeared when this was written.
+The first live rows, for 28 to 30 December, were committed by the author, not by the scheduled run. A forecast is never changed after it is made (there is
 a test for that), and the commit shows when it was published. The page scores it once the airports have reported.
 
 ## Beat it
@@ -119,8 +120,14 @@ python daily.py           # forecast the next three days
 - Airports report whole degrees, so even a perfect forecast would miss by about a quarter of a degree.
 - The weather models give one value for a grid square several kilometres wide. Part of their error is the difference between that square
   and the runway, which is exactly the part that is easy to correct.
-- In the test, the forecast for 18:00 to midnight could use model runs from up to a few hours after the evening
+- In the test, the forecast for 18:00 to midnight could use model runs from up to six hours after the evening
   forecast is made. The high is almost never in those hours. The low sometimes is.
+- The typing-mistake rule checks a reading only when there are readings within three hours on both sides. One clear case
+  in the 2026 test got through: Kolkata's airport reported a low of 7 °C on 13 July, between 27 and 26 °C days, when the models
+  said about 27. It moves the one-day low's average error by about 0.002 °C, and the figures above were not re-run for it.
+- The same rule can look at the next day's early readings (00:00 to 02:59) when it checks a reading in the last three hours of a day. Those
+  readings are known by the evening before a forecast is made, so nothing is from the future, but this departs from
+  [PROTOCOL.md](PROTOCOL.md), which says the day before is off limits. The effect is expected to be negligible; it was not measured.
 - Temperature only, up to three days ahead. For warnings, follow the [India Meteorological Department](https://mausam.imd.gov.in/).
 
 The [data](data/README.md) is free to use: about 578,000 forecasts matched with what the airports measured. Forecast data

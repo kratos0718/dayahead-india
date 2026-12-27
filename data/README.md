@@ -1,7 +1,7 @@
 # The data
 
 What eight weather models said one, two and three days ahead, and what 24 Indian airports then measured. February 2024 to now, one row
-per airport and day, updated every evening.
+per airport and day, updated each evening by the daily run (see the main README for how far that has been checked).
 
 | File | Rows | Columns |
 |---|---|---|

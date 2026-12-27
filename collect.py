@@ -2,8 +2,9 @@
 
     python collect.py 2024-02-01 2026-12-26      # fills data/forecasts*.csv and data/observed.csv
 
-Forecasts: Open-Meteo Previous Runs API. "previous_day2" is what a model said 48 hours before each hour, so
-nothing here was known only afterwards. Measurements: airport weather reports (METAR) from the Iowa
+Forecasts: Open-Meteo Previous Runs API. "previous_day2" is what a model said 48 hours before each hour. For the last
+hours of a day, the model run used can be initialised up to six hours after the forecast is made (see the README).
+Measurements: airport weather reports (METAR) from the Iowa
 Environmental Mesonet. Airports report whole degrees, usually every 30 minutes.
 Days are Indian days (midnight to midnight, UTC+5:30).
 """
