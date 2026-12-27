@@ -41,3 +41,25 @@ Boosted trees, one linear model for all airports and one linear model per airpor
 July to December 2025 (trees, trees with more inputs, each linear model, and two blends) on the nine airports
 collected by then, and this blend had the smallest error for both the high and the low. The range asks the trees for
 the 7% and 93% points instead of 10% and 90%, because the plain setting caught too few days in 2025.
+
+# Two and three days ahead: rules written before collecting any of it
+
+**Question.** Does the same model still help two and three days ahead?
+
+**What the forecast may use.** The forecast made on the evening of day D-2 for day D may use what the weather models
+said 48 hours before each hour of day D, and measurements up to day D-3. Three days ahead, that is 72 hours and
+day D-4. Everything else is as above.
+
+**The model.** Exactly the version chosen for one day ahead, with the same settings and the same 80% range. I choose
+nothing new. If I want to change something after seeing the result, that needs a new test on days that haven't happened yet.
+
+**Test.** January to 26 December 2026, run once, refitted every month, on the repaired measurements. The comparison to
+beat is the same: the average of the models minus its error over the last 30 usable days, at the same distance.
+
+**Success.** Judged separately for two and three days and for the high and the low. An interval that includes zero is
+reported as "not clearly better".
+
+**Hot days.** One day ahead, I already know of a hot day it missed badly. So for one, two and three days ahead I also
+report the days when the comparison forecast says 40 °C or more: the average miss, and whether forecasts run too cool. The
+days are picked by the forecast, not by what was measured, because picking days that turned out hot would make every
+forecast look too cool.
