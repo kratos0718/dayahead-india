@@ -216,13 +216,13 @@
       "average": 28.34,
       "models": {
        "cma_grapes_global": 27.5,
-       "ecmwf_ifs025": 28.5,
+       "ecmwf_ifs025": 28.7,
        "gem_seamless": 28.4,
        "gfs_seamless": 29.6,
        "icon_seamless": 27.0,
        "jma_seamless": 27.4,
        "meteofrance_seamless": 30.0,
-       "ukmo_seamless": 28.3
+       "ukmo_seamless": 28.4
       },
       "test": {
        "dayahead": 0.84,
@@ -270,7 +270,7 @@
        "gem_seamless": 32.3,
        "gfs_seamless": 31.0,
        "icon_seamless": 31.2,
-       "jma_seamless": 29.6,
+       "jma_seamless": 28.7,
        "meteofrance_seamless": 31.1,
        "ukmo_seamless": 29.7
       },
@@ -292,7 +292,7 @@
        "gem_seamless": 18.9,
        "gfs_seamless": 18.2,
        "icon_seamless": 20.4,
-       "jma_seamless": 23.0,
+       "jma_seamless": 23.1,
        "meteofrance_seamless": 20.9,
        "ukmo_seamless": 20.9
       },
@@ -316,13 +316,13 @@
       "average": 27.56,
       "models": {
        "cma_grapes_global": 26.4,
-       "ecmwf_ifs025": 26.8,
+       "ecmwf_ifs025": 27.0,
        "gem_seamless": 28.6,
        "gfs_seamless": 28.7,
        "icon_seamless": 27.5,
        "jma_seamless": 27.0,
        "meteofrance_seamless": 27.0,
-       "ukmo_seamless": 28.3
+       "ukmo_seamless": 28.6
       },
       "test": {
        "dayahead": 0.71,
@@ -366,13 +366,13 @@
       "average": 29.28,
       "models": {
        "cma_grapes_global": 29.1,
-       "ecmwf_ifs025": 30.0,
+       "ecmwf_ifs025": 30.3,
        "gem_seamless": 29.1,
        "gfs_seamless": 29.8,
        "icon_seamless": 29.2,
-       "jma_seamless": 28.2,
+       "jma_seamless": 28.7,
        "meteofrance_seamless": 29.8,
-       "ukmo_seamless": 29.6
+       "ukmo_seamless": 28.7
       },
       "test": {
        "dayahead": 0.69,
@@ -392,7 +392,7 @@
        "gem_seamless": 22.8,
        "gfs_seamless": 21.9,
        "icon_seamless": 22.9,
-       "jma_seamless": 25.1,
+       "jma_seamless": 25.0,
        "meteofrance_seamless": 24.5,
        "ukmo_seamless": 24.1
       },
@@ -416,11 +416,11 @@
       "average": 28.36,
       "models": {
        "cma_grapes_global": 25.9,
-       "ecmwf_ifs025": 27.2,
+       "ecmwf_ifs025": 26.9,
        "gem_seamless": 29.0,
        "gfs_seamless": 28.6,
        "icon_seamless": 30.2,
-       "jma_seamless": 27.9,
+       "jma_seamless": 27.5,
        "meteofrance_seamless": 28.5,
        "ukmo_seamless": 29.6
       },
@@ -466,13 +466,13 @@
       "average": 28.1,
       "models": {
        "cma_grapes_global": 26.8,
-       "ecmwf_ifs025": 30.2,
+       "ecmwf_ifs025": 30.4,
        "gem_seamless": 28.1,
        "gfs_seamless": 29.5,
        "icon_seamless": 27.5,
-       "jma_seamless": 28.1,
-       "meteofrance_seamless": 24.4,
-       "ukmo_seamless": 30.1
+       "jma_seamless": 28.2,
+       "meteofrance_seamless": 24.5,
+       "ukmo_seamless": 30.2
       },
       "test": {
        "dayahead": 0.61,
@@ -516,13 +516,13 @@
       "average": 19.15,
       "models": {
        "cma_grapes_global": 18.6,
-       "ecmwf_ifs025": 20.0,
+       "ecmwf_ifs025": 19.5,
        "gem_seamless": 16.2,
        "gfs_seamless": 23.2,
        "icon_seamless": 17.7,
-       "jma_seamless": 20.9,
+       "jma_seamless": 21.2,
        "meteofrance_seamless": 17.1,
-       "ukmo_seamless": 18.9
+       "ukmo_seamless": 19.1
       },
       "test": {
        "dayahead": 0.89,
@@ -538,7 +538,7 @@
       "average": 14.5,
       "models": {
        "cma_grapes_global": 12.9,
-       "ecmwf_ifs025": 13.7,
+       "ecmwf_ifs025": 12.6,
        "gem_seamless": 11.3,
        "gfs_seamless": 18.1,
        "icon_seamless": 14.4,
@@ -566,13 +566,13 @@
       "average": 26.31,
       "models": {
        "cma_grapes_global": 25.8,
-       "ecmwf_ifs025": 26.4,
+       "ecmwf_ifs025": 26.8,
        "gem_seamless": 27.4,
        "gfs_seamless": 29.9,
        "icon_seamless": 27.4,
-       "jma_seamless": 22.5,
+       "jma_seamless": 23.3,
        "meteofrance_seamless": 27.6,
-       "ukmo_seamless": 24.8
+       "ukmo_seamless": 25.0
       },
       "test": {
        "dayahead": 0.81,
@@ -616,13 +616,13 @@
       "average": 25.71,
       "models": {
        "cma_grapes_global": 25.2,
-       "ecmwf_ifs025": 25.1,
+       "ecmwf_ifs025": 25.3,
        "gem_seamless": 26.6,
        "gfs_seamless": 27.1,
        "icon_seamless": 25.2,
-       "jma_seamless": 25.0,
+       "jma_seamless": 25.4,
        "meteofrance_seamless": 26.2,
-       "ukmo_seamless": 25.8
+       "ukmo_seamless": 26.0
       },
       "test": {
        "dayahead": 0.72,
@@ -666,13 +666,13 @@
       "average": 20.5,
       "models": {
        "cma_grapes_global": 21.3,
-       "ecmwf_ifs025": 21.2,
+       "ecmwf_ifs025": 21.8,
        "gem_seamless": 18.8,
        "gfs_seamless": 23.4,
        "icon_seamless": 18.3,
-       "jma_seamless": 22.5,
+       "jma_seamless": 22.8,
        "meteofrance_seamless": 18.4,
-       "ukmo_seamless": 20.1
+       "ukmo_seamless": 18.3
       },
       "test": {
        "dayahead": 0.78,
@@ -688,7 +688,7 @@
       "average": 13.78,
       "models": {
        "cma_grapes_global": 14.5,
-       "ecmwf_ifs025": 13.6,
+       "ecmwf_ifs025": 13.0,
        "gem_seamless": 10.1,
        "gfs_seamless": 15.1,
        "icon_seamless": 14.2,
@@ -716,13 +716,13 @@
       "average": 24.2,
       "models": {
        "cma_grapes_global": 25.4,
-       "ecmwf_ifs025": 23.7,
+       "ecmwf_ifs025": 23.6,
        "gem_seamless": 23.3,
        "gfs_seamless": 27.9,
        "icon_seamless": 23.4,
-       "jma_seamless": 24.7,
+       "jma_seamless": 24.6,
        "meteofrance_seamless": 22.8,
-       "ukmo_seamless": 23.5
+       "ukmo_seamless": 23.1
       },
       "test": {
        "dayahead": 0.92,
@@ -766,13 +766,13 @@
       "average": 24.41,
       "models": {
        "cma_grapes_global": 23.7,
-       "ecmwf_ifs025": 23.4,
+       "ecmwf_ifs025": 22.8,
        "gem_seamless": 23.1,
        "gfs_seamless": 28.5,
        "icon_seamless": 23.8,
-       "jma_seamless": 25.7,
+       "jma_seamless": 26.0,
        "meteofrance_seamless": 24.2,
-       "ukmo_seamless": 21.7
+       "ukmo_seamless": 22.0
       },
       "test": {
        "dayahead": 0.92,
@@ -788,12 +788,12 @@
       "average": 16.7,
       "models": {
        "cma_grapes_global": 18.1,
-       "ecmwf_ifs025": 15.8,
+       "ecmwf_ifs025": 15.5,
        "gem_seamless": 13.0,
        "gfs_seamless": 19.3,
        "icon_seamless": 16.8,
-       "jma_seamless": 16.2,
-       "meteofrance_seamless": 17.1,
+       "jma_seamless": 16.9,
+       "meteofrance_seamless": 17.3,
        "ukmo_seamless": 17.5
       },
       "test": {
@@ -816,13 +816,13 @@
       "average": 27.65,
       "models": {
        "cma_grapes_global": 28.1,
-       "ecmwf_ifs025": 27.7,
+       "ecmwf_ifs025": 28.7,
        "gem_seamless": 29.3,
        "gfs_seamless": 27.8,
        "icon_seamless": 27.9,
-       "jma_seamless": 27.7,
+       "jma_seamless": 27.9,
        "meteofrance_seamless": 27.1,
-       "ukmo_seamless": 27.2
+       "ukmo_seamless": 28.3
       },
       "test": {
        "dayahead": 0.66,
@@ -866,13 +866,13 @@
       "average": 26.61,
       "models": {
        "cma_grapes_global": 27.4,
-       "ecmwf_ifs025": 25.6,
+       "ecmwf_ifs025": 25.5,
        "gem_seamless": 27.6,
        "gfs_seamless": 28.5,
        "icon_seamless": 26.1,
-       "jma_seamless": 24.9,
+       "jma_seamless": 25.4,
        "meteofrance_seamless": 26.4,
-       "ukmo_seamless": 27.1
+       "ukmo_seamless": 26.6
       },
       "test": {
        "dayahead": 0.78,
@@ -916,13 +916,13 @@
       "average": 27.61,
       "models": {
        "cma_grapes_global": 27.0,
-       "ecmwf_ifs025": 27.4,
+       "ecmwf_ifs025": 28.1,
        "gem_seamless": 30.2,
        "gfs_seamless": 29.4,
        "icon_seamless": 28.6,
-       "jma_seamless": 25.6,
+       "jma_seamless": 25.8,
        "meteofrance_seamless": 27.4,
-       "ukmo_seamless": 25.3
+       "ukmo_seamless": 25.6
       },
       "test": {
        "dayahead": 0.87,
@@ -966,13 +966,13 @@
       "average": 24.46,
       "models": {
        "cma_grapes_global": 24.8,
-       "ecmwf_ifs025": 25.2,
+       "ecmwf_ifs025": 25.3,
        "gem_seamless": 21.9,
        "gfs_seamless": 26.9,
        "icon_seamless": 23.1,
-       "jma_seamless": 24.7,
+       "jma_seamless": 24.8,
        "meteofrance_seamless": 25.2,
-       "ukmo_seamless": 23.7
+       "ukmo_seamless": 23.1
       },
       "test": {
        "dayahead": 0.9,
@@ -1016,13 +1016,13 @@
       "average": 33.89,
       "models": {
        "cma_grapes_global": 34.0,
-       "ecmwf_ifs025": 35.1,
+       "ecmwf_ifs025": 34.6,
        "gem_seamless": 34.0,
        "gfs_seamless": 34.7,
        "icon_seamless": 35.7,
-       "jma_seamless": 30.8,
+       "jma_seamless": 30.6,
        "meteofrance_seamless": 33.5,
-       "ukmo_seamless": 33.1
+       "ukmo_seamless": 33.2
       },
       "test": {
        "dayahead": 0.77,
@@ -1066,13 +1066,13 @@
       "average": 33.01,
       "models": {
        "cma_grapes_global": 33.4,
-       "ecmwf_ifs025": 33.6,
+       "ecmwf_ifs025": 33.4,
        "gem_seamless": 29.9,
        "gfs_seamless": 33.8,
        "icon_seamless": 32.8,
-       "jma_seamless": 30.7,
+       "jma_seamless": 30.5,
        "meteofrance_seamless": 35.3,
-       "ukmo_seamless": 33.7
+       "ukmo_seamless": 33.9
       },
       "test": {
        "dayahead": 0.62,
@@ -1116,13 +1116,13 @@
       "average": 16.4,
       "models": {
        "cma_grapes_global": 16.3,
-       "ecmwf_ifs025": 15.6,
+       "ecmwf_ifs025": 16.0,
        "gem_seamless": 15.7,
        "gfs_seamless": 18.7,
        "icon_seamless": 15.9,
-       "jma_seamless": 17.7,
+       "jma_seamless": 17.8,
        "meteofrance_seamless": 15.6,
-       "ukmo_seamless": 15.4
+       "ukmo_seamless": 16.5
       },
       "test": {
        "dayahead": 1.1,
@@ -1138,11 +1138,11 @@
       "average": 7.79,
       "models": {
        "cma_grapes_global": 7.5,
-       "ecmwf_ifs025": 6.4,
+       "ecmwf_ifs025": 6.3,
        "gem_seamless": 3.7,
        "gfs_seamless": 9.5,
        "icon_seamless": 7.9,
-       "jma_seamless": 12.0,
+       "jma_seamless": 12.2,
        "meteofrance_seamless": 6.3,
        "ukmo_seamless": 8.6
       },
@@ -1166,13 +1166,13 @@
       "average": 31.96,
       "models": {
        "cma_grapes_global": 31.1,
-       "ecmwf_ifs025": 31.3,
+       "ecmwf_ifs025": 30.4,
        "gem_seamless": 32.4,
        "gfs_seamless": 32.4,
        "icon_seamless": 30.4,
-       "jma_seamless": 29.2,
+       "jma_seamless": 29.3,
        "meteofrance_seamless": 32.8,
-       "ukmo_seamless": 33.9
+       "ukmo_seamless": 32.9
       },
       "test": {
        "dayahead": 0.75,
@@ -1216,13 +1216,13 @@
       "average": 25.31,
       "models": {
        "cma_grapes_global": 26.1,
-       "ecmwf_ifs025": 24.1,
+       "ecmwf_ifs025": 22.9,
        "gem_seamless": 25.5,
        "gfs_seamless": 26.6,
        "icon_seamless": 22.5,
-       "jma_seamless": 25.5,
+       "jma_seamless": 25.6,
        "meteofrance_seamless": 25.6,
-       "ukmo_seamless": 25.5
+       "ukmo_seamless": 24.8
       },
       "test": {
        "dayahead": 0.74,
@@ -1266,13 +1266,13 @@
       "average": 25.34,
       "models": {
        "cma_grapes_global": 27.1,
-       "ecmwf_ifs025": 25.3,
+       "ecmwf_ifs025": 25.0,
        "gem_seamless": 25.5,
        "gfs_seamless": 29.0,
        "icon_seamless": 24.6,
-       "jma_seamless": 25.1,
+       "jma_seamless": 25.6,
        "meteofrance_seamless": 25.3,
-       "ukmo_seamless": 24.0
+       "ukmo_seamless": 24.5
       },
       "test": {
        "dayahead": 1.01,
@@ -1292,7 +1292,7 @@
        "gem_seamless": 13.4,
        "gfs_seamless": 16.3,
        "icon_seamless": 15.7,
-       "jma_seamless": 18.0,
+       "jma_seamless": 18.4,
        "meteofrance_seamless": 16.2,
        "ukmo_seamless": 15.3
       },
@@ -1320,9 +1320,9 @@
        "gem_seamless": 28.1,
        "gfs_seamless": 27.4,
        "icon_seamless": 26.4,
-       "jma_seamless": 26.7,
+       "jma_seamless": 26.6,
        "meteofrance_seamless": 28.4,
-       "ukmo_seamless": 27.9
+       "ukmo_seamless": 27.8
       },
       "test": {
        "dayahead": 0.74,
@@ -1342,7 +1342,7 @@
        "gem_seamless": 15.1,
        "gfs_seamless": 16.5,
        "icon_seamless": 16.3,
-       "jma_seamless": 16.3,
+       "jma_seamless": 16.4,
        "meteofrance_seamless": 17.7,
        "ukmo_seamless": 16.1
       },
@@ -1366,13 +1366,13 @@
       "average": 30.7,
       "models": {
        "cma_grapes_global": 29.6,
-       "ecmwf_ifs025": 30.2,
+       "ecmwf_ifs025": 29.6,
        "gem_seamless": 30.8,
        "gfs_seamless": 30.1,
        "icon_seamless": 31.7,
-       "jma_seamless": 30.0,
+       "jma_seamless": 29.7,
        "meteofrance_seamless": 31.6,
-       "ukmo_seamless": 31.8
+       "ukmo_seamless": 31.6
       },
       "test": {
        "dayahead": 0.72,
@@ -1422,11 +1422,11 @@
       "average": 28.95,
       "models": {
        "cma_grapes_global": 27.9,
-       "ecmwf_ifs025": 29.2,
+       "ecmwf_ifs025": 29.3,
        "gem_seamless": 29.1,
        "gfs_seamless": 30.0,
        "icon_seamless": 28.7,
-       "jma_seamless": 27.5,
+       "jma_seamless": 28.1,
        "meteofrance_seamless": 31.0,
        "ukmo_seamless": 28.2
       },
@@ -1448,7 +1448,7 @@
        "gem_seamless": 22.9,
        "gfs_seamless": 20.5,
        "icon_seamless": 24.1,
-       "jma_seamless": 24.3,
+       "jma_seamless": 24.2,
        "meteofrance_seamless": 23.1,
        "ukmo_seamless": 21.9
       },
@@ -1472,11 +1472,11 @@
       "average": 30.4,
       "models": {
        "cma_grapes_global": 29.3,
-       "ecmwf_ifs025": 29.7,
+       "ecmwf_ifs025": 29.9,
        "gem_seamless": 30.3,
        "gfs_seamless": 31.2,
        "icon_seamless": 31.1,
-       "jma_seamless": 30.0,
+       "jma_seamless": 29.8,
        "meteofrance_seamless": 32.0,
        "ukmo_seamless": 29.6
       },
@@ -1522,11 +1522,11 @@
       "average": 28.56,
       "models": {
        "cma_grapes_global": 27.0,
-       "ecmwf_ifs025": 27.9,
+       "ecmwf_ifs025": 28.3,
        "gem_seamless": 30.4,
        "gfs_seamless": 30.4,
        "icon_seamless": 28.8,
-       "jma_seamless": 26.8,
+       "jma_seamless": 26.1,
        "meteofrance_seamless": 28.4,
        "ukmo_seamless": 28.8
       },
@@ -1572,11 +1572,11 @@
       "average": 29.12,
       "models": {
        "cma_grapes_global": 27.8,
-       "ecmwf_ifs025": 28.0,
+       "ecmwf_ifs025": 28.5,
        "gem_seamless": 29.6,
        "gfs_seamless": 30.6,
        "icon_seamless": 29.0,
-       "jma_seamless": 29.8,
+       "jma_seamless": 29.5,
        "meteofrance_seamless": 29.8,
        "ukmo_seamless": 28.4
       },
@@ -1594,7 +1594,7 @@
       "average": 24.74,
       "models": {
        "cma_grapes_global": 24.2,
-       "ecmwf_ifs025": 24.5,
+       "ecmwf_ifs025": 24.0,
        "gem_seamless": 25.1,
        "gfs_seamless": 23.7,
        "icon_seamless": 25.0,
@@ -1622,11 +1622,11 @@
       "average": 28.45,
       "models": {
        "cma_grapes_global": 25.8,
-       "ecmwf_ifs025": 27.8,
+       "ecmwf_ifs025": 28.1,
        "gem_seamless": 29.9,
        "gfs_seamless": 29.6,
        "icon_seamless": 29.9,
-       "jma_seamless": 27.1,
+       "jma_seamless": 26.3,
        "meteofrance_seamless": 28.7,
        "ukmo_seamless": 28.8
       },
@@ -1672,12 +1672,12 @@
       "average": 29.12,
       "models": {
        "cma_grapes_global": 26.7,
-       "ecmwf_ifs025": 31.6,
+       "ecmwf_ifs025": 31.9,
        "gem_seamless": 29.7,
        "gfs_seamless": 30.7,
        "icon_seamless": 28.4,
-       "jma_seamless": 29.1,
-       "meteofrance_seamless": 25.4,
+       "jma_seamless": 29.3,
+       "meteofrance_seamless": 25.6,
        "ukmo_seamless": 31.4
       },
       "test": {
@@ -1694,7 +1694,7 @@
       "average": 20.38,
       "models": {
        "cma_grapes_global": 18.1,
-       "ecmwf_ifs025": 20.5,
+       "ecmwf_ifs025": 20.4,
        "gem_seamless": 18.3,
        "gfs_seamless": 23.0,
        "icon_seamless": 18.7,
@@ -1722,11 +1722,11 @@
       "average": 18.01,
       "models": {
        "cma_grapes_global": 18.5,
-       "ecmwf_ifs025": 17.4,
+       "ecmwf_ifs025": 17.0,
        "gem_seamless": 14.0,
        "gfs_seamless": 21.9,
        "icon_seamless": 17.1,
-       "jma_seamless": 20.0,
+       "jma_seamless": 20.4,
        "meteofrance_seamless": 16.4,
        "ukmo_seamless": 18.8
       },
@@ -1744,12 +1744,12 @@
       "average": 10.29,
       "models": {
        "cma_grapes_global": 10.6,
-       "ecmwf_ifs025": 8.0,
+       "ecmwf_ifs025": 7.7,
        "gem_seamless": 5.8,
        "gfs_seamless": 15.1,
        "icon_seamless": 9.2,
-       "jma_seamless": 13.8,
-       "meteofrance_seamless": 8.4,
+       "jma_seamless": 14.2,
+       "meteofrance_seamless": 9.0,
        "ukmo_seamless": 11.4
       },
       "test": {
@@ -1772,11 +1772,11 @@
       "average": 27.61,
       "models": {
        "cma_grapes_global": 26.5,
-       "ecmwf_ifs025": 26.9,
+       "ecmwf_ifs025": 27.3,
        "gem_seamless": 28.7,
        "gfs_seamless": 30.7,
        "icon_seamless": 28.8,
-       "jma_seamless": 24.5,
+       "jma_seamless": 25.0,
        "meteofrance_seamless": 29.3,
        "ukmo_seamless": 25.5
       },
@@ -1798,7 +1798,7 @@
        "gem_seamless": 14.5,
        "gfs_seamless": 19.4,
        "icon_seamless": 18.3,
-       "jma_seamless": 15.5,
+       "jma_seamless": 15.4,
        "meteofrance_seamless": 18.0,
        "ukmo_seamless": 16.9
       },
@@ -1822,11 +1822,11 @@
       "average": 27.02,
       "models": {
        "cma_grapes_global": 25.3,
-       "ecmwf_ifs025": 26.7,
+       "ecmwf_ifs025": 26.8,
        "gem_seamless": 27.8,
        "gfs_seamless": 28.9,
        "icon_seamless": 26.1,
-       "jma_seamless": 26.8,
+       "jma_seamless": 27.2,
        "meteofrance_seamless": 26.9,
        "ukmo_seamless": 27.7
       },
@@ -1872,11 +1872,11 @@
       "average": 19.73,
       "models": {
        "cma_grapes_global": 20.9,
-       "ecmwf_ifs025": 19.0,
+       "ecmwf_ifs025": 18.8,
        "gem_seamless": 17.4,
        "gfs_seamless": 22.2,
        "icon_seamless": 18.8,
-       "jma_seamless": 20.6,
+       "jma_seamless": 21.3,
        "meteofrance_seamless": 19.5,
        "ukmo_seamless": 19.4
       },
@@ -1894,12 +1894,12 @@
       "average": 10.1,
       "models": {
        "cma_grapes_global": 12.1,
-       "ecmwf_ifs025": 7.9,
+       "ecmwf_ifs025": 8.8,
        "gem_seamless": 6.3,
        "gfs_seamless": 12.7,
        "icon_seamless": 8.5,
        "jma_seamless": 12.7,
-       "meteofrance_seamless": 9.8,
+       "meteofrance_seamless": 10.2,
        "ukmo_seamless": 10.8
       },
       "test": {
@@ -1922,11 +1922,11 @@
       "average": 22.82,
       "models": {
        "cma_grapes_global": 22.7,
-       "ecmwf_ifs025": 19.7,
+       "ecmwf_ifs025": 21.7,
        "gem_seamless": 22.3,
        "gfs_seamless": 26.4,
        "icon_seamless": 22.9,
-       "jma_seamless": 24.2,
+       "jma_seamless": 25.0,
        "meteofrance_seamless": 22.5,
        "ukmo_seamless": 21.9
       },
@@ -1949,7 +1949,7 @@
        "gfs_seamless": 18.9,
        "icon_seamless": 15.8,
        "jma_seamless": 13.8,
-       "meteofrance_seamless": 15.3,
+       "meteofrance_seamless": 15.4,
        "ukmo_seamless": 14.5
       },
       "test": {
@@ -1972,11 +1972,11 @@
       "average": 25.75,
       "models": {
        "cma_grapes_global": 25.5,
-       "ecmwf_ifs025": 25.2,
+       "ecmwf_ifs025": 24.8,
        "gem_seamless": 24.9,
        "gfs_seamless": 29.6,
        "icon_seamless": 25.8,
-       "jma_seamless": 25.9,
+       "jma_seamless": 27.9,
        "meteofrance_seamless": 26.4,
        "ukmo_seamless": 22.7
       },
@@ -1998,7 +1998,7 @@
        "gem_seamless": 11.1,
        "gfs_seamless": 20.4,
        "icon_seamless": 15.3,
-       "jma_seamless": 15.6,
+       "jma_seamless": 15.5,
        "meteofrance_seamless": 16.6,
        "ukmo_seamless": 16.5
       },
@@ -2022,11 +2022,11 @@
       "average": 29.65,
       "models": {
        "cma_grapes_global": 29.7,
-       "ecmwf_ifs025": 28.9,
+       "ecmwf_ifs025": 29.7,
        "gem_seamless": 30.5,
        "gfs_seamless": 30.8,
        "icon_seamless": 29.6,
-       "jma_seamless": 29.9,
+       "jma_seamless": 30.0,
        "meteofrance_seamless": 28.8,
        "ukmo_seamless": 29.0
       },
@@ -2072,11 +2072,11 @@
       "average": 25.52,
       "models": {
        "cma_grapes_global": 27.0,
-       "ecmwf_ifs025": 24.2,
+       "ecmwf_ifs025": 24.0,
        "gem_seamless": 24.4,
        "gfs_seamless": 29.2,
        "icon_seamless": 24.4,
-       "jma_seamless": 25.5,
+       "jma_seamless": 26.2,
        "meteofrance_seamless": 25.9,
        "ukmo_seamless": 23.6
       },
@@ -2122,11 +2122,11 @@
       "average": 29.06,
       "models": {
        "cma_grapes_global": 28.8,
-       "ecmwf_ifs025": 29.0,
+       "ecmwf_ifs025": 28.9,
        "gem_seamless": 30.9,
        "gfs_seamless": 30.9,
        "icon_seamless": 30.3,
-       "jma_seamless": 26.3,
+       "jma_seamless": 27.4,
        "meteofrance_seamless": 29.3,
        "ukmo_seamless": 27.0
       },
@@ -2176,7 +2176,7 @@
        "gem_seamless": 23.1,
        "gfs_seamless": 27.8,
        "icon_seamless": 23.3,
-       "jma_seamless": 25.1,
+       "jma_seamless": 24.9,
        "meteofrance_seamless": 26.2,
        "ukmo_seamless": 23.9
       },
@@ -2222,7 +2222,7 @@
       "average": 34.54,
       "models": {
        "cma_grapes_global": 34.8,
-       "ecmwf_ifs025": 35.8,
+       "ecmwf_ifs025": 35.1,
        "gem_seamless": 35.2,
        "gfs_seamless": 35.2,
        "icon_seamless": 35.9,
@@ -2272,7 +2272,7 @@
       "average": 32.75,
       "models": {
        "cma_grapes_global": 31.7,
-       "ecmwf_ifs025": 33.5,
+       "ecmwf_ifs025": 33.4,
        "gem_seamless": 30.9,
        "gfs_seamless": 33.5,
        "icon_seamless": 33.5,
@@ -2294,7 +2294,7 @@
       "average": 24.34,
       "models": {
        "cma_grapes_global": 23.4,
-       "ecmwf_ifs025": 24.5,
+       "ecmwf_ifs025": 24.7,
        "gem_seamless": 24.8,
        "gfs_seamless": 22.9,
        "icon_seamless": 25.5,
@@ -2322,11 +2322,11 @@
       "average": 15.08,
       "models": {
        "cma_grapes_global": 15.7,
-       "ecmwf_ifs025": 14.4,
+       "ecmwf_ifs025": 14.5,
        "gem_seamless": 14.2,
        "gfs_seamless": 17.1,
        "icon_seamless": 14.4,
-       "jma_seamless": 15.8,
+       "jma_seamless": 15.9,
        "meteofrance_seamless": 14.1,
        "ukmo_seamless": 14.9
       },
@@ -2348,7 +2348,7 @@
        "gem_seamless": 1.1,
        "gfs_seamless": 7.0,
        "icon_seamless": 5.0,
-       "jma_seamless": 8.8,
+       "jma_seamless": 8.7,
        "meteofrance_seamless": 4.5,
        "ukmo_seamless": 6.2
       },
@@ -2372,11 +2372,11 @@
       "average": 31.89,
       "models": {
        "cma_grapes_global": 31.7,
-       "ecmwf_ifs025": 30.6,
+       "ecmwf_ifs025": 32.1,
        "gem_seamless": 32.3,
        "gfs_seamless": 32.6,
        "icon_seamless": 32.3,
-       "jma_seamless": 30.0,
+       "jma_seamless": 29.9,
        "meteofrance_seamless": 33.5,
        "ukmo_seamless": 32.1
       },
@@ -2394,7 +2394,7 @@
       "average": 23.81,
       "models": {
        "cma_grapes_global": 23.0,
-       "ecmwf_ifs025": 23.1,
+       "ecmwf_ifs025": 23.6,
        "gem_seamless": 22.7,
        "gfs_seamless": 22.6,
        "icon_seamless": 24.5,
@@ -2422,11 +2422,11 @@
       "average": 25.89,
       "models": {
        "cma_grapes_global": 26.8,
-       "ecmwf_ifs025": 25.4,
+       "ecmwf_ifs025": 24.8,
        "gem_seamless": 26.5,
        "gfs_seamless": 26.9,
        "icon_seamless": 25.5,
-       "jma_seamless": 24.5,
+       "jma_seamless": 25.5,
        "meteofrance_seamless": 27.2,
        "ukmo_seamless": 24.3
       },
@@ -2444,7 +2444,7 @@
       "average": 15.61,
       "models": {
        "cma_grapes_global": 15.1,
-       "ecmwf_ifs025": 16.4,
+       "ecmwf_ifs025": 15.6,
        "gem_seamless": 14.9,
        "gfs_seamless": 18.4,
        "icon_seamless": 14.5,
@@ -2472,11 +2472,11 @@
       "average": 26.08,
       "models": {
        "cma_grapes_global": 27.7,
-       "ecmwf_ifs025": 25.7,
+       "ecmwf_ifs025": 25.0,
        "gem_seamless": 25.3,
        "gfs_seamless": 29.8,
        "icon_seamless": 25.6,
-       "jma_seamless": 26.1,
+       "jma_seamless": 28.2,
        "meteofrance_seamless": 26.3,
        "ukmo_seamless": 22.1
       },
@@ -2498,7 +2498,7 @@
        "gem_seamless": 13.1,
        "gfs_seamless": 17.8,
        "icon_seamless": 13.7,
-       "jma_seamless": 13.8,
+       "jma_seamless": 13.7,
        "meteofrance_seamless": 14.3,
        "ukmo_seamless": 15.7
       },
@@ -2522,12 +2522,12 @@
       "average": 26.39,
       "models": {
        "cma_grapes_global": 26.9,
-       "ecmwf_ifs025": 25.3,
+       "ecmwf_ifs025": 25.1,
        "gem_seamless": 27.2,
        "gfs_seamless": 28.8,
        "icon_seamless": 25.6,
-       "jma_seamless": 26.8,
-       "meteofrance_seamless": 25.6,
+       "jma_seamless": 27.1,
+       "meteofrance_seamless": 25.7,
        "ukmo_seamless": 24.9
       },
       "test": {
@@ -2544,11 +2544,11 @@
       "average": 16.44,
       "models": {
        "cma_grapes_global": 18.2,
-       "ecmwf_ifs025": 16.0,
+       "ecmwf_ifs025": 15.9,
        "gem_seamless": 14.5,
        "gfs_seamless": 18.3,
        "icon_seamless": 15.7,
-       "jma_seamless": 16.2,
+       "jma_seamless": 16.1,
        "meteofrance_seamless": 17.2,
        "ukmo_seamless": 15.4
       },
@@ -2572,7 +2572,7 @@
       "average": 31.19,
       "models": {
        "cma_grapes_global": 30.4,
-       "ecmwf_ifs025": 30.8,
+       "ecmwf_ifs025": 31.4,
        "gem_seamless": 31.4,
        "gfs_seamless": 30.8,
        "icon_seamless": 32.2,
@@ -2594,12 +2594,12 @@
       "average": 21.84,
       "models": {
        "cma_grapes_global": 22.0,
-       "ecmwf_ifs025": 23.2,
+       "ecmwf_ifs025": 22.6,
        "gem_seamless": 20.8,
        "gfs_seamless": 20.0,
        "icon_seamless": 22.1,
        "jma_seamless": 23.3,
-       "meteofrance_seamless": 24.0,
+       "meteofrance_seamless": 24.2,
        "ukmo_seamless": 19.3
       },
       "test": {
@@ -2628,11 +2628,11 @@
       "average": 29.64,
       "models": {
        "cma_grapes_global": 28.0,
-       "ecmwf_ifs025": 30.1,
+       "ecmwf_ifs025": 29.6,
        "gem_seamless": 30.0,
        "gfs_seamless": 30.7,
        "icon_seamless": 29.4,
-       "jma_seamless": 29.1,
+       "jma_seamless": 28.2,
        "meteofrance_seamless": 31.2,
        "ukmo_seamless": 28.6
       },
@@ -2678,11 +2678,11 @@
       "average": 31.99,
       "models": {
        "cma_grapes_global": 31.4,
-       "ecmwf_ifs025": 31.5,
+       "ecmwf_ifs025": 31.4,
        "gem_seamless": 33.3,
        "gfs_seamless": 32.2,
        "icon_seamless": 32.0,
-       "jma_seamless": 31.6,
+       "jma_seamless": 31.4,
        "meteofrance_seamless": 32.5,
        "ukmo_seamless": 31.4
       },
@@ -2728,11 +2728,11 @@
       "average": 28.95,
       "models": {
        "cma_grapes_global": 27.9,
-       "ecmwf_ifs025": 27.7,
+       "ecmwf_ifs025": 28.2,
        "gem_seamless": 30.2,
        "gfs_seamless": 31.1,
        "icon_seamless": 29.5,
-       "jma_seamless": 27.7,
+       "jma_seamless": 28.0,
        "meteofrance_seamless": 29.0,
        "ukmo_seamless": 28.5
       },
@@ -2778,7 +2778,7 @@
       "average": 29.71,
       "models": {
        "cma_grapes_global": 28.8,
-       "ecmwf_ifs025": 28.4,
+       "ecmwf_ifs025": 28.5,
        "gem_seamless": 29.9,
        "gfs_seamless": 30.2,
        "icon_seamless": 29.6,
@@ -2828,11 +2828,11 @@
       "average": 28.34,
       "models": {
        "cma_grapes_global": 26.9,
-       "ecmwf_ifs025": 26.8,
+       "ecmwf_ifs025": 27.0,
        "gem_seamless": 30.3,
        "gfs_seamless": 29.1,
        "icon_seamless": 29.8,
-       "jma_seamless": 26.8,
+       "jma_seamless": 25.9,
        "meteofrance_seamless": 28.9,
        "ukmo_seamless": 28.1
       },
@@ -2882,7 +2882,7 @@
        "gem_seamless": 31.8,
        "gfs_seamless": 33.2,
        "icon_seamless": 32.9,
-       "jma_seamless": 30.8,
+       "jma_seamless": 31.5,
        "meteofrance_seamless": 26.7,
        "ukmo_seamless": 32.5
       },
@@ -2928,11 +2928,11 @@
       "average": 17.24,
       "models": {
        "cma_grapes_global": 18.8,
-       "ecmwf_ifs025": 16.2,
+       "ecmwf_ifs025": 16.4,
        "gem_seamless": 16.0,
        "gfs_seamless": 19.7,
        "icon_seamless": 15.8,
-       "jma_seamless": 18.4,
+       "jma_seamless": 18.2,
        "meteofrance_seamless": 15.7,
        "ukmo_seamless": 17.3
       },
@@ -2978,11 +2978,11 @@
       "average": 28.24,
       "models": {
        "cma_grapes_global": 26.7,
-       "ecmwf_ifs025": 27.5,
+       "ecmwf_ifs025": 27.2,
        "gem_seamless": 28.7,
        "gfs_seamless": 31.2,
        "icon_seamless": 28.1,
-       "jma_seamless": 27.8,
+       "jma_seamless": 27.7,
        "meteofrance_seamless": 30.3,
        "ukmo_seamless": 25.6
       },
@@ -3028,11 +3028,11 @@
       "average": 26.39,
       "models": {
        "cma_grapes_global": 24.6,
-       "ecmwf_ifs025": 26.0,
+       "ecmwf_ifs025": 25.7,
        "gem_seamless": 26.0,
        "gfs_seamless": 28.5,
        "icon_seamless": 25.4,
-       "jma_seamless": 28.1,
+       "jma_seamless": 28.6,
        "meteofrance_seamless": 25.8,
        "ukmo_seamless": 26.7
       },
@@ -3082,7 +3082,7 @@
        "gem_seamless": 17.6,
        "gfs_seamless": 21.1,
        "icon_seamless": 18.4,
-       "jma_seamless": 19.4,
+       "jma_seamless": 19.6,
        "meteofrance_seamless": 18.9,
        "ukmo_seamless": 17.6
       },
@@ -3128,11 +3128,11 @@
       "average": 22.09,
       "models": {
        "cma_grapes_global": 24.1,
-       "ecmwf_ifs025": 20.4,
+       "ecmwf_ifs025": 19.8,
        "gem_seamless": 21.6,
        "gfs_seamless": 24.8,
        "icon_seamless": 22.0,
-       "jma_seamless": 23.1,
+       "jma_seamless": 23.2,
        "meteofrance_seamless": 20.4,
        "ukmo_seamless": 20.3
       },
@@ -3150,12 +3150,12 @@
       "average": 13.11,
       "models": {
        "cma_grapes_global": 16.7,
-       "ecmwf_ifs025": 10.8,
+       "ecmwf_ifs025": 11.3,
        "gem_seamless": 9.7,
        "gfs_seamless": 15.1,
        "icon_seamless": 11.9,
        "jma_seamless": 15.8,
-       "meteofrance_seamless": 13.1,
+       "meteofrance_seamless": 11.5,
        "ukmo_seamless": 11.8
       },
       "test": {
@@ -3178,11 +3178,11 @@
       "average": 25.66,
       "models": {
        "cma_grapes_global": 26.6,
-       "ecmwf_ifs025": 23.5,
+       "ecmwf_ifs025": 23.4,
        "gem_seamless": 24.0,
        "gfs_seamless": 29.3,
        "icon_seamless": 25.0,
-       "jma_seamless": 27.9,
+       "jma_seamless": 28.6,
        "meteofrance_seamless": 25.3,
        "ukmo_seamless": 23.7
       },
@@ -3200,7 +3200,7 @@
       "average": 15.81,
       "models": {
        "cma_grapes_global": 17.2,
-       "ecmwf_ifs025": 14.4,
+       "ecmwf_ifs025": 14.3,
        "gem_seamless": 12.8,
        "gfs_seamless": 18.7,
        "icon_seamless": 15.6,
@@ -3228,11 +3228,11 @@
       "average": 29.96,
       "models": {
        "cma_grapes_global": 29.9,
-       "ecmwf_ifs025": 29.2,
+       "ecmwf_ifs025": 29.1,
        "gem_seamless": 30.6,
        "gfs_seamless": 31.4,
        "icon_seamless": 29.4,
-       "jma_seamless": 30.6,
+       "jma_seamless": 30.8,
        "meteofrance_seamless": 29.4,
        "ukmo_seamless": 29.2
       },
@@ -3278,11 +3278,11 @@
       "average": 22.83,
       "models": {
        "cma_grapes_global": 24.0,
-       "ecmwf_ifs025": 22.2,
+       "ecmwf_ifs025": 21.4,
        "gem_seamless": 22.2,
        "gfs_seamless": 25.3,
        "icon_seamless": 22.3,
-       "jma_seamless": 21.9,
+       "jma_seamless": 22.8,
        "meteofrance_seamless": 23.5,
        "ukmo_seamless": 21.2
       },
@@ -3305,7 +3305,7 @@
        "gfs_seamless": 16.4,
        "icon_seamless": 14.2,
        "jma_seamless": 16.2,
-       "meteofrance_seamless": 16.0,
+       "meteofrance_seamless": 15.8,
        "ukmo_seamless": 16.1
       },
       "test": {
@@ -3328,11 +3328,11 @@
       "average": 29.98,
       "models": {
        "cma_grapes_global": 30.2,
-       "ecmwf_ifs025": 29.5,
+       "ecmwf_ifs025": 29.4,
        "gem_seamless": 31.8,
        "gfs_seamless": 31.8,
        "icon_seamless": 31.1,
-       "jma_seamless": 27.9,
+       "jma_seamless": 28.4,
        "meteofrance_seamless": 30.6,
        "ukmo_seamless": 26.9
       },
@@ -3378,11 +3378,11 @@
       "average": 24.88,
       "models": {
        "cma_grapes_global": 25.3,
-       "ecmwf_ifs025": 25.4,
+       "ecmwf_ifs025": 25.5,
        "gem_seamless": 22.9,
        "gfs_seamless": 27.7,
        "icon_seamless": 23.6,
-       "jma_seamless": 24.6,
+       "jma_seamless": 24.9,
        "meteofrance_seamless": 26.6,
        "ukmo_seamless": 22.9
       },
@@ -3428,7 +3428,7 @@
       "average": 34.47,
       "models": {
        "cma_grapes_global": 34.3,
-       "ecmwf_ifs025": 35.0,
+       "ecmwf_ifs025": 34.5,
        "gem_seamless": 36.4,
        "gfs_seamless": 34.9,
        "icon_seamless": 36.4,
@@ -3478,11 +3478,11 @@
       "average": 32.67,
       "models": {
        "cma_grapes_global": 33.7,
-       "ecmwf_ifs025": 31.6,
+       "ecmwf_ifs025": 31.9,
        "gem_seamless": 31.1,
        "gfs_seamless": 34.1,
        "icon_seamless": 32.4,
-       "jma_seamless": 30.2,
+       "jma_seamless": 30.3,
        "meteofrance_seamless": 34.6,
        "ukmo_seamless": 33.7
       },
@@ -3532,7 +3532,7 @@
        "gem_seamless": 14.2,
        "gfs_seamless": 18.0,
        "icon_seamless": 13.7,
-       "jma_seamless": 16.8,
+       "jma_seamless": 17.1,
        "meteofrance_seamless": 12.9,
        "ukmo_seamless": 14.6
       },
@@ -3578,11 +3578,11 @@
       "average": 31.68,
       "models": {
        "cma_grapes_global": 31.1,
-       "ecmwf_ifs025": 30.4,
+       "ecmwf_ifs025": 30.3,
        "gem_seamless": 31.6,
        "gfs_seamless": 33.0,
        "icon_seamless": 33.0,
-       "jma_seamless": 29.9,
+       "jma_seamless": 29.6,
        "meteofrance_seamless": 33.2,
        "ukmo_seamless": 31.2
       },
@@ -3628,11 +3628,11 @@
       "average": 26.16,
       "models": {
        "cma_grapes_global": 26.6,
-       "ecmwf_ifs025": 24.6,
+       "ecmwf_ifs025": 24.3,
        "gem_seamless": 25.9,
        "gfs_seamless": 27.5,
        "icon_seamless": 25.9,
-       "jma_seamless": 26.6,
+       "jma_seamless": 27.0,
        "meteofrance_seamless": 27.4,
        "ukmo_seamless": 24.8
       },
@@ -3678,11 +3678,11 @@
       "average": 24.65,
       "models": {
        "cma_grapes_global": 27.7,
-       "ecmwf_ifs025": 21.7,
+       "ecmwf_ifs025": 21.6,
        "gem_seamless": 23.9,
        "gfs_seamless": 27.6,
        "icon_seamless": 24.7,
-       "jma_seamless": 26.2,
+       "jma_seamless": 26.6,
        "meteofrance_seamless": 23.1,
        "ukmo_seamless": 22.3
       },
@@ -3700,7 +3700,7 @@
       "average": 14.95,
       "models": {
        "cma_grapes_global": 17.3,
-       "ecmwf_ifs025": 12.6,
+       "ecmwf_ifs025": 12.0,
        "gem_seamless": 13.1,
        "gfs_seamless": 17.1,
        "icon_seamless": 13.9,
@@ -3728,12 +3728,12 @@
       "average": 25.38,
       "models": {
        "cma_grapes_global": 25.7,
-       "ecmwf_ifs025": 23.8,
+       "ecmwf_ifs025": 23.0,
        "gem_seamless": 25.8,
        "gfs_seamless": 27.3,
        "icon_seamless": 24.8,
-       "jma_seamless": 26.1,
-       "meteofrance_seamless": 24.1,
+       "jma_seamless": 26.4,
+       "meteofrance_seamless": 25.0,
        "ukmo_seamless": 25.4
       },
       "test": {
@@ -3754,8 +3754,8 @@
        "gem_seamless": 12.7,
        "gfs_seamless": 14.9,
        "icon_seamless": 14.0,
-       "jma_seamless": 18.0,
-       "meteofrance_seamless": 16.6,
+       "jma_seamless": 17.9,
+       "meteofrance_seamless": 16.3,
        "ukmo_seamless": 15.3
       },
       "test": {
@@ -3778,12 +3778,12 @@
       "average": 30.75,
       "models": {
        "cma_grapes_global": 30.1,
-       "ecmwf_ifs025": 30.4,
+       "ecmwf_ifs025": 29.8,
        "gem_seamless": 31.1,
        "gfs_seamless": 30.2,
        "icon_seamless": 31.8,
-       "jma_seamless": 29.6,
-       "meteofrance_seamless": 30.0,
+       "jma_seamless": 28.4,
+       "meteofrance_seamless": 30.7,
        "ukmo_seamless": 32.8
       },
       "test": {
