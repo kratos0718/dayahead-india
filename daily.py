@@ -79,7 +79,7 @@ if __name__ == "__main__":
     now = datetime.now(IST)
     today = now.date()
     # Five days back, because airport reports sometimes arrive late.
-    collect.collect_all(today - timedelta(days=5), today + timedelta(days=1), today - timedelta(days=1))
+    collect.collect(list(collect.STATIONS), today - timedelta(days=5), today + timedelta(days=1), today - timedelta(days=1))
     tomorrow = pd.Timestamp(now.date() + timedelta(days=1))
     live = add_once(forecast(tomorrow, now.strftime("%Y-%m-%d %H:%M IST")))
     PAGE.parent.mkdir(exist_ok=True)
