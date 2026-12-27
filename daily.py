@@ -50,6 +50,7 @@ def page_data(live: pd.DataFrame, day: str) -> dict:
         error = {c: round(float((rows[c] - rows["observed"]).abs().mean()), 2) for c in ("forecast", "corrected", "average")}
         record[target] = {"forecasts": len(rows), "days": int(rows["date"].nunique()), "error": error,
                           "inside_range": round(float(rows["observed"].between(rows["low"], rows["high"]).mean()), 2)}
+    cities = {t: city_scores(t) for t in model.TARGETS}
     places = []
     for station, s in collect.STATIONS.items():
         now = live[(live["station"] == station) & (live["date"] == day)].set_index("target")
@@ -57,11 +58,21 @@ def page_data(live: pd.DataFrame, day: str) -> dict:
             continue
         said = raw[(raw["station"] == station) & (raw["date"] == day)]
         places.append({"id": station, **s,
-                       **{t: {k: float(now.loc[t, k]) for k in KEEP} | {"models": dict(zip(said["model"], said[t]))}
+                       **{t: {k: float(now.loc[t, k]) for k in KEEP} | {"models": dict(zip(said["model"], said[t])),
+                                                                 "test": cities[t][station]}
                           for t in model.TARGETS}})
     test = json.loads((model.DATA / "result_test.json").read_text())
     return {"day": day, "issued": live.loc[live["date"] == day, "issued"].iloc[0], "live_since": live["date"].min(),
             "verdict": verdict(test), "test": test, "places": places, "record": record}
+
+
+def city_scores(target: str) -> dict:
+    """Average miss at each airport in the 2026 test: Repu, and the weather model that did best there."""
+    r = pd.read_csv(model.DATA / f"test_{target}.csv")
+    miss = r[["forecast", *collect.MODELS]].sub(r["observed"], axis=0).abs().groupby(r["station"]).mean()
+    best = miss[collect.MODELS]
+    return {s: {"repu": round(miss.loc[s, "forecast"], 2), "best": round(best.loc[s].min(), 2),
+                "best_model": best.loc[s].idxmin()} for s in miss.index}
 
 
 def verdict(test: dict) -> str:

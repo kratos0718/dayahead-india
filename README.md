@@ -24,11 +24,15 @@ Most of the improvement comes from the simple correction in the second row, whic
 gain over it is small but real: 0.05 °C for the high (95% interval 0.04 to 0.07) and 0.04 °C for the low (0.03 to 0.05).
 Its 80% range caught the measurement 84% of the time for the high and 83% for the low, so it is slightly too wide.
 
-**Typing mistakes in the measurements.** After the test I looked at the worst misses and found that Kolkata's airport had
-"measured" 2 °C in July. The reports contain a few such mistakes. I added a rule that drops a reading when it jumps more than
-6 °C away from both its neighbours and comes straight back. The rule never looks at a forecast. It changed 16 of the
-16,652 values in the 2026 test. Run again on the cleaned data, Repu misses by 0.79 °C for the high and 0.77 °C for the low, against
-0.84 and 0.81 for the simple correction. The table above is the first run, as the rules promised.
+It did better in every one of the 24 cities, for the high and the low, even against the weather model that turned out best
+in that city.
+
+**Repairs after the test.** Looking at the worst misses, I found that Kolkata's airport had "measured" 2 °C in July. I added a
+rule that drops a reading when it jumps more than 6 °C away from both its neighbours and comes straight back. It never
+looks at a forecast, and it changed 16 of the 16,652 values in the 2026 test. I also found two weeks of forecasts near
+-57 °C from one model in April 2024, which is training data, and removed them. Run again after both repairs, Repu misses by
+0.78 °C for the high and 0.77 °C for the low, against 0.84 and 0.81 for the simple correction. The table above is
+the first run, as the rules promised.
 
 ## The live record
 
@@ -61,4 +65,5 @@ python daily.py           # forecast tomorrow
   forecast is made. The high is almost never in those hours. The low sometimes is.
 - Temperature only, one day ahead. For warnings, follow the [India Meteorological Department](https://mausam.imd.gov.in/).
 
-Forecast data from Open-Meteo.com, CC BY 4.0. Code under the MIT licence.
+The [data](data/README.md) is free to use: about 192,000 forecasts matched with what the airports measured. Forecast data
+from Open-Meteo.com, CC BY 4.0. Code under the MIT licence.

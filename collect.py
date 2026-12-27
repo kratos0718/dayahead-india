@@ -29,6 +29,7 @@ IST = timedelta(hours=5, minutes=30)
 # Small airports close at night. A day's high counts if the airport reported in at least 6 of the 8 hours from
 # 10:00 to 17:59, and its low if it reported in at least 4 of the 6 hours from 03:00 to 08:59.
 JUMP = 6  # degrees
+POSSIBLE = (-15, 55)  # °C at these airports. The archive has CMA values near -57 for two weeks in April 2024.
 ENOUGH = {"tmax": (range(10, 18), 6), "tmin": (range(3, 9), 4)}
 
 
@@ -62,7 +63,7 @@ def forecasts(stations: list[str], start: date, end: date) -> list[dict]:
             for t, value in zip(hourly["time"], hourly[f"temperature_2m_previous_day1_{model}"]):
                 days[t[:10]].append(value)
             rows += [{"station": station, "date": day, "model": model, "tmax": max(v), "tmin": min(v)}
-                     for day, v in days.items() if None not in v]
+                     for day, v in days.items() if None not in v and POSSIBLE[0] < min(v) and max(v) < POSSIBLE[1]]
     return rows
 
 

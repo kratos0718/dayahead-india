@@ -3,7 +3,7 @@
   "days": 8328,
   "airports": 24,
   "error": {
-   "repu": 0.788,
+   "repu": 0.781,
    "average_corrected": 0.84,
    "average": 1.028,
    "last_known_day": 1.494,
@@ -17,23 +17,23 @@
    "ukmo_seamless": 1.146
   },
   "gain_over_corrected": [
-   0.052,
-   0.037,
-   0.068
+   0.059,
+   0.043,
+   0.077
   ],
   "within_2_degrees": {
    "forecast": 0.937,
    "corrected": 0.922,
    "average": 0.875
   },
-  "inside_80_range": 0.839,
+  "inside_80_range": 0.837,
   "range_width": 2.79
  },
  "lowest": {
   "days": 8324,
   "airports": 24,
   "error": {
-   "repu": 0.772,
+   "repu": 0.769,
    "average_corrected": 0.81,
    "average": 1.085,
    "last_known_day": 1.314,
@@ -47,16 +47,16 @@
    "ukmo_seamless": 1.375
   },
   "gain_over_corrected": [
-   0.037,
-   0.026,
-   0.05
+   0.04,
+   0.029,
+   0.053
   ],
   "within_2_degrees": {
    "forecast": 0.942,
    "corrected": 0.935,
    "average": 0.858
   },
-  "inside_80_range": 0.839,
+  "inside_80_range": 0.841,
   "range_width": 2.74
  }
 }

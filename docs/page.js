@@ -51,6 +51,7 @@ function drawCity() {
   $('big').textContent = deg(f.forecast);
   $('said').textContent = `Eight in ten times it should land between ${deg(f.low)} and ${deg(f.high)}. ` +
     `The ${said.length} weather models say anything from ${deg(said[0][1])} to ${deg(said.at(-1)[1])}.`;
+  $('missed').textContent = `In 2026 Repu missed ${c.name}’s ${target === 'tmax' ? 'high' : 'low'} by ${f.test.repu.toFixed(2)}° on average. The best weather model here, ${NAMES[f.test.best_model]}, missed by ${f.test.best.toFixed(2)}°.`;
   const values = [...said.map(x => x[1]), f.low, f.high], lo = Math.floor(Math.min(...values)) - .5, hi = Math.ceil(Math.max(...values)) + .5;
   const W = $('strip').parentElement.clientWidth < 600 ? 343 : 720, left = W < 600 ? 130 : 190;
   const x = v => left + (v - lo) / (hi - lo) * (W - left - 20), step = Math.ceil((hi - lo) / (W < 600 ? 4 : 9));
