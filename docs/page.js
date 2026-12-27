@@ -51,14 +51,14 @@ function drawCity() {
   $('big').textContent = deg(f.forecast);
   $('said').textContent = `Eight in ten times it should land between ${deg(f.low)} and ${deg(f.high)}. ` +
     `The ${said.length} weather models say anything from ${deg(said[0][1])} to ${deg(said.at(-1)[1])}.`;
-  $('missed').textContent = `In 2026 Repu missed ${c.name}’s ${target === 'tmax' ? 'high' : 'low'} by ${f.test.repu.toFixed(2)}° on average. The best weather model here, ${NAMES[f.test.best_model]}, missed by ${f.test.best.toFixed(2)}°.`;
+  $('missed').textContent = `In 2026 DayAhead missed ${c.name}’s ${target === 'tmax' ? 'high' : 'low'} by ${f.test.dayahead.toFixed(2)}° on average. The best weather model here, ${NAMES[f.test.best_model]}, missed by ${f.test.best.toFixed(2)}°.`;
   const values = [...said.map(x => x[1]), f.low, f.high], lo = Math.floor(Math.min(...values)) - .5, hi = Math.ceil(Math.max(...values)) + .5;
   const W = $('strip').parentElement.clientWidth < 600 ? 343 : 720, left = W < 600 ? 130 : 190;
   const x = v => left + (v - lo) / (hi - lo) * (W - left - 20), step = Math.ceil((hi - lo) / (W < 600 ? 4 : 9));
   const bottom = 34 + said.length * 30;
   let svg = '';
   for (let v = Math.ceil(lo); v <= hi; v += step) svg += `<line class="axis" x1="${x(v)}" x2="${x(v)}" y1="30" y2="${bottom}"/><text x="${x(v)}" y="${bottom + 22}" text-anchor="middle">${v}°</text>`;
-  svg += `<rect class="range" x="${x(f.low)}" y="30" width="${x(f.high) - x(f.low)}" height="${bottom - 30}"/><line class="mark" x1="${x(f.forecast)}" x2="${x(f.forecast)}" y1="22" y2="${bottom}"/><text class="us" x="${x(f.forecast)}" y="14" text-anchor="middle">Repu ${deg(f.forecast)}</text>`;
+  svg += `<rect class="range" x="${x(f.low)}" y="30" width="${x(f.high) - x(f.low)}" height="${bottom - 30}"/><line class="mark" x1="${x(f.forecast)}" x2="${x(f.forecast)}" y1="22" y2="${bottom}"/><text class="us" x="${x(f.forecast)}" y="14" text-anchor="middle">DayAhead ${deg(f.forecast)}</text>`;
   said.forEach(([m, v], i) => { const y = 50 + i * 30; svg += `<text class="name" x="0" y="${y + 5}">${NAMES[m]}</text><circle class="dot" cx="${x(v)}" cy="${y}" r="6"><title>${NAMES[m]}: ${deg(v)}</title></circle>`; });
   $('strip').setAttribute('viewBox', `0 0 ${W} ${bottom + 30}`);
   $('strip').innerHTML = svg;
@@ -66,12 +66,12 @@ function drawCity() {
 
 function drawScore() {
   const h = data.test.highest, l = data.test.lowest;
-  const label = { repu: 'Repu', average_corrected: 'Average of the models, minus its recent error', average: 'Average of the models', last_known_day: 'Same as the last known day', ...NAMES };
+  const label = { dayahead: 'DayAhead', average_corrected: 'Average of the models, minus its recent error', average: 'Average of the models', last_known_day: 'Same as the last known day', ...NAMES };
   $('rows').innerHTML = Object.keys(h.error).sort((a, b) => h.error[a] - h.error[b]).map(k =>
-    `<tr${k === 'repu' ? ' class="us"' : ''}><th scope="row">${label[k]}</th><td class="num">${h.error[k].toFixed(2)}°</td><td class="num">${l.error[k].toFixed(2)}°</td></tr>`).join('');
+    `<tr${k === 'dayahead' ? ' class="us"' : ''}><th scope="row">${label[k]}</th><td class="num">${h.error[k].toFixed(2)}°</td><td class="num">${l.error[k].toFixed(2)}°</td></tr>`).join('');
   $('verdict').textContent = data.verdict;
   const r = data.record.tmax;
-  $('live').textContent = r ? `Live since ${long(data.live_since)}: ${r.forecasts} forecasts of the high checked over ${r.days} ${r.days === 1 ? 'day' : 'days'}. Repu missed by ${r.error.forecast.toFixed(2)}° on average, the plain average by ${r.error.average.toFixed(2)}°.`
+  $('live').textContent = r ? `Live since ${long(data.live_since)}: ${r.forecasts} forecasts of the high checked over ${r.days} ${r.days === 1 ? 'day' : 'days'}. DayAhead missed by ${r.error.forecast.toFixed(2)}° on average, the plain average by ${r.error.average.toFixed(2)}°.`
     : `The live record starts with the forecast for ${long(data.live_since)}. The first score appears once the airports have measured that day.`;
 }
 

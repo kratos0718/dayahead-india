@@ -1,10 +1,10 @@
-# Repu
+# DayAhead India
 
-*Repu* (రేపు) is Telugu for tomorrow. It forecasts tomorrow's highest and lowest temperature at 24 Indian airports,
-and publishes how wrong it was. **[See tomorrow's forecast](https://kratos0718.github.io/repu/)**
+Tomorrow's highest and lowest temperature at 24 Indian airports, how wrong each forecast was, and an open benchmark for
+testing your own. **[See tomorrow's forecast](https://kratos0718.github.io/dayahead-india/)**
 
 Big weather models often disagree about India. On 10 June 2026 the day-ahead forecasts for Visakhapatnam's high ran
-from 35.0 to 41.5 °C. Repu looks at eight of them, learns where each one tends to go wrong at each airport and season,
+from 35.0 to 41.5 °C. DayAhead looks at eight of them, learns where each one tends to go wrong at each airport and season,
 and corrects for it.
 
 ## Did it work?
@@ -14,23 +14,24 @@ about 8,300 forecasts of the high and as many of the low. Average miss in °C:
 
 | | High | Low |
 |---|---|---|
-| **Repu** | **0.79** | **0.80** |
+| **DayAhead** | **0.79** | **0.80** |
 | Average of the models, minus its error over the last 30 days | 0.84 | 0.84 |
 | Average of the models | 1.03 | 1.10 |
 | Best single model | 1.15 (Met Office, UK) | 1.16 (ICON, Germany) |
 | Same as the last known day | 1.50 | 1.35 |
 
-Most of the improvement comes from the simple correction in the second row, which takes ten lines of code. Repu's extra
+Most of the improvement comes from the simple correction in the second row, which takes ten lines of code. DayAhead's extra
 gain over it is small but real: 0.05 °C for the high (95% interval 0.04 to 0.07) and 0.04 °C for the low (0.03 to 0.05).
 Its 80% range caught the measurement 84% of the time for the high and 83% for the low, so it is slightly too wide.
 
 It did better in every one of the 24 cities, for the high and the low, even against the weather model that turned out best
-in that city.
+in that city. Some weather models have missing days, so I also compared them only on the days when all eight are present:
+DayAhead missed by 0.77 °C for both, the best single model by 1.14 °C for the high and 1.13 °C for the low.
 
 **Repairs after the test.** Looking at the worst misses, I found that Kolkata's airport had "measured" 2 °C in July. I added a
 rule that drops a reading when it jumps more than 6 °C away from both its neighbours and comes straight back. It never
 looks at a forecast, and it changed 16 of the 16,652 values in the 2026 test. I also found two weeks of forecasts near
--57 °C from one model in April 2024, which is training data, and removed them. Run again after both repairs, Repu misses by
+-57 °C from one model in April 2024, which is training data, and removed them. Run again after both repairs, DayAhead misses by
 0.78 °C for the high and 0.77 °C for the low, against 0.84 and 0.81 for the simple correction. The table above is
 the first run, as the rules promised.
 
@@ -39,6 +40,31 @@ the first run, as the rules promised.
 A test on past data can always hide a mistake. So every evening GitHub runs `daily.py`, which adds a forecast for the
 next day to [`data/live.csv`](data/live.csv) before that day starts. A forecast is never changed after it is made (there is
 a test for that), and the commit shows when it was published. The page scores it once the airports have reported.
+
+## Beat it
+
+The data, the rules and the scoring are open, so any forecast can be measured the same way: 24 airports, 1 January to
+26 December 2026, 16,652 highs and lows.
+
+```bash
+python score.py --days days.csv        # the airports and days to forecast
+python score.py my_forecast.csv        # columns: station, date, target, forecast
+```
+
+| Forecast | High | Low | Better than the reference by |
+|---|---|---|---|
+| **DayAhead** | **0.79** | **0.78** | 0.05 and 0.03 |
+| Reference: average of the models, minus its error over the last 30 days | 0.84 | 0.81 | |
+
+These are scored on the repaired measurements, so the lows differ a little from the first run above.
+
+1. Use only what was known the evening before: forecasts made 24 hours ahead, and measurements up to two days before.
+2. Choose your version on 2025, not on 2026.
+3. Forecast every airport and day. The scorer refuses a file with gaps, because leaving out hard days would lower the error.
+4. An improvement counts when its 95% interval, resampled by whole weeks, stays above zero.
+
+To join the table, open an issue with your code and the output of `score.py`. The 2026 answers are public, so a score
+without code can't be checked. Forecasts published before the day starts, like the live record above, are stronger proof still.
 
 ## How it works
 

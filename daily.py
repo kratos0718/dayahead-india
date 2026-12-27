@@ -67,11 +67,11 @@ def page_data(live: pd.DataFrame, day: str) -> dict:
 
 
 def city_scores(target: str) -> dict:
-    """Average miss at each airport in the 2026 test: Repu, and the weather model that did best there."""
+    """Average miss at each airport in the 2026 test: DayAhead, and the weather model that did best there."""
     r = pd.read_csv(model.DATA / f"test_{target}.csv")
     miss = r[["forecast", *collect.MODELS]].sub(r["observed"], axis=0).abs().groupby(r["station"]).mean()
     best = miss[collect.MODELS]
-    return {s: {"repu": round(miss.loc[s, "forecast"], 2), "best": round(best.loc[s].min(), 2),
+    return {s: {"dayahead": round(miss.loc[s, "forecast"], 2), "best": round(best.loc[s].min(), 2),
                 "best_model": best.loc[s].idxmin()} for s in miss.index}
 
 
@@ -79,10 +79,10 @@ def verdict(test: dict) -> str:
     """One sentence about the 2026 test. It has to work for a bad result too."""
     error, (gain, low, high) = test["highest"]["error"], test["highest"]["gain_over_corrected"]
     single = min(v for k, v in error.items() if k in collect.MODELS)
-    text = (f"For the day’s high, Repu missed by {error['repu']:.2f}° on average. "
+    text = (f"For the day’s high, DayAhead missed by {error['dayahead']:.2f}° on average. "
             f"The best single weather model missed by {single:.2f}°. ")
     if low > 0:
-        return text + f"The simplest fix, the models’ average minus its recent error, was {gain:.2f}° worse than Repu (95% interval {low:.2f}° to {high:.2f}°)."
+        return text + f"The simplest fix, the models’ average minus its recent error, was {gain:.2f}° worse than DayAhead (95% interval {low:.2f}° to {high:.2f}°)."
     return text + "It was not clearly better than the simplest fix, the models’ average minus its recent error."
 
 

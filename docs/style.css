@@ -15,7 +15,7 @@ small, th, figcaption { font-weight: 500; font-size: var(--text-sm); }
 .nav .container { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-xs) var(--space-lg); padding-block: var(--space-md); }
 .nav b { font-weight: 800; font-size: var(--text-lg); letter-spacing: var(--tracking-display); }
 .nav b span { font-weight: 400; margin-left: var(--space-xs); }
-.nav nav { display: flex; gap: var(--space-lg); font-weight: 500; font-size: var(--text-sm); }
+.nav nav { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-lg); font-weight: 500; font-size: var(--text-sm); }
 .nav a { padding-block: var(--space-xs); }
 a:hover { color: var(--color-accent); }
 
@@ -23,6 +23,7 @@ a:hover { color: var(--color-accent); }
 .hero .words { display: grid; gap: var(--space-lg); padding-top: var(--space-lg); }
 .actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: var(--space-sm) var(--space-lg); border: var(--rule-bar) solid var(--color-ink); font: 800 var(--text-sm)/1 var(--font-body); color: inherit; background: none; text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) steps(1); }
+.btn:hover { background: var(--color-ink); color: var(--color-accent-ink); }
 .btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
 .btn--primary:hover { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-accent-ink); }
 .btn:active, .cells button:active, .map button:active { transform: translateY(1px); }

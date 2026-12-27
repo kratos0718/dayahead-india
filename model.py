@@ -103,19 +103,23 @@ def walk_forward(target: str, start: str, end: str) -> tuple[pd.DataFrame, list[
     return period.join(pd.concat(parts)), [c[:-4] for c in features if c.endswith("_gap")]
 
 
+def with_interval(gain: pd.Series, dates: pd.Series) -> list[float]:
+    """Average gain and its 95% interval, resampling whole weeks."""
+    weeks = gain.groupby(dates.dt.to_period("W")).agg(["sum", "count"]).to_numpy()
+    rng = np.random.default_rng(0)
+    draws = weeks[rng.integers(len(weeks), size=(5000, len(weeks)))].sum(axis=1)
+    return [round(float(x), 3) for x in (gain.mean(), *np.percentile(draws[:, 0] / draws[:, 1], [2.5, 97.5]))]
+
+
 def score(r: pd.DataFrame, models: list[str]) -> dict:
     def mae(col: str) -> float:
         return round(float((r[col] - r["observed"]).abs().mean()), 3)
     gain = (r["corrected"] - r["observed"]).abs() - (r["forecast"] - r["observed"]).abs()
-    weeks = gain.groupby(r["date"].dt.to_period("W")).agg(["sum", "count"]).to_numpy()
-    rng = np.random.default_rng(0)
-    draws = weeks[rng.integers(len(weeks), size=(5000, len(weeks)))].sum(axis=1)
     off = lambda col: (r[col] - r["observed"]).abs()
     return {"days": len(r), "airports": int(r["station"].nunique()),
-            "error": {"repu": mae("forecast"), "average_corrected": mae("corrected"), "average": mae("average"),
+            "error": {"dayahead": mae("forecast"), "average_corrected": mae("corrected"), "average": mae("average"),
                       "last_known_day": mae("last_known"), **{m: mae(m) for m in models}},
-            "gain_over_corrected": [round(float(x), 3) for x in
-                                    (gain.mean(), *np.percentile(draws[:, 0] / draws[:, 1], [2.5, 97.5]))],
+            "gain_over_corrected": with_interval(gain, r["date"]),
             "within_2_degrees": {c: round(float((off(c) <= 2).mean()), 3) for c in ("forecast", "corrected", "average")},
             "inside_80_range": round(float(r["observed"].between(r["low"], r["high"]).mean()), 3),
             "range_width": round(float((r["high"] - r["low"]).mean()), 2)}

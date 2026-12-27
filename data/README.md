@@ -8,7 +8,7 @@ per airport and day, updated every evening.
 | `forecasts.csv` | about 192,000 | `station`, `date`, `model`, `tmax`, `tmin`: highest and lowest temperature (°C) the model predicted for that day, 24 hours before each hour |
 | `observed.csv` | about 24,700 | `station`, `date`, `tmax`, `tmin`: highest and lowest temperature the airport reported. Empty if it reported too few hours |
 | `stations.json` | 24 | airport code, city, latitude, longitude |
-| `live.csv` | grows daily | Repu's own forecasts, with the time each was made (`issued`) |
+| `live.csv` | grows daily | DayAhead's own forecasts, with the time each was made (`issued`) |
 | `test_tmax.csv`, `test_tmin.csv` | about 8,300 each | every forecast in the 2026 test, next to the measurement |
 | `result_test.json`, `result_cleaned.json` | | scores of the first run, and of the run after the repairs below |
 
@@ -16,7 +16,7 @@ A day runs from midnight to midnight in India (UTC+5:30).
 
 ```python
 import pandas as pd
-url = "https://raw.githubusercontent.com/kratos0718/repu/main/data/"
+url = "https://raw.githubusercontent.com/kratos0718/dayahead-india/main/data/"
 forecasts, observed = pd.read_csv(url + "forecasts.csv"), pd.read_csv(url + "observed.csv")
 both = forecasts.merge(observed, on=["station", "date"], suffixes=("_forecast", "_measured"))
 print((both["tmax_forecast"] - both["tmax_measured"]).abs().groupby(both["model"]).mean())

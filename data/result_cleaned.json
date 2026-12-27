@@ -3,7 +3,7 @@
   "days": 8328,
   "airports": 24,
   "error": {
-   "repu": 0.781,
+   "dayahead": 0.781,
    "average_corrected": 0.84,
    "average": 1.028,
    "last_known_day": 1.494,
@@ -33,7 +33,7 @@
   "days": 8324,
   "airports": 24,
   "error": {
-   "repu": 0.769,
+   "dayahead": 0.769,
    "average_corrected": 0.81,
    "average": 1.085,
    "last_known_day": 1.314,

@@ -3,10 +3,12 @@
 from datetime import datetime, timedelta
 
 import pandas as pd
+import pytest
 
 import collect
 import daily
 import model
+import score
 
 
 def test_features_for_day_d_ignore_measurements_after_d_minus_2(tmp_path, monkeypatch):
@@ -44,3 +46,11 @@ def test_a_typo_is_dropped_but_a_storm_stays():
         return [t for _, t in collect.without_typos([(start + timedelta(minutes=30 * i), t) for i, t in enumerate(temperatures)])]
     assert kept(27, 26, 2, 26, 26) == [27, 26, 26, 26]
     assert kept(37, 37, 25, 24, 25) == [37, 37, 25, 24, 25]
+
+
+def test_the_benchmark_refuses_a_forecast_that_skips_days():
+    days = score.benchmark()
+    perfect = days.rename(columns={"observed": "forecast"})
+    assert score.score(perfect, days)["tmax"]["miss"] == 0
+    with pytest.raises(ValueError, match="1 of"):
+        score.score(perfect.iloc[1:], days)
