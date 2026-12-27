@@ -2,13 +2,13 @@
  "day": "2026-12-28",
  "issued": "2026-12-27 17:21 IST",
  "live_since": "2026-12-28",
- "verdict": "For the day\u2019s high, Repu missed by 0.79\u00b0 on average. The best single weather model missed by 1.15\u00b0. The simplest fix, the models\u2019 average minus its recent error, was 0.05\u00b0 worse than Repu (95% interval 0.04\u00b0 to 0.07\u00b0).",
+ "verdict": "For the day\u2019s high, DayAhead missed by 0.79\u00b0 on average. The best single weather model missed by 1.15\u00b0. The simplest fix, the models\u2019 average minus its recent error, was 0.05\u00b0 worse than DayAhead (95% interval 0.04\u00b0 to 0.07\u00b0).",
  "test": {
   "highest": {
    "days": 8328,
    "airports": 24,
    "error": {
-    "repu": 0.791,
+    "dayahead": 0.791,
     "average_corrected": 0.842,
     "average": 1.031,
     "last_known_day": 1.498,
@@ -38,7 +38,7 @@
    "days": 8324,
    "airports": 24,
    "error": {
-    "repu": 0.795,
+    "dayahead": 0.795,
     "average_corrected": 0.836,
     "average": 1.102,
     "last_known_day": 1.348,
@@ -88,7 +88,7 @@
      "ukmo_seamless": 28.3
     },
     "test": {
-     "repu": 0.84,
+     "dayahead": 0.84,
      "best": 1.17,
      "best_model": "ukmo_seamless"
     }
@@ -110,7 +110,7 @@
      "ukmo_seamless": 18.9
     },
     "test": {
-     "repu": 0.71,
+     "dayahead": 0.71,
      "best": 0.97,
      "best_model": "cma_grapes_global"
     }
@@ -138,7 +138,7 @@
      "ukmo_seamless": 29.7
     },
     "test": {
-     "repu": 0.92,
+     "dayahead": 0.92,
      "best": 1.05,
      "best_model": "ukmo_seamless"
     }
@@ -160,7 +160,7 @@
      "ukmo_seamless": 20.9
     },
     "test": {
-     "repu": 0.84,
+     "dayahead": 0.84,
      "best": 0.96,
      "best_model": "ukmo_seamless"
     }
@@ -188,7 +188,7 @@
      "ukmo_seamless": 28.3
     },
     "test": {
-     "repu": 0.71,
+     "dayahead": 0.71,
      "best": 0.86,
      "best_model": "ukmo_seamless"
     }
@@ -210,7 +210,7 @@
      "ukmo_seamless": 13.1
     },
     "test": {
-     "repu": 0.83,
+     "dayahead": 0.83,
      "best": 0.96,
      "best_model": "ecmwf_ifs025"
     }
@@ -238,7 +238,7 @@
      "ukmo_seamless": 29.6
     },
     "test": {
-     "repu": 0.69,
+     "dayahead": 0.69,
      "best": 0.87,
      "best_model": "ukmo_seamless"
     }
@@ -260,7 +260,7 @@
      "ukmo_seamless": 24.1
     },
     "test": {
-     "repu": 0.71,
+     "dayahead": 0.71,
      "best": 0.85,
      "best_model": "meteofrance_seamless"
     }
@@ -288,7 +288,7 @@
      "ukmo_seamless": 29.6
     },
     "test": {
-     "repu": 0.67,
+     "dayahead": 0.67,
      "best": 0.92,
      "best_model": "ecmwf_ifs025"
     }
@@ -310,7 +310,7 @@
      "ukmo_seamless": 15.2
     },
     "test": {
-     "repu": 0.56,
+     "dayahead": 0.56,
      "best": 0.72,
      "best_model": "icon_seamless"
     }
@@ -338,7 +338,7 @@
      "ukmo_seamless": 30.1
     },
     "test": {
-     "repu": 0.61,
+     "dayahead": 0.61,
      "best": 0.86,
      "best_model": "gfs_seamless"
     }
@@ -360,7 +360,7 @@
      "ukmo_seamless": 21.2
     },
     "test": {
-     "repu": 0.67,
+     "dayahead": 0.67,
      "best": 0.85,
      "best_model": "meteofrance_seamless"
     }
@@ -388,7 +388,7 @@
      "ukmo_seamless": 18.9
     },
     "test": {
-     "repu": 0.89,
+     "dayahead": 0.89,
      "best": 1.14,
      "best_model": "icon_seamless"
     }
@@ -410,7 +410,7 @@
      "ukmo_seamless": 14.6
     },
     "test": {
-     "repu": 0.86,
+     "dayahead": 0.86,
      "best": 1.23,
      "best_model": "icon_seamless"
     }
@@ -438,7 +438,7 @@
      "ukmo_seamless": 24.8
     },
     "test": {
-     "repu": 0.81,
+     "dayahead": 0.81,
      "best": 0.99,
      "best_model": "icon_seamless"
     }
@@ -460,7 +460,7 @@
      "ukmo_seamless": 16.1
     },
     "test": {
-     "repu": 1.36,
+     "dayahead": 1.36,
      "best": 1.37,
      "best_model": "icon_seamless"
     }
@@ -488,7 +488,7 @@
      "ukmo_seamless": 25.8
     },
     "test": {
-     "repu": 0.72,
+     "dayahead": 0.72,
      "best": 1.17,
      "best_model": "cma_grapes_global"
     }
@@ -510,7 +510,7 @@
      "ukmo_seamless": 9.6
     },
     "test": {
-     "repu": 0.68,
+     "dayahead": 0.68,
      "best": 0.86,
      "best_model": "ecmwf_ifs025"
     }
@@ -538,7 +538,7 @@
      "ukmo_seamless": 20.1
     },
     "test": {
-     "repu": 0.78,
+     "dayahead": 0.78,
      "best": 1.11,
      "best_model": "icon_seamless"
     }
@@ -560,7 +560,7 @@
      "ukmo_seamless": 14.7
     },
     "test": {
-     "repu": 1.09,
+     "dayahead": 1.09,
      "best": 1.34,
      "best_model": "ukmo_seamless"
     }
@@ -588,7 +588,7 @@
      "ukmo_seamless": 23.5
     },
     "test": {
-     "repu": 0.92,
+     "dayahead": 0.92,
      "best": 1.12,
      "best_model": "ecmwf_ifs025"
     }
@@ -610,7 +610,7 @@
      "ukmo_seamless": 14.4
     },
     "test": {
-     "repu": 0.77,
+     "dayahead": 0.77,
      "best": 0.95,
      "best_model": "icon_seamless"
     }
@@ -638,7 +638,7 @@
      "ukmo_seamless": 21.7
     },
     "test": {
-     "repu": 0.92,
+     "dayahead": 0.92,
      "best": 1.08,
      "best_model": "icon_seamless"
     }
@@ -660,7 +660,7 @@
      "ukmo_seamless": 17.5
     },
     "test": {
-     "repu": 0.72,
+     "dayahead": 0.72,
      "best": 1.0,
      "best_model": "icon_seamless"
     }
@@ -688,7 +688,7 @@
      "ukmo_seamless": 27.2
     },
     "test": {
-     "repu": 0.66,
+     "dayahead": 0.66,
      "best": 0.96,
      "best_model": "ukmo_seamless"
     }
@@ -710,7 +710,7 @@
      "ukmo_seamless": 17.0
     },
     "test": {
-     "repu": 0.9,
+     "dayahead": 0.9,
      "best": 1.49,
      "best_model": "icon_seamless"
     }
@@ -738,7 +738,7 @@
      "ukmo_seamless": 27.1
     },
     "test": {
-     "repu": 0.78,
+     "dayahead": 0.78,
      "best": 0.94,
      "best_model": "icon_seamless"
     }
@@ -760,7 +760,7 @@
      "ukmo_seamless": 18.0
     },
     "test": {
-     "repu": 0.86,
+     "dayahead": 0.86,
      "best": 1.26,
      "best_model": "ecmwf_ifs025"
     }
@@ -788,7 +788,7 @@
      "ukmo_seamless": 25.3
     },
     "test": {
-     "repu": 0.87,
+     "dayahead": 0.87,
      "best": 1.02,
      "best_model": "icon_seamless"
     }
@@ -810,7 +810,7 @@
      "ukmo_seamless": 19.0
     },
     "test": {
-     "repu": 0.76,
+     "dayahead": 0.76,
      "best": 0.89,
      "best_model": "icon_seamless"
     }
@@ -838,7 +838,7 @@
      "ukmo_seamless": 23.7
     },
     "test": {
-     "repu": 0.9,
+     "dayahead": 0.9,
      "best": 1.22,
      "best_model": "ecmwf_ifs025"
     }
@@ -860,7 +860,7 @@
      "ukmo_seamless": 15.5
     },
     "test": {
-     "repu": 0.6,
+     "dayahead": 0.6,
      "best": 0.67,
      "best_model": "ukmo_seamless"
     }
@@ -888,7 +888,7 @@
      "ukmo_seamless": 33.1
     },
     "test": {
-     "repu": 0.77,
+     "dayahead": 0.77,
      "best": 1.13,
      "best_model": "cma_grapes_global"
     }
@@ -910,7 +910,7 @@
      "ukmo_seamless": 23.3
     },
     "test": {
-     "repu": 0.66,
+     "dayahead": 0.66,
      "best": 0.82,
      "best_model": "gem_seamless"
     }
@@ -938,7 +938,7 @@
      "ukmo_seamless": 33.7
     },
     "test": {
-     "repu": 0.62,
+     "dayahead": 0.62,
      "best": 0.91,
      "best_model": "icon_seamless"
     }
@@ -960,7 +960,7 @@
      "ukmo_seamless": 23.5
     },
     "test": {
-     "repu": 0.61,
+     "dayahead": 0.61,
      "best": 0.83,
      "best_model": "icon_seamless"
     }
@@ -988,7 +988,7 @@
      "ukmo_seamless": 15.4
     },
     "test": {
-     "repu": 1.1,
+     "dayahead": 1.1,
      "best": 1.29,
      "best_model": "ecmwf_ifs025"
     }
@@ -1010,7 +1010,7 @@
      "ukmo_seamless": 8.6
     },
     "test": {
-     "repu": 1.1,
+     "dayahead": 1.1,
      "best": 1.32,
      "best_model": "ecmwf_ifs025"
     }
@@ -1038,7 +1038,7 @@
      "ukmo_seamless": 33.9
     },
     "test": {
-     "repu": 0.75,
+     "dayahead": 0.75,
      "best": 1.09,
      "best_model": "icon_seamless"
     }
@@ -1060,7 +1060,7 @@
      "ukmo_seamless": 22.3
     },
     "test": {
-     "repu": 0.7,
+     "dayahead": 0.7,
      "best": 0.89,
      "best_model": "jma_seamless"
     }
@@ -1088,7 +1088,7 @@
      "ukmo_seamless": 25.5
     },
     "test": {
-     "repu": 0.74,
+     "dayahead": 0.74,
      "best": 0.91,
      "best_model": "ecmwf_ifs025"
     }
@@ -1110,7 +1110,7 @@
      "ukmo_seamless": 12.8
     },
     "test": {
-     "repu": 0.79,
+     "dayahead": 0.79,
      "best": 1.04,
      "best_model": "ukmo_seamless"
     }
@@ -1138,7 +1138,7 @@
      "ukmo_seamless": 24.0
     },
     "test": {
-     "repu": 1.01,
+     "dayahead": 1.01,
      "best": 1.19,
      "best_model": "icon_seamless"
     }
@@ -1160,7 +1160,7 @@
      "ukmo_seamless": 15.3
     },
     "test": {
-     "repu": 0.84,
+     "dayahead": 0.84,
      "best": 0.99,
      "best_model": "ecmwf_ifs025"
     }
@@ -1188,7 +1188,7 @@
      "ukmo_seamless": 27.9
     },
     "test": {
-     "repu": 0.74,
+     "dayahead": 0.74,
      "best": 0.91,
      "best_model": "ukmo_seamless"
     }
@@ -1210,7 +1210,7 @@
      "ukmo_seamless": 16.1
     },
     "test": {
-     "repu": 0.85,
+     "dayahead": 0.85,
      "best": 1.07,
      "best_model": "icon_seamless"
     }
@@ -1238,7 +1238,7 @@
      "ukmo_seamless": 31.8
     },
     "test": {
-     "repu": 0.72,
+     "dayahead": 0.72,
      "best": 0.88,
      "best_model": "ukmo_seamless"
     }
@@ -1260,7 +1260,7 @@
      "ukmo_seamless": 19.0
     },
     "test": {
-     "repu": 0.64,
+     "dayahead": 0.64,
      "best": 0.85,
      "best_model": "jma_seamless"
     }
