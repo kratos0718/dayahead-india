@@ -16,6 +16,10 @@ Day D-1 is not over yet, so its measurements are off limits.
 In both later periods the model is refitted at the start of each month on everything measured before that month,
 because that is how the live version works.
 
+**Which days count.** Small airports close at night. A day's high counts if the airport reported in at least 6 of the
+8 hours from 10:00 to 17:59, its low if it reported in at least 4 of the 6 hours from 03:00 to 08:59. Pune, Jodhpur
+and Srinagar were on my first list and were replaced, before any result, because they reported almost nothing in the month I sampled.
+
 **Compared with.**
 
 1. Each of the eight weather models as it is.

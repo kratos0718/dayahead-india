@@ -1,0 +1,74 @@
+"""Forecast tomorrow for every airport, and score the forecasts made earlier.
+
+    python daily.py
+
+A forecast is added to data/live.csv once and never changed. The GitHub commit shows when it was made.
+"""
+
+from __future__ import annotations
+
+import json
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import pandas as pd
+
+import collect
+import model
+
+LIVE = model.DATA / "live.csv"
+PAGE = Path(__file__).parent / "docs" / "data.json"
+IST = timezone(timedelta(hours=5, minutes=30))
+KEEP = ["low", "forecast", "high", "corrected", "average"]
+
+
+def forecast(tomorrow: pd.Timestamp, issued: str) -> pd.DataFrame:
+    parts = []
+    for target in model.TARGETS:
+        t, features = model.table(target)
+        new = t[t["date"] == tomorrow]
+        r = new.join(model.fit_predict(t[t["date"] < tomorrow], new, features))
+        parts.append(r[["station", "date", *KEEP]].assign(target=target, issued=issued))
+    return pd.concat(parts).round(2)
+
+
+def add_once(new: pd.DataFrame) -> pd.DataFrame:
+    """Append forecasts. One that was already made for the same airport and day stays as it was."""
+    new = new.assign(date=new["date"].dt.strftime("%Y-%m-%d"))
+    old = pd.read_csv(LIVE) if LIVE.exists() else new.iloc[:0]
+    live = pd.concat([old, new]).drop_duplicates(["station", "date", "target"], keep="first")
+    live.to_csv(LIVE, index=False)
+    return live
+
+
+def page_data(live: pd.DataFrame, day: str) -> dict:
+    obs = pd.read_csv(model.DATA / "observed.csv").melt(["station", "date"], ["tmax", "tmin"], "target", "observed").dropna()
+    raw = pd.read_csv(model.DATA / "forecasts.csv")
+    past = live.merge(obs, on=["station", "date", "target"])
+    record = {}
+    for target, rows in past.groupby("target"):
+        error = {c: round(float((rows[c] - rows["observed"]).abs().mean()), 2) for c in ("forecast", "corrected", "average")}
+        record[target] = {"forecasts": len(rows), "days": int(rows["date"].nunique()), "error": error,
+                          "inside_range": round(float(rows["observed"].between(rows["low"], rows["high"]).mean()), 2)}
+    places = []
+    for station, s in collect.STATIONS.items():
+        now = live[(live["station"] == station) & (live["date"] == day)].set_index("target")
+        if len(now) < 2:
+            continue
+        said = raw[(raw["station"] == station) & (raw["date"] == day)]
+        places.append({"id": station, **s,
+                       **{t: {k: float(now.loc[t, k]) for k in KEEP} | {"models": dict(zip(said["model"], said[t]))}
+                          for t in model.TARGETS}})
+    return {"day": day, "issued": live.loc[live["date"] == day, "issued"].iloc[0], "places": places, "record": record}
+
+
+if __name__ == "__main__":
+    now = datetime.now(IST)
+    today = now.date()
+    # Five days back, because airport reports sometimes arrive late.
+    collect.collect_all(today - timedelta(days=5), today + timedelta(days=1), today - timedelta(days=1))
+    tomorrow = pd.Timestamp(now.date() + timedelta(days=1))
+    live = add_once(forecast(tomorrow, now.strftime("%Y-%m-%d %H:%M IST")))
+    PAGE.parent.mkdir(exist_ok=True)
+    PAGE.write_text(json.dumps(page_data(live, str(tomorrow.date())), indent=1) + "\n")
+    print(live.tail(4).to_string())

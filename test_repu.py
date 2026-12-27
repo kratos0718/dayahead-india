@@ -1,0 +1,35 @@
+"""The two promises that matter: no peeking at the future, and forecasts are never rewritten."""
+
+import pandas as pd
+
+import daily
+import model
+
+
+def test_features_for_day_d_ignore_measurements_after_d_minus_2(tmp_path, monkeypatch):
+    days = pd.date_range("2025-01-01", periods=60)
+    f = pd.DataFrame([{"station": "VOVZ", "date": d, "model": m, "tmax": 30 + i % 5 + k, "tmin": 20.0}
+                      for i, d in enumerate(days) for k, m in enumerate(["a", "b"])])
+    o = pd.DataFrame({"station": "VOVZ", "date": days, "tmax": [31.0 + i % 7 for i in range(60)], "tmin": 21.0})
+    (tmp_path / "stations.json").write_text((model.DATA / "stations.json").read_text())
+    monkeypatch.setattr(model, "DATA", tmp_path)
+    f.to_csv(tmp_path / "forecasts.csv", index=False)
+
+    def row(changed_from):
+        x = o.copy()
+        x.loc[x["date"] >= changed_from, "tmax"] = 99.0
+        x.to_csv(tmp_path / "observed.csv", index=False)
+        t, features = model.table("tmax")
+        return t.set_index("date").loc[days[50], [*features, "corrected", "last_known"]].astype(float)
+
+    clean = row(pd.Timestamp("2030-01-01"))
+    pd.testing.assert_series_equal(clean, row(days[49]))   # day D-1 and later: must not matter
+    assert not clean.equals(row(days[48]))                 # day D-2: allowed, so it does
+
+
+def test_a_published_forecast_is_never_changed(tmp_path, monkeypatch):
+    monkeypatch.setattr(daily, "LIVE", tmp_path / "live.csv")
+    def made(value):
+        return pd.DataFrame({"station": ["VOVZ"], "date": pd.to_datetime(["2026-12-28"]), "target": ["tmax"], "forecast": [value]})
+    daily.add_once(made(29.0))
+    assert daily.add_once(made(35.0))["forecast"].tolist() == [29.0]

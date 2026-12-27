@@ -18,6 +18,7 @@ import time
 import urllib.parse
 import urllib.request
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -26,7 +27,9 @@ MODELS = ["ecmwf_ifs025", "gfs_seamless", "icon_seamless", "jma_seamless", "gem_
           "meteofrance_seamless", "ukmo_seamless", "cma_grapes_global"]
 STATIONS = json.loads((DATA / "stations.json").read_text())  # id -> name, lat, lon
 IST = timedelta(hours=5, minutes=30)
-MIN_HOURS = 20  # a day counts only if the airport reported in at least this many different hours
+# Small airports close at night. A day's high counts if the airport reported in at least 6 of the 8 hours from
+# 10:00 to 17:59, and its low if it reported in at least 4 of the 6 hours from 03:00 to 08:59.
+ENOUGH = {"tmax": (range(10, 18), 6), "tmin": (range(3, 9), 4)}
 
 
 def get(url: str, params: dict, tries: int = 5) -> str:
@@ -71,9 +74,14 @@ def observed(station: str, start: date, end: date) -> list[dict]:
         if row["tmpc"] != "M":
             local = datetime.fromisoformat(row["valid"]) + IST
             days[local.date()].append((local.hour, float(row["tmpc"])))
-    return [{"station": station, "date": day.isoformat(), "tmax": max(t for _, t in v), "tmin": min(t for _, t in v),
-             "hours": len({h for h, _ in v})}
-            for day, v in sorted(days.items()) if start <= day <= end and len({h for h, _ in v}) >= MIN_HOURS]
+    rows = []
+    for day, reports in sorted(days.items()):
+        hours, temperatures = {h for h, _ in reports}, [t for _, t in reports]
+        ok = {k: len(hours & set(window)) >= need for k, (window, need) in ENOUGH.items()}
+        if start <= day <= end and any(ok.values()):
+            rows.append({"station": station, "date": day.isoformat(), "tmax": max(temperatures) if ok["tmax"] else "",
+                         "tmin": min(temperatures) if ok["tmin"] else ""})
+    return rows
 
 
 def save(name: str, rows: list[dict], key: tuple[str, ...]) -> None:
@@ -87,13 +95,25 @@ def save(name: str, rows: list[dict], key: tuple[str, ...]) -> None:
         writer.writerows(merged[k] for k in sorted(merged))
 
 
+def collect(fetch, name: str, key: tuple[str, ...], stations: list[str], start: date, end: date, pause: float) -> None:
+    for station in stations:
+        rows = fetch(station, start, end)
+        if rows:
+            save(name, rows, key)
+        print(name, station, STATIONS[station]["name"], len(rows), flush=True)
+        time.sleep(pause)
+
+
+def collect_all(start: date, last_forecast: date, last_measured: date, stations=None, pause: float = 1) -> None:
+    """One request at a time to each of the two free services."""
+    stations = list(stations or STATIONS)
+    with ThreadPoolExecutor(2) as pool:
+        jobs = [pool.submit(collect, forecasts, "forecasts.csv", ("station", "date", "model"), stations, start, last_forecast, pause),
+                pool.submit(collect, observed, "observed.csv", ("station", "date"), stations, start, last_measured, pause)]
+        for job in jobs:
+            job.result()
+
+
 if __name__ == "__main__":
-    start, end = map(date.fromisoformat, sys.argv[1:3])
-    for station in sys.argv[3:] or STATIONS:
-        f, o = forecasts(station, start, end), observed(station, start, end)
-        if f:
-            save("forecasts.csv", f, ("station", "date", "model"))
-        if o:
-            save("observed.csv", o, ("station", "date"))
-        print(station, STATIONS[station]["name"], len(f), "forecasts,", len(o), "measured days", flush=True)
-        time.sleep(8)  # both services are free, so go slowly
+    first, last = map(date.fromisoformat, sys.argv[1:3])
+    collect_all(first, last, last, sys.argv[3:], pause=6)
