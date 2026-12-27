@@ -71,8 +71,7 @@ function drawScore() {
   $('rows').innerHTML = Object.keys(h.error).sort((a, b) => h.error[a] - h.error[b]).map(k =>
     `<tr${k === 'dayahead' ? ' class="us"' : ''}><th scope="row">${label[k]}</th><td class="num">${h.error[k].toFixed(2)}°</td><td class="num">${l.error[k].toFixed(2)}°</td></tr>`).join('');
   $('verdict').textContent = data.verdict;
-  const near = { 1: Object.fromEntries(['highest', 'lowest'].map(t => [t, { error: data.test[t].error }])), ...data.further };
-  $('further').innerHTML = Object.entries(near).map(([a, x]) => `<tr><th scope="row">${AHEAD[a]}</th>` +
+  $('further').innerHTML = Object.entries(data.further).map(([a, x]) => `<tr><th scope="row">${AHEAD[a]}</th>` +
     ['highest', 'lowest'].flatMap(t => ['dayahead', 'average_corrected'].map(k => `<td class="num">${x[t].error[k].toFixed(2)}°</td>`)).join('') + '</tr>').join('');
   const r = data.record[1]?.tmax;
   $('live').textContent = r ? `Live since ${long(data.live_since)}: ${r.forecasts} forecasts of the next day’s high checked over ${r.days} ${r.days === 1 ? 'day' : 'days'}. DayAhead missed by ${r.error.forecast.toFixed(2)}° on average, the plain average by ${r.error.average.toFixed(2)}°.`

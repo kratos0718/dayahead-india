@@ -53,10 +53,16 @@ def page_data(live: pd.DataFrame, today: pd.Timestamp) -> dict:
             "forecasts": len(rows), "days": int(rows["date"].nunique()), "error": error,
             "inside_range": round(float(rows["observed"].between(rows["low"], rows["high"]).mean()), 2)}
     test = json.loads((model.DATA / "result_test.json").read_text())
-    further = {str(a): json.loads((model.DATA / f"result_day{a}.json").read_text()) for a in collect.FORECASTS if a > 1}
     return {"issued": live["issued"].iloc[-1], "live_since": live["date"].min(), "verdict": verdict(test), "test": test,
-            "further": {a: {t: {"error": r["error"], "gain": r["gain_over_corrected"]} for t, r in x.items()} for a, x in further.items()},
+            "further": further(),
             "days": [one_day(live, today, a) for a in collect.FORECASTS], "record": record}
+
+
+def further() -> dict:
+    """Repaired results at each distance, so the table compares like with like. One day ahead is the repaired re-run."""
+    files = {a: "result_cleaned.json" if a == 1 else f"result_day{a}.json" for a in collect.FORECASTS}
+    return {str(a): {t: {"error": r["error"], "gain": r["gain_over_corrected"]}
+                     for t, r in json.loads((model.DATA / name).read_text()).items()} for a, name in files.items()}
 
 
 def one_day(live: pd.DataFrame, today: pd.Timestamp, ahead: int) -> dict:

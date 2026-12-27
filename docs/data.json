@@ -65,6 +65,50 @@
   }
  },
  "further": {
+  "1": {
+   "highest": {
+    "error": {
+     "dayahead": 0.78,
+     "average_corrected": 0.84,
+     "average": 1.028,
+     "last_known_day": 1.494,
+     "cma_grapes_global": 1.562,
+     "ecmwf_ifs025": 1.212,
+     "gem_seamless": 1.5,
+     "gfs_seamless": 2.02,
+     "icon_seamless": 1.177,
+     "jma_seamless": 1.696,
+     "meteofrance_seamless": 1.508,
+     "ukmo_seamless": 1.146
+    },
+    "gain": [
+     0.059,
+     0.043,
+     0.079
+    ]
+   },
+   "lowest": {
+    "error": {
+     "dayahead": 0.77,
+     "average_corrected": 0.81,
+     "average": 1.085,
+     "last_known_day": 1.314,
+     "cma_grapes_global": 1.73,
+     "ecmwf_ifs025": 1.277,
+     "gem_seamless": 1.966,
+     "gfs_seamless": 1.955,
+     "icon_seamless": 1.139,
+     "jma_seamless": 1.691,
+     "meteofrance_seamless": 1.328,
+     "ukmo_seamless": 1.375
+    },
+    "gain": [
+     0.04,
+     0.028,
+     0.053
+    ]
+   }
+  },
   "2": {
    "highest": {
     "error": {
