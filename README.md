@@ -10,7 +10,7 @@ and corrects for it.
 
 ## Did it work?
 
-I wrote the [rules of the test](PROTOCOL.md) and picked the model on 2025 data, then ran it on 2026 (the first run, before any repairs): 24 airports,
+I wrote the [rules of the test](PROTOCOL.md) and picked the model on 2025 data, then ran it once on 2026 (the first run, before any repairs): 24 airports,
 about 8,300 forecasts of the high and as many of the low. Average miss in °C:
 
 | | High | Low |
@@ -58,12 +58,12 @@ not clearly better than the simple correction: all three intervals include zero.
 
 All three rows use the repaired measurements. While writing this test I noticed that the first one trained on
 one day too many: for the 1st of each month it could learn from the day before, which isn't over when the forecast is made.
-That is fixed. It moved the averages by 0.001 °C.
+That is fixed. On the repaired run ([`data/result_cleaned.json`](data/result_cleaned.json)), it moved the averages by 0.001 °C.
 
 ## The live record
 
 A test on past data can always hide a mistake. So GitHub is set to run `daily.py` every evening, which adds forecasts for the
-next three days to [`data/live.csv`](data/live.csv) before those days start. No scheduled run had appeared when this was written.
+next three days to [`data/live.csv`](data/live.csv) before those days start. Whether a scheduled run has added rows is shown on its [run list](https://github.com/kratos0718/dayahead-india/actions/workflows/daily.yml).
 The first live rows, for 28 to 30 December, were committed by the author, not by the scheduled run. A forecast is never changed after it is made (there is
 a test for that), and the commit shows when it was published. The page scores it once the airports have reported.
 
@@ -127,7 +127,7 @@ python daily.py           # forecast the next three days
   said about 27. It moves the one-day low's average error by about 0.002 °C, and the figures above were not re-run for it.
 - The same rule can look at the next day's early readings (00:00 to 02:59) when it checks a reading in the last three hours of a day. Those
   readings are known by the evening before a forecast is made, so nothing is from the future, but this departs from
-  [PROTOCOL.md](PROTOCOL.md), which says the day before is off limits. The effect is expected to be negligible; it was not measured.
+  [PROTOCOL.md](PROTOCOL.md), which says the day before is off limits. The effect was not measured.
 - Temperature only, up to three days ahead. For warnings, follow the [India Meteorological Department](https://mausam.imd.gov.in/).
 
 The [data](data/README.md) is free to use: about 578,000 forecasts matched with what the airports measured. Forecast data
