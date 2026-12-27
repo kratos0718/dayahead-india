@@ -1,0 +1,81 @@
+{
+ "highest": {
+  "days": 8328,
+  "airports": 24,
+  "error": {
+   "dayahead": 0.934,
+   "average_corrected": 1.019,
+   "average": 1.23,
+   "last_known_day": 1.845,
+   "cma_grapes_global": 1.823,
+   "ecmwf_ifs025": 1.361,
+   "gem_seamless": 1.654,
+   "gfs_seamless": 2.289,
+   "icon_seamless": 1.372,
+   "jma_seamless": 1.916,
+   "meteofrance_seamless": 1.804,
+   "ukmo_seamless": 1.421
+  },
+  "gain_over_corrected": [
+   0.085,
+   0.063,
+   0.109
+  ],
+  "within_2_degrees": {
+   "forecast": 0.895,
+   "corrected": 0.875,
+   "average": 0.814
+  },
+  "inside_80_range": 0.835,
+  "range_width": 3.31,
+  "days_40_or_more": {
+   "days": 231,
+   "error": {
+    "forecast": 0.946,
+    "corrected": 1.023
+   },
+   "too_warm_by": {
+    "forecast": 0.271,
+    "corrected": 0.01
+   },
+   "gain_over_corrected": [
+    0.076,
+    -0.007,
+    0.143
+   ]
+  }
+ },
+ "lowest": {
+  "days": 8324,
+  "airports": 24,
+  "error": {
+   "dayahead": 0.868,
+   "average_corrected": 0.916,
+   "average": 1.182,
+   "last_known_day": 1.567,
+   "cma_grapes_global": 1.773,
+   "ecmwf_ifs025": 1.384,
+   "gem_seamless": 2.125,
+   "gfs_seamless": 2.089,
+   "icon_seamless": 1.233,
+   "jma_seamless": 1.834,
+   "meteofrance_seamless": 1.586,
+   "ukmo_seamless": 1.474
+  },
+  "gain_over_corrected": [
+   0.049,
+   0.034,
+   0.066
+  ],
+  "within_2_degrees": {
+   "forecast": 0.92,
+   "corrected": 0.909,
+   "average": 0.832
+  },
+  "inside_80_range": 0.833,
+  "range_width": 3.04,
+  "days_40_or_more": {
+   "days": 0
+  }
+ }
+}

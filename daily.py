@@ -1,4 +1,4 @@
-"""Forecast tomorrow for every airport, and score the forecasts made earlier.
+"""Forecast the next three days for every airport, and score the forecasts made earlier.
 
     python daily.py
 
@@ -22,53 +22,61 @@ IST = timezone(timedelta(hours=5, minutes=30))
 KEEP = ["low", "forecast", "high", "corrected", "average"]
 
 
-def forecast(tomorrow: pd.Timestamp, issued: str) -> pd.DataFrame:
+def forecast(today: pd.Timestamp, issued: str) -> pd.DataFrame:
     parts = []
-    for target in model.TARGETS:
-        t, features = model.table(target)
-        new = t[t["date"] == tomorrow]
-        r = new.join(model.fit_predict(t[t["date"] < tomorrow], new, features))
-        parts.append(r[["station", "date", *KEEP]].assign(target=target, issued=issued))
+    for ahead in collect.FORECASTS:
+        day = today + pd.Timedelta(days=ahead)
+        for target in model.TARGETS:
+            t, features = model.table(target, ahead)
+            new = t[t["date"] == day]
+            r = new.join(model.fit_predict(t[t["date"] < day], new, features))
+            parts.append(r[["station", "date", *KEEP]].assign(target=target, issued=issued, ahead=ahead))
     return pd.concat(parts).round(2)
 
 
 def add_once(new: pd.DataFrame) -> pd.DataFrame:
-    """Append forecasts. One that was already made for the same airport and day stays as it was."""
+    """Append forecasts. One that was already made for the same airport, day and distance stays as it was."""
     new = new.assign(date=new["date"].dt.strftime("%Y-%m-%d"))
     old = pd.read_csv(LIVE) if LIVE.exists() else new.iloc[:0]
-    live = pd.concat([old, new]).drop_duplicates(["station", "date", "target"], keep="first")
+    live = pd.concat([old, new]).drop_duplicates(["station", "date", "target", "ahead"], keep="first")
     live.to_csv(LIVE, index=False)
     return live
 
 
-def page_data(live: pd.DataFrame, day: str) -> dict:
+def page_data(live: pd.DataFrame, today: pd.Timestamp) -> dict:
     obs = pd.read_csv(model.DATA / "observed.csv").melt(["station", "date"], ["tmax", "tmin"], "target", "observed").dropna()
-    raw = pd.read_csv(model.DATA / "forecasts.csv")
     past = live.merge(obs, on=["station", "date", "target"])
     record = {}
-    for target, rows in past.groupby("target"):
+    for (ahead, target), rows in past.groupby(["ahead", "target"]):
         error = {c: round(float((rows[c] - rows["observed"]).abs().mean()), 2) for c in ("forecast", "corrected", "average")}
-        record[target] = {"forecasts": len(rows), "days": int(rows["date"].nunique()), "error": error,
-                          "inside_range": round(float(rows["observed"].between(rows["low"], rows["high"]).mean()), 2)}
-    cities = {t: city_scores(t) for t in model.TARGETS}
+        record.setdefault(str(ahead), {})[target] = {
+            "forecasts": len(rows), "days": int(rows["date"].nunique()), "error": error,
+            "inside_range": round(float(rows["observed"].between(rows["low"], rows["high"]).mean()), 2)}
+    test = json.loads((model.DATA / "result_test.json").read_text())
+    further = {str(a): json.loads((model.DATA / f"result_day{a}.json").read_text()) for a in collect.FORECASTS if a > 1}
+    return {"issued": live["issued"].iloc[-1], "live_since": live["date"].min(), "verdict": verdict(test), "test": test,
+            "further": {a: {t: {"error": r["error"], "gain": r["gain_over_corrected"]} for t, r in x.items()} for a, x in further.items()},
+            "days": [one_day(live, today, a) for a in collect.FORECASTS], "record": record}
+
+
+def one_day(live: pd.DataFrame, today: pd.Timestamp, ahead: int) -> dict:
+    day = str((today + pd.Timedelta(days=ahead)).date())
+    live = live[(live["date"] == day) & (live["ahead"] == ahead)]
+    raw = pd.read_csv(model.DATA / collect.FORECASTS[ahead])
+    raw = raw[raw["date"] == day]
+    cities = {t: city_scores(t, ahead) for t in model.TARGETS}
     places = []
     for station, s in collect.STATIONS.items():
-        now = live[(live["station"] == station) & (live["date"] == day)].set_index("target")
-        if len(now) < 2:
-            continue
-        said = raw[(raw["station"] == station) & (raw["date"] == day)]
-        places.append({"id": station, **s,
-                       **{t: {k: float(now.loc[t, k]) for k in KEEP} | {"models": dict(zip(said["model"], said[t])),
-                                                                 "test": cities[t][station]}
-                          for t in model.TARGETS}})
-    test = json.loads((model.DATA / "result_test.json").read_text())
-    return {"day": day, "issued": live.loc[live["date"] == day, "issued"].iloc[0], "live_since": live["date"].min(),
-            "verdict": verdict(test), "test": test, "places": places, "record": record}
+        now, said = live[live["station"] == station].set_index("target"), raw[raw["station"] == station]
+        if len(now) == 2:
+            places.append({"id": station, **s, **{t: {k: float(now.loc[t, k]) for k in KEEP} | {
+                "models": dict(zip(said["model"], said[t])), "test": cities[t][station]} for t in model.TARGETS}})
+    return {"day": day, "ahead": ahead, "places": places}
 
 
-def city_scores(target: str) -> dict:
+def city_scores(target: str, ahead: int) -> dict:
     """Average miss at each airport in the 2026 test: DayAhead, and the weather model that did best there."""
-    r = pd.read_csv(model.DATA / f"test_{target}.csv")
+    r = pd.read_csv(model.DATA / (f"test_{target}.csv" if ahead == 1 else f"test_{target}_day{ahead}.csv"))
     miss = r[["forecast", *collect.MODELS]].sub(r["observed"], axis=0).abs().groupby(r["station"]).mean()
     best = miss[collect.MODELS]
     return {s: {"dayahead": round(miss.loc[s, "forecast"], 2), "best": round(best.loc[s].min(), 2),
@@ -91,8 +99,7 @@ if __name__ == "__main__":
     today = now.date()
     # Five days back, because airport reports sometimes arrive late.
     collect.collect(list(collect.STATIONS), today - timedelta(days=5), today + timedelta(days=1), today - timedelta(days=1))
-    tomorrow = pd.Timestamp(now.date() + timedelta(days=1))
-    live = add_once(forecast(tomorrow, now.strftime("%Y-%m-%d %H:%M IST")))
+    live = add_once(forecast(pd.Timestamp(today), now.strftime("%Y-%m-%d %H:%M IST")))
     PAGE.parent.mkdir(exist_ok=True)
-    PAGE.write_text(json.dumps(page_data(live, str(tomorrow.date())), indent=1) + "\n")
+    PAGE.write_text(json.dumps(page_data(live, pd.Timestamp(today)), indent=1) + "\n")
     print(live.tail(4).to_string())

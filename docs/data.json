@@ -1,6 +1,5 @@
 {
- "day": "2026-12-28",
- "issued": "2026-12-27 17:21 IST",
+ "issued": "2026-12-27 18:19 IST",
  "live_since": "2026-12-28",
  "verdict": "For the day\u2019s high, DayAhead missed by 0.79\u00b0 on average. The best single weather model missed by 1.15\u00b0. The simplest fix, the models\u2019 average minus its recent error, was 0.05\u00b0 worse than DayAhead (95% interval 0.04\u00b0 to 0.07\u00b0).",
  "test": {
@@ -65,1206 +64,3714 @@
    "range_width": 2.75
   }
  },
- "places": [
-  {
-   "id": "VOVZ",
-   "name": "Visakhapatnam",
-   "lat": 17.7222,
-   "lon": 83.2228,
-   "tmax": {
-    "low": 27.37,
-    "forecast": 28.77,
-    "high": 29.91,
-    "corrected": 29.0,
-    "average": 28.34,
-    "models": {
-     "cma_grapes_global": 27.2,
-     "ecmwf_ifs025": 28.5,
-     "gem_seamless": 28.4,
-     "gfs_seamless": 29.8,
-     "icon_seamless": 27.0,
-     "jma_seamless": 27.4,
-     "meteofrance_seamless": 30.0,
-     "ukmo_seamless": 28.3
+ "further": {
+  "2": {
+   "highest": {
+    "error": {
+     "dayahead": 0.862,
+     "average_corrected": 0.935,
+     "average": 1.136,
+     "last_known_day": 1.705,
+     "cma_grapes_global": 1.701,
+     "ecmwf_ifs025": 1.282,
+     "gem_seamless": 1.57,
+     "gfs_seamless": 2.167,
+     "icon_seamless": 1.276,
+     "jma_seamless": 1.823,
+     "meteofrance_seamless": 1.665,
+     "ukmo_seamless": 1.376
     },
-    "test": {
-     "dayahead": 0.84,
-     "best": 1.17,
-     "best_model": "ukmo_seamless"
-    }
+    "gain": [
+     0.073,
+     0.052,
+     0.097
+    ]
    },
-   "tmin": {
-    "low": 18.93,
-    "forecast": 20.24,
-    "high": 21.66,
-    "corrected": 20.22,
-    "average": 20.52,
-    "models": {
-     "cma_grapes_global": 19.7,
-     "ecmwf_ifs025": 20.4,
-     "gem_seamless": 19.6,
-     "gfs_seamless": 19.4,
-     "icon_seamless": 22.2,
-     "jma_seamless": 22.9,
-     "meteofrance_seamless": 21.1,
-     "ukmo_seamless": 18.9
+   "lowest": {
+    "error": {
+     "dayahead": 0.818,
+     "average_corrected": 0.858,
+     "average": 1.129,
+     "last_known_day": 1.47,
+     "cma_grapes_global": 1.751,
+     "ecmwf_ifs025": 1.339,
+     "gem_seamless": 2.057,
+     "gfs_seamless": 2.027,
+     "icon_seamless": 1.188,
+     "jma_seamless": 1.783,
+     "meteofrance_seamless": 1.491,
+     "ukmo_seamless": 1.447
     },
-    "test": {
-     "dayahead": 0.71,
-     "best": 0.97,
-     "best_model": "cma_grapes_global"
-    }
+    "gain": [
+     0.04,
+     0.028,
+     0.053
+    ]
    }
   },
-  {
-   "id": "VOBZ",
-   "name": "Vijayawada",
-   "lat": 16.5304,
-   "lon": 80.7968,
-   "tmax": {
-    "low": 28.89,
-    "forecast": 30.09,
-    "high": 31.11,
-    "corrected": 30.18,
-    "average": 30.66,
-    "models": {
-     "cma_grapes_global": 29.8,
-     "ecmwf_ifs025": 30.8,
-     "gem_seamless": 32.3,
-     "gfs_seamless": 30.8,
-     "icon_seamless": 31.2,
-     "jma_seamless": 29.6,
-     "meteofrance_seamless": 31.1,
-     "ukmo_seamless": 29.7
+  "3": {
+   "highest": {
+    "error": {
+     "dayahead": 0.934,
+     "average_corrected": 1.019,
+     "average": 1.23,
+     "last_known_day": 1.845,
+     "cma_grapes_global": 1.823,
+     "ecmwf_ifs025": 1.361,
+     "gem_seamless": 1.654,
+     "gfs_seamless": 2.289,
+     "icon_seamless": 1.372,
+     "jma_seamless": 1.916,
+     "meteofrance_seamless": 1.804,
+     "ukmo_seamless": 1.421
     },
-    "test": {
-     "dayahead": 0.92,
-     "best": 1.05,
-     "best_model": "ukmo_seamless"
-    }
+    "gain": [
+     0.085,
+     0.063,
+     0.109
+    ]
    },
-   "tmin": {
-    "low": 19.39,
-    "forecast": 20.75,
-    "high": 22.19,
-    "corrected": 20.69,
-    "average": 20.64,
-    "models": {
-     "cma_grapes_global": 21.3,
-     "ecmwf_ifs025": 21.5,
-     "gem_seamless": 18.9,
-     "gfs_seamless": 18.2,
-     "icon_seamless": 20.4,
-     "jma_seamless": 23.0,
-     "meteofrance_seamless": 20.9,
-     "ukmo_seamless": 20.9
+   "lowest": {
+    "error": {
+     "dayahead": 0.868,
+     "average_corrected": 0.916,
+     "average": 1.182,
+     "last_known_day": 1.567,
+     "cma_grapes_global": 1.773,
+     "ecmwf_ifs025": 1.384,
+     "gem_seamless": 2.125,
+     "gfs_seamless": 2.089,
+     "icon_seamless": 1.233,
+     "jma_seamless": 1.834,
+     "meteofrance_seamless": 1.586,
+     "ukmo_seamless": 1.474
     },
-    "test": {
-     "dayahead": 0.84,
-     "best": 0.96,
-     "best_model": "ukmo_seamless"
-    }
+    "gain": [
+     0.049,
+     0.034,
+     0.066
+    ]
    }
+  }
+ },
+ "days": [
+  {
+   "day": "2026-12-28",
+   "ahead": 1,
+   "places": [
+    {
+     "id": "VOVZ",
+     "name": "Visakhapatnam",
+     "lat": 17.7222,
+     "lon": 83.2228,
+     "tmax": {
+      "low": 27.37,
+      "forecast": 28.77,
+      "high": 29.91,
+      "corrected": 29.0,
+      "average": 28.34,
+      "models": {
+       "cma_grapes_global": 27.5,
+       "ecmwf_ifs025": 28.5,
+       "gem_seamless": 28.4,
+       "gfs_seamless": 29.6,
+       "icon_seamless": 27.0,
+       "jma_seamless": 27.4,
+       "meteofrance_seamless": 30.0,
+       "ukmo_seamless": 28.3
+      },
+      "test": {
+       "dayahead": 0.84,
+       "best": 1.17,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 18.93,
+      "forecast": 20.24,
+      "high": 21.66,
+      "corrected": 20.22,
+      "average": 20.52,
+      "models": {
+       "cma_grapes_global": 19.7,
+       "ecmwf_ifs025": 20.4,
+       "gem_seamless": 19.6,
+       "gfs_seamless": 19.4,
+       "icon_seamless": 22.2,
+       "jma_seamless": 22.9,
+       "meteofrance_seamless": 21.1,
+       "ukmo_seamless": 18.9
+      },
+      "test": {
+       "dayahead": 0.71,
+       "best": 0.97,
+       "best_model": "cma_grapes_global"
+      }
+     }
+    },
+    {
+     "id": "VOBZ",
+     "name": "Vijayawada",
+     "lat": 16.5304,
+     "lon": 80.7968,
+     "tmax": {
+      "low": 28.89,
+      "forecast": 30.09,
+      "high": 31.11,
+      "corrected": 30.18,
+      "average": 30.66,
+      "models": {
+       "cma_grapes_global": 30.0,
+       "ecmwf_ifs025": 30.8,
+       "gem_seamless": 32.3,
+       "gfs_seamless": 31.0,
+       "icon_seamless": 31.2,
+       "jma_seamless": 29.6,
+       "meteofrance_seamless": 31.1,
+       "ukmo_seamless": 29.7
+      },
+      "test": {
+       "dayahead": 0.92,
+       "best": 1.05,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 19.39,
+      "forecast": 20.75,
+      "high": 22.19,
+      "corrected": 20.69,
+      "average": 20.64,
+      "models": {
+       "cma_grapes_global": 21.3,
+       "ecmwf_ifs025": 21.5,
+       "gem_seamless": 18.9,
+       "gfs_seamless": 18.2,
+       "icon_seamless": 20.4,
+       "jma_seamless": 23.0,
+       "meteofrance_seamless": 20.9,
+       "ukmo_seamless": 20.9
+      },
+      "test": {
+       "dayahead": 0.84,
+       "best": 0.96,
+       "best_model": "ukmo_seamless"
+      }
+     }
+    },
+    {
+     "id": "VOHS",
+     "name": "Hyderabad",
+     "lat": 17.2406,
+     "lon": 78.4289,
+     "tmax": {
+      "low": 26.45,
+      "forecast": 27.76,
+      "high": 28.94,
+      "corrected": 27.81,
+      "average": 27.56,
+      "models": {
+       "cma_grapes_global": 26.4,
+       "ecmwf_ifs025": 26.8,
+       "gem_seamless": 28.6,
+       "gfs_seamless": 28.7,
+       "icon_seamless": 27.5,
+       "jma_seamless": 27.0,
+       "meteofrance_seamless": 27.0,
+       "ukmo_seamless": 28.3
+      },
+      "test": {
+       "dayahead": 0.71,
+       "best": 0.86,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 14.17,
+      "forecast": 15.56,
+      "high": 17.2,
+      "corrected": 15.54,
+      "average": 16.09,
+      "models": {
+       "cma_grapes_global": 17.9,
+       "ecmwf_ifs025": 17.4,
+       "gem_seamless": 15.3,
+       "gfs_seamless": 15.8,
+       "icon_seamless": 15.8,
+       "jma_seamless": 17.7,
+       "meteofrance_seamless": 15.7,
+       "ukmo_seamless": 13.1
+      },
+      "test": {
+       "dayahead": 0.83,
+       "best": 0.96,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VOMM",
+     "name": "Chennai",
+     "lat": 12.9944,
+     "lon": 80.1805,
+     "tmax": {
+      "low": 28.89,
+      "forecast": 29.9,
+      "high": 30.79,
+      "corrected": 29.87,
+      "average": 29.28,
+      "models": {
+       "cma_grapes_global": 29.1,
+       "ecmwf_ifs025": 30.0,
+       "gem_seamless": 29.1,
+       "gfs_seamless": 29.8,
+       "icon_seamless": 29.2,
+       "jma_seamless": 28.2,
+       "meteofrance_seamless": 29.8,
+       "ukmo_seamless": 29.6
+      },
+      "test": {
+       "dayahead": 0.69,
+       "best": 0.87,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 23.27,
+      "forecast": 24.51,
+      "high": 25.46,
+      "corrected": 24.16,
+      "average": 23.58,
+      "models": {
+       "cma_grapes_global": 22.5,
+       "ecmwf_ifs025": 24.8,
+       "gem_seamless": 22.8,
+       "gfs_seamless": 21.9,
+       "icon_seamless": 22.9,
+       "jma_seamless": 25.1,
+       "meteofrance_seamless": 24.5,
+       "ukmo_seamless": 24.1
+      },
+      "test": {
+       "dayahead": 0.71,
+       "best": 0.85,
+       "best_model": "meteofrance_seamless"
+      }
+     }
+    },
+    {
+     "id": "VOBL",
+     "name": "Bengaluru",
+     "lat": 13.1979,
+     "lon": 77.7063,
+     "tmax": {
+      "low": 27.59,
+      "forecast": 29.11,
+      "high": 30.3,
+      "corrected": 29.09,
+      "average": 28.36,
+      "models": {
+       "cma_grapes_global": 25.9,
+       "ecmwf_ifs025": 27.2,
+       "gem_seamless": 29.0,
+       "gfs_seamless": 28.6,
+       "icon_seamless": 30.2,
+       "jma_seamless": 27.9,
+       "meteofrance_seamless": 28.5,
+       "ukmo_seamless": 29.6
+      },
+      "test": {
+       "dayahead": 0.67,
+       "best": 0.92,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 15.64,
+      "forecast": 16.76,
+      "high": 18.15,
+      "corrected": 16.62,
+      "average": 16.62,
+      "models": {
+       "cma_grapes_global": 16.6,
+       "ecmwf_ifs025": 16.4,
+       "gem_seamless": 16.2,
+       "gfs_seamless": 15.1,
+       "icon_seamless": 16.4,
+       "jma_seamless": 18.8,
+       "meteofrance_seamless": 18.3,
+       "ukmo_seamless": 15.2
+      },
+      "test": {
+       "dayahead": 0.56,
+       "best": 0.72,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VABB",
+     "name": "Mumbai",
+     "lat": 19.1005,
+     "lon": 72.8585,
+     "tmax": {
+      "low": 28.15,
+      "forecast": 29.2,
+      "high": 30.4,
+      "corrected": 29.25,
+      "average": 28.1,
+      "models": {
+       "cma_grapes_global": 26.8,
+       "ecmwf_ifs025": 30.2,
+       "gem_seamless": 28.1,
+       "gfs_seamless": 29.5,
+       "icon_seamless": 27.5,
+       "jma_seamless": 28.1,
+       "meteofrance_seamless": 24.4,
+       "ukmo_seamless": 30.1
+      },
+      "test": {
+       "dayahead": 0.61,
+       "best": 0.86,
+       "best_model": "gfs_seamless"
+      }
+     },
+     "tmin": {
+      "low": 21.25,
+      "forecast": 22.78,
+      "high": 23.81,
+      "corrected": 22.97,
+      "average": 21.22,
+      "models": {
+       "cma_grapes_global": 20.2,
+       "ecmwf_ifs025": 21.1,
+       "gem_seamless": 19.9,
+       "gfs_seamless": 22.6,
+       "icon_seamless": 20.6,
+       "jma_seamless": 21.9,
+       "meteofrance_seamless": 22.4,
+       "ukmo_seamless": 21.2
+      },
+      "test": {
+       "dayahead": 0.67,
+       "best": 0.85,
+       "best_model": "meteofrance_seamless"
+      }
+     }
+    },
+    {
+     "id": "VIDP",
+     "name": "Delhi",
+     "lat": 28.5667,
+     "lon": 77.1167,
+     "tmax": {
+      "low": 14.62,
+      "forecast": 18.92,
+      "high": 20.89,
+      "corrected": 19.04,
+      "average": 19.15,
+      "models": {
+       "cma_grapes_global": 18.6,
+       "ecmwf_ifs025": 20.0,
+       "gem_seamless": 16.2,
+       "gfs_seamless": 23.2,
+       "icon_seamless": 17.7,
+       "jma_seamless": 20.9,
+       "meteofrance_seamless": 17.1,
+       "ukmo_seamless": 18.9
+      },
+      "test": {
+       "dayahead": 0.89,
+       "best": 1.14,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 13.27,
+      "forecast": 14.59,
+      "high": 15.96,
+      "corrected": 14.55,
+      "average": 14.5,
+      "models": {
+       "cma_grapes_global": 12.9,
+       "ecmwf_ifs025": 13.7,
+       "gem_seamless": 11.3,
+       "gfs_seamless": 18.1,
+       "icon_seamless": 14.4,
+       "jma_seamless": 16.5,
+       "meteofrance_seamless": 14.1,
+       "ukmo_seamless": 14.6
+      },
+      "test": {
+       "dayahead": 0.86,
+       "best": 1.23,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VECC",
+     "name": "Kolkata",
+     "lat": 22.6547,
+     "lon": 88.4467,
+     "tmax": {
+      "low": 25.28,
+      "forecast": 26.6,
+      "high": 27.81,
+      "corrected": 26.72,
+      "average": 26.31,
+      "models": {
+       "cma_grapes_global": 25.8,
+       "ecmwf_ifs025": 26.4,
+       "gem_seamless": 27.4,
+       "gfs_seamless": 29.9,
+       "icon_seamless": 27.4,
+       "jma_seamless": 22.5,
+       "meteofrance_seamless": 27.6,
+       "ukmo_seamless": 24.8
+      },
+      "test": {
+       "dayahead": 0.81,
+       "best": 0.99,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 16.31,
+      "forecast": 17.77,
+      "high": 18.77,
+      "corrected": 17.79,
+      "average": 16.81,
+      "models": {
+       "cma_grapes_global": 18.4,
+       "ecmwf_ifs025": 15.9,
+       "gem_seamless": 15.3,
+       "gfs_seamless": 19.5,
+       "icon_seamless": 17.0,
+       "jma_seamless": 15.4,
+       "meteofrance_seamless": 16.9,
+       "ukmo_seamless": 16.1
+      },
+      "test": {
+       "dayahead": 1.36,
+       "best": 1.37,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VAAH",
+     "name": "Ahmedabad",
+     "lat": 23.0772,
+     "lon": 72.6346,
+     "tmax": {
+      "low": 22.61,
+      "forecast": 23.9,
+      "high": 25.3,
+      "corrected": 24.34,
+      "average": 25.71,
+      "models": {
+       "cma_grapes_global": 25.2,
+       "ecmwf_ifs025": 25.1,
+       "gem_seamless": 26.6,
+       "gfs_seamless": 27.1,
+       "icon_seamless": 25.2,
+       "jma_seamless": 25.0,
+       "meteofrance_seamless": 26.2,
+       "ukmo_seamless": 25.8
+      },
+      "test": {
+       "dayahead": 0.72,
+       "best": 1.17,
+       "best_model": "cma_grapes_global"
+      }
+     },
+     "tmin": {
+      "low": 9.93,
+      "forecast": 11.25,
+      "high": 13.45,
+      "corrected": 11.5,
+      "average": 12.02,
+      "models": {
+       "cma_grapes_global": 14.6,
+       "ecmwf_ifs025": 12.0,
+       "gem_seamless": 6.2,
+       "gfs_seamless": 15.6,
+       "icon_seamless": 12.0,
+       "jma_seamless": 14.1,
+       "meteofrance_seamless": 12.1,
+       "ukmo_seamless": 9.6
+      },
+      "test": {
+       "dayahead": 0.68,
+       "best": 0.86,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VIJP",
+     "name": "Jaipur",
+     "lat": 26.8242,
+     "lon": 75.8122,
+     "tmax": {
+      "low": 15.61,
+      "forecast": 20.01,
+      "high": 21.75,
+      "corrected": 20.26,
+      "average": 20.5,
+      "models": {
+       "cma_grapes_global": 21.3,
+       "ecmwf_ifs025": 21.2,
+       "gem_seamless": 18.8,
+       "gfs_seamless": 23.4,
+       "icon_seamless": 18.3,
+       "jma_seamless": 22.5,
+       "meteofrance_seamless": 18.4,
+       "ukmo_seamless": 20.1
+      },
+      "test": {
+       "dayahead": 0.78,
+       "best": 1.11,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 12.26,
+      "forecast": 13.79,
+      "high": 15.38,
+      "corrected": 13.9,
+      "average": 13.78,
+      "models": {
+       "cma_grapes_global": 14.5,
+       "ecmwf_ifs025": 13.6,
+       "gem_seamless": 10.1,
+       "gfs_seamless": 15.1,
+       "icon_seamless": 14.2,
+       "jma_seamless": 13.8,
+       "meteofrance_seamless": 14.0,
+       "ukmo_seamless": 14.7
+      },
+      "test": {
+       "dayahead": 1.09,
+       "best": 1.34,
+       "best_model": "ukmo_seamless"
+      }
+     }
+    },
+    {
+     "id": "VILK",
+     "name": "Lucknow",
+     "lat": 26.7606,
+     "lon": 80.8893,
+     "tmax": {
+      "low": 19.51,
+      "forecast": 22.97,
+      "high": 25.12,
+      "corrected": 23.84,
+      "average": 24.2,
+      "models": {
+       "cma_grapes_global": 25.4,
+       "ecmwf_ifs025": 23.7,
+       "gem_seamless": 23.3,
+       "gfs_seamless": 27.9,
+       "icon_seamless": 23.4,
+       "jma_seamless": 24.7,
+       "meteofrance_seamless": 22.8,
+       "ukmo_seamless": 23.5
+      },
+      "test": {
+       "dayahead": 0.92,
+       "best": 1.12,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 13.22,
+      "forecast": 14.78,
+      "high": 16.08,
+      "corrected": 14.28,
+      "average": 15.45,
+      "models": {
+       "cma_grapes_global": 16.4,
+       "ecmwf_ifs025": 15.3,
+       "gem_seamless": 13.9,
+       "gfs_seamless": 18.2,
+       "icon_seamless": 16.2,
+       "jma_seamless": 13.2,
+       "meteofrance_seamless": 16.0,
+       "ukmo_seamless": 14.4
+      },
+      "test": {
+       "dayahead": 0.77,
+       "best": 0.95,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VEPT",
+     "name": "Patna",
+     "lat": 25.5913,
+     "lon": 85.088,
+     "tmax": {
+      "low": 20.09,
+      "forecast": 23.77,
+      "high": 25.97,
+      "corrected": 24.57,
+      "average": 24.41,
+      "models": {
+       "cma_grapes_global": 23.7,
+       "ecmwf_ifs025": 23.4,
+       "gem_seamless": 23.1,
+       "gfs_seamless": 28.5,
+       "icon_seamless": 23.8,
+       "jma_seamless": 25.7,
+       "meteofrance_seamless": 24.2,
+       "ukmo_seamless": 21.7
+      },
+      "test": {
+       "dayahead": 0.92,
+       "best": 1.08,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 14.9,
+      "forecast": 16.2,
+      "high": 17.65,
+      "corrected": 16.19,
+      "average": 16.7,
+      "models": {
+       "cma_grapes_global": 18.1,
+       "ecmwf_ifs025": 15.8,
+       "gem_seamless": 13.0,
+       "gfs_seamless": 19.3,
+       "icon_seamless": 16.8,
+       "jma_seamless": 16.2,
+       "meteofrance_seamless": 17.1,
+       "ukmo_seamless": 17.5
+      },
+      "test": {
+       "dayahead": 0.72,
+       "best": 1.0,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VANP",
+     "name": "Nagpur",
+     "lat": 21.0922,
+     "lon": 79.0472,
+     "tmax": {
+      "low": 26.16,
+      "forecast": 27.1,
+      "high": 28.18,
+      "corrected": 27.23,
+      "average": 27.65,
+      "models": {
+       "cma_grapes_global": 28.1,
+       "ecmwf_ifs025": 27.7,
+       "gem_seamless": 29.3,
+       "gfs_seamless": 27.8,
+       "icon_seamless": 27.9,
+       "jma_seamless": 27.7,
+       "meteofrance_seamless": 27.1,
+       "ukmo_seamless": 27.2
+      },
+      "test": {
+       "dayahead": 0.66,
+       "best": 0.96,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 13.52,
+      "forecast": 15.3,
+      "high": 17.23,
+      "corrected": 15.18,
+      "average": 16.92,
+      "models": {
+       "cma_grapes_global": 19.3,
+       "ecmwf_ifs025": 17.5,
+       "gem_seamless": 13.7,
+       "gfs_seamless": 18.5,
+       "icon_seamless": 14.5,
+       "jma_seamless": 18.1,
+       "meteofrance_seamless": 16.8,
+       "ukmo_seamless": 17.0
+      },
+      "test": {
+       "dayahead": 0.9,
+       "best": 1.49,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VABP",
+     "name": "Bhopal",
+     "lat": 23.2875,
+     "lon": 77.3374,
+     "tmax": {
+      "low": 24.26,
+      "forecast": 25.86,
+      "high": 27.24,
+      "corrected": 26.07,
+      "average": 26.61,
+      "models": {
+       "cma_grapes_global": 27.4,
+       "ecmwf_ifs025": 25.6,
+       "gem_seamless": 27.6,
+       "gfs_seamless": 28.5,
+       "icon_seamless": 26.1,
+       "jma_seamless": 24.9,
+       "meteofrance_seamless": 26.4,
+       "ukmo_seamless": 27.1
+      },
+      "test": {
+       "dayahead": 0.78,
+       "best": 0.94,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 14.92,
+      "forecast": 16.26,
+      "high": 17.84,
+      "corrected": 16.06,
+      "average": 17.61,
+      "models": {
+       "cma_grapes_global": 18.1,
+       "ecmwf_ifs025": 17.2,
+       "gem_seamless": 14.8,
+       "gfs_seamless": 18.6,
+       "icon_seamless": 18.7,
+       "jma_seamless": 16.9,
+       "meteofrance_seamless": 18.6,
+       "ukmo_seamless": 18.0
+      },
+      "test": {
+       "dayahead": 0.86,
+       "best": 1.26,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VEBS",
+     "name": "Bhubaneswar",
+     "lat": 20.2444,
+     "lon": 85.8178,
+     "tmax": {
+      "low": 26.3,
+      "forecast": 27.61,
+      "high": 28.83,
+      "corrected": 27.57,
+      "average": 27.61,
+      "models": {
+       "cma_grapes_global": 27.0,
+       "ecmwf_ifs025": 27.4,
+       "gem_seamless": 30.2,
+       "gfs_seamless": 29.4,
+       "icon_seamless": 28.6,
+       "jma_seamless": 25.6,
+       "meteofrance_seamless": 27.4,
+       "ukmo_seamless": 25.3
+      },
+      "test": {
+       "dayahead": 0.87,
+       "best": 1.02,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 16.68,
+      "forecast": 17.69,
+      "high": 19.02,
+      "corrected": 17.55,
+      "average": 17.91,
+      "models": {
+       "cma_grapes_global": 17.5,
+       "ecmwf_ifs025": 17.8,
+       "gem_seamless": 17.0,
+       "gfs_seamless": 18.5,
+       "icon_seamless": 17.4,
+       "jma_seamless": 17.9,
+       "meteofrance_seamless": 18.2,
+       "ukmo_seamless": 19.0
+      },
+      "test": {
+       "dayahead": 0.76,
+       "best": 0.89,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VEGT",
+     "name": "Guwahati",
+     "lat": 26.1061,
+     "lon": 91.5859,
+     "tmax": {
+      "low": 21.49,
+      "forecast": 24.77,
+      "high": 26.2,
+      "corrected": 25.03,
+      "average": 24.46,
+      "models": {
+       "cma_grapes_global": 24.8,
+       "ecmwf_ifs025": 25.2,
+       "gem_seamless": 21.9,
+       "gfs_seamless": 26.9,
+       "icon_seamless": 23.1,
+       "jma_seamless": 24.7,
+       "meteofrance_seamless": 25.2,
+       "ukmo_seamless": 23.7
+      },
+      "test": {
+       "dayahead": 0.9,
+       "best": 1.22,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 14.92,
+      "forecast": 15.97,
+      "high": 17.29,
+      "corrected": 16.26,
+      "average": 15.89,
+      "models": {
+       "cma_grapes_global": 16.3,
+       "ecmwf_ifs025": 15.3,
+       "gem_seamless": 13.7,
+       "gfs_seamless": 17.2,
+       "icon_seamless": 17.6,
+       "jma_seamless": 14.8,
+       "meteofrance_seamless": 16.7,
+       "ukmo_seamless": 15.5
+      },
+      "test": {
+       "dayahead": 0.6,
+       "best": 0.67,
+       "best_model": "ukmo_seamless"
+      }
+     }
+    },
+    {
+     "id": "VOCI",
+     "name": "Kochi",
+     "lat": 10.15,
+     "lon": 76.4,
+     "tmax": {
+      "low": 33.25,
+      "forecast": 34.26,
+      "high": 35.21,
+      "corrected": 34.31,
+      "average": 33.89,
+      "models": {
+       "cma_grapes_global": 34.0,
+       "ecmwf_ifs025": 35.1,
+       "gem_seamless": 34.0,
+       "gfs_seamless": 34.7,
+       "icon_seamless": 35.7,
+       "jma_seamless": 30.8,
+       "meteofrance_seamless": 33.5,
+       "ukmo_seamless": 33.1
+      },
+      "test": {
+       "dayahead": 0.77,
+       "best": 1.13,
+       "best_model": "cma_grapes_global"
+      }
+     },
+     "tmin": {
+      "low": 23.08,
+      "forecast": 24.16,
+      "high": 25.3,
+      "corrected": 24.19,
+      "average": 23.8,
+      "models": {
+       "cma_grapes_global": 24.7,
+       "ecmwf_ifs025": 23.5,
+       "gem_seamless": 24.8,
+       "gfs_seamless": 23.4,
+       "icon_seamless": 23.1,
+       "jma_seamless": 23.0,
+       "meteofrance_seamless": 24.6,
+       "ukmo_seamless": 23.3
+      },
+      "test": {
+       "dayahead": 0.66,
+       "best": 0.82,
+       "best_model": "gem_seamless"
+      }
+     }
+    },
+    {
+     "id": "VOTV",
+     "name": "Thiruvananthapuram",
+     "lat": 8.4667,
+     "lon": 76.95,
+     "tmax": {
+      "low": 30.88,
+      "forecast": 32.25,
+      "high": 34.19,
+      "corrected": 32.64,
+      "average": 33.01,
+      "models": {
+       "cma_grapes_global": 33.4,
+       "ecmwf_ifs025": 33.6,
+       "gem_seamless": 29.9,
+       "gfs_seamless": 33.8,
+       "icon_seamless": 32.8,
+       "jma_seamless": 30.7,
+       "meteofrance_seamless": 35.3,
+       "ukmo_seamless": 33.7
+      },
+      "test": {
+       "dayahead": 0.62,
+       "best": 0.91,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 24.0,
+      "forecast": 25.24,
+      "high": 25.91,
+      "corrected": 25.08,
+      "average": 23.58,
+      "models": {
+       "cma_grapes_global": 22.9,
+       "ecmwf_ifs025": 24.0,
+       "gem_seamless": 24.4,
+       "gfs_seamless": 22.5,
+       "icon_seamless": 24.4,
+       "jma_seamless": 21.9,
+       "meteofrance_seamless": 25.0,
+       "ukmo_seamless": 23.5
+      },
+      "test": {
+       "dayahead": 0.61,
+       "best": 0.83,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VIAR",
+     "name": "Amritsar",
+     "lat": 31.6333,
+     "lon": 74.8667,
+     "tmax": {
+      "low": 11.01,
+      "forecast": 15.28,
+      "high": 17.03,
+      "corrected": 15.59,
+      "average": 16.4,
+      "models": {
+       "cma_grapes_global": 16.3,
+       "ecmwf_ifs025": 15.6,
+       "gem_seamless": 15.7,
+       "gfs_seamless": 18.7,
+       "icon_seamless": 15.9,
+       "jma_seamless": 17.7,
+       "meteofrance_seamless": 15.6,
+       "ukmo_seamless": 15.4
+      },
+      "test": {
+       "dayahead": 1.1,
+       "best": 1.29,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 4.66,
+      "forecast": 6.33,
+      "high": 8.41,
+      "corrected": 6.49,
+      "average": 7.79,
+      "models": {
+       "cma_grapes_global": 7.5,
+       "ecmwf_ifs025": 6.4,
+       "gem_seamless": 3.7,
+       "gfs_seamless": 9.5,
+       "icon_seamless": 7.9,
+       "jma_seamless": 12.0,
+       "meteofrance_seamless": 6.3,
+       "ukmo_seamless": 8.6
+      },
+      "test": {
+       "dayahead": 1.1,
+       "best": 1.32,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VOMD",
+     "name": "Madurai",
+     "lat": 9.8345,
+     "lon": 78.0934,
+     "tmax": {
+      "low": 31.95,
+      "forecast": 33.28,
+      "high": 34.6,
+      "corrected": 33.81,
+      "average": 31.96,
+      "models": {
+       "cma_grapes_global": 31.1,
+       "ecmwf_ifs025": 31.3,
+       "gem_seamless": 32.4,
+       "gfs_seamless": 32.4,
+       "icon_seamless": 30.4,
+       "jma_seamless": 29.2,
+       "meteofrance_seamless": 32.8,
+       "ukmo_seamless": 33.9
+      },
+      "test": {
+       "dayahead": 0.75,
+       "best": 1.09,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 22.34,
+      "forecast": 23.61,
+      "high": 24.68,
+      "corrected": 23.63,
+      "average": 22.1,
+      "models": {
+       "cma_grapes_global": 21.6,
+       "ecmwf_ifs025": 22.6,
+       "gem_seamless": 20.6,
+       "gfs_seamless": 21.9,
+       "icon_seamless": 22.3,
+       "jma_seamless": 22.3,
+       "meteofrance_seamless": 23.2,
+       "ukmo_seamless": 22.3
+      },
+      "test": {
+       "dayahead": 0.7,
+       "best": 0.89,
+       "best_model": "jma_seamless"
+      }
+     }
+    },
+    {
+     "id": "VERC",
+     "name": "Ranchi",
+     "lat": 23.3142,
+     "lon": 85.3217,
+     "tmax": {
+      "low": 23.48,
+      "forecast": 24.93,
+      "high": 26.57,
+      "corrected": 25.51,
+      "average": 25.31,
+      "models": {
+       "cma_grapes_global": 26.1,
+       "ecmwf_ifs025": 24.1,
+       "gem_seamless": 25.5,
+       "gfs_seamless": 26.6,
+       "icon_seamless": 22.5,
+       "jma_seamless": 25.5,
+       "meteofrance_seamless": 25.6,
+       "ukmo_seamless": 25.5
+      },
+      "test": {
+       "dayahead": 0.74,
+       "best": 0.91,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 12.2,
+      "forecast": 13.32,
+      "high": 14.74,
+      "corrected": 13.26,
+      "average": 15.29,
+      "models": {
+       "cma_grapes_global": 16.4,
+       "ecmwf_ifs025": 15.6,
+       "gem_seamless": 14.5,
+       "gfs_seamless": 17.4,
+       "icon_seamless": 15.3,
+       "jma_seamless": 14.2,
+       "meteofrance_seamless": 16.1,
+       "ukmo_seamless": 12.8
+      },
+      "test": {
+       "dayahead": 0.79,
+       "best": 1.04,
+       "best_model": "ukmo_seamless"
+      }
+     }
+    },
+    {
+     "id": "VEBN",
+     "name": "Varanasi",
+     "lat": 25.4524,
+     "lon": 82.8593,
+     "tmax": {
+      "low": 22.7,
+      "forecast": 24.84,
+      "high": 26.64,
+      "corrected": 25.34,
+      "average": 25.34,
+      "models": {
+       "cma_grapes_global": 27.1,
+       "ecmwf_ifs025": 25.3,
+       "gem_seamless": 25.5,
+       "gfs_seamless": 29.0,
+       "icon_seamless": 24.6,
+       "jma_seamless": 25.1,
+       "meteofrance_seamless": 25.3,
+       "ukmo_seamless": 24.0
+      },
+      "test": {
+       "dayahead": 1.01,
+       "best": 1.19,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 14.11,
+      "forecast": 15.43,
+      "high": 17.2,
+      "corrected": 15.68,
+      "average": 16.14,
+      "models": {
+       "cma_grapes_global": 17.8,
+       "ecmwf_ifs025": 16.4,
+       "gem_seamless": 13.4,
+       "gfs_seamless": 16.3,
+       "icon_seamless": 15.7,
+       "jma_seamless": 18.0,
+       "meteofrance_seamless": 16.2,
+       "ukmo_seamless": 15.3
+      },
+      "test": {
+       "dayahead": 0.84,
+       "best": 0.99,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VAID",
+     "name": "Indore",
+     "lat": 22.7218,
+     "lon": 75.8011,
+     "tmax": {
+      "low": 25.33,
+      "forecast": 26.79,
+      "high": 28.1,
+      "corrected": 26.99,
+      "average": 27.21,
+      "models": {
+       "cma_grapes_global": 26.9,
+       "ecmwf_ifs025": 26.4,
+       "gem_seamless": 28.1,
+       "gfs_seamless": 27.4,
+       "icon_seamless": 26.4,
+       "jma_seamless": 26.7,
+       "meteofrance_seamless": 28.4,
+       "ukmo_seamless": 27.9
+      },
+      "test": {
+       "dayahead": 0.74,
+       "best": 0.91,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 14.0,
+      "forecast": 15.23,
+      "high": 17.21,
+      "corrected": 15.23,
+      "average": 16.56,
+      "models": {
+       "cma_grapes_global": 18.6,
+       "ecmwf_ifs025": 15.9,
+       "gem_seamless": 15.1,
+       "gfs_seamless": 16.5,
+       "icon_seamless": 16.3,
+       "jma_seamless": 16.3,
+       "meteofrance_seamless": 17.7,
+       "ukmo_seamless": 16.1
+      },
+      "test": {
+       "dayahead": 0.85,
+       "best": 1.07,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VOCB",
+     "name": "Coimbatore",
+     "lat": 11.03,
+     "lon": 77.0434,
+     "tmax": {
+      "low": 30.76,
+      "forecast": 31.65,
+      "high": 32.75,
+      "corrected": 31.89,
+      "average": 30.7,
+      "models": {
+       "cma_grapes_global": 29.6,
+       "ecmwf_ifs025": 30.2,
+       "gem_seamless": 30.8,
+       "gfs_seamless": 30.1,
+       "icon_seamless": 31.7,
+       "jma_seamless": 30.0,
+       "meteofrance_seamless": 31.6,
+       "ukmo_seamless": 31.8
+      },
+      "test": {
+       "dayahead": 0.72,
+       "best": 0.88,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 20.6,
+      "forecast": 21.66,
+      "high": 22.81,
+      "corrected": 21.65,
+      "average": 20.6,
+      "models": {
+       "cma_grapes_global": 20.4,
+       "ecmwf_ifs025": 21.1,
+       "gem_seamless": 19.7,
+       "gfs_seamless": 19.5,
+       "icon_seamless": 20.0,
+       "jma_seamless": 22.8,
+       "meteofrance_seamless": 22.3,
+       "ukmo_seamless": 19.0
+      },
+      "test": {
+       "dayahead": 0.64,
+       "best": 0.85,
+       "best_model": "jma_seamless"
+      }
+     }
+    }
+   ]
   },
   {
-   "id": "VOHS",
-   "name": "Hyderabad",
-   "lat": 17.2406,
-   "lon": 78.4289,
-   "tmax": {
-    "low": 26.45,
-    "forecast": 27.76,
-    "high": 28.94,
-    "corrected": 27.81,
-    "average": 27.56,
-    "models": {
-     "cma_grapes_global": 26.5,
-     "ecmwf_ifs025": 26.8,
-     "gem_seamless": 28.6,
-     "gfs_seamless": 28.6,
-     "icon_seamless": 27.5,
-     "jma_seamless": 27.0,
-     "meteofrance_seamless": 27.0,
-     "ukmo_seamless": 28.3
+   "day": "2026-12-29",
+   "ahead": 2,
+   "places": [
+    {
+     "id": "VOVZ",
+     "name": "Visakhapatnam",
+     "lat": 17.7222,
+     "lon": 83.2228,
+     "tmax": {
+      "low": 28.29,
+      "forecast": 29.44,
+      "high": 30.56,
+      "corrected": 29.6,
+      "average": 28.95,
+      "models": {
+       "cma_grapes_global": 27.9,
+       "ecmwf_ifs025": 29.2,
+       "gem_seamless": 29.1,
+       "gfs_seamless": 30.0,
+       "icon_seamless": 28.7,
+       "jma_seamless": 27.5,
+       "meteofrance_seamless": 31.0,
+       "ukmo_seamless": 28.2
+      },
+      "test": {
+       "dayahead": 0.87,
+       "best": 1.23,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 20.98,
+      "forecast": 22.33,
+      "high": 23.67,
+      "corrected": 22.19,
+      "average": 22.59,
+      "models": {
+       "cma_grapes_global": 21.7,
+       "ecmwf_ifs025": 22.2,
+       "gem_seamless": 22.9,
+       "gfs_seamless": 20.5,
+       "icon_seamless": 24.1,
+       "jma_seamless": 24.3,
+       "meteofrance_seamless": 23.1,
+       "ukmo_seamless": 21.9
+      },
+      "test": {
+       "dayahead": 0.76,
+       "best": 0.93,
+       "best_model": "cma_grapes_global"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.71,
-     "best": 0.86,
-     "best_model": "ukmo_seamless"
-    }
-   },
-   "tmin": {
-    "low": 14.17,
-    "forecast": 15.56,
-    "high": 17.2,
-    "corrected": 15.54,
-    "average": 16.09,
-    "models": {
-     "cma_grapes_global": 17.9,
-     "ecmwf_ifs025": 17.4,
-     "gem_seamless": 15.3,
-     "gfs_seamless": 15.8,
-     "icon_seamless": 15.8,
-     "jma_seamless": 17.7,
-     "meteofrance_seamless": 15.7,
-     "ukmo_seamless": 13.1
+    {
+     "id": "VOBZ",
+     "name": "Vijayawada",
+     "lat": 16.5304,
+     "lon": 80.7968,
+     "tmax": {
+      "low": 28.53,
+      "forecast": 29.61,
+      "high": 30.66,
+      "corrected": 29.82,
+      "average": 30.4,
+      "models": {
+       "cma_grapes_global": 29.3,
+       "ecmwf_ifs025": 29.7,
+       "gem_seamless": 30.3,
+       "gfs_seamless": 31.2,
+       "icon_seamless": 31.1,
+       "jma_seamless": 30.0,
+       "meteofrance_seamless": 32.0,
+       "ukmo_seamless": 29.6
+      },
+      "test": {
+       "dayahead": 1.01,
+       "best": 1.37,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 21.05,
+      "forecast": 22.62,
+      "high": 23.84,
+      "corrected": 22.53,
+      "average": 22.59,
+      "models": {
+       "cma_grapes_global": 23.0,
+       "ecmwf_ifs025": 22.6,
+       "gem_seamless": 22.1,
+       "gfs_seamless": 20.0,
+       "icon_seamless": 23.1,
+       "jma_seamless": 24.3,
+       "meteofrance_seamless": 23.2,
+       "ukmo_seamless": 22.4
+      },
+      "test": {
+       "dayahead": 0.86,
+       "best": 1.01,
+       "best_model": "ukmo_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.83,
-     "best": 0.96,
-     "best_model": "ecmwf_ifs025"
+    {
+     "id": "VOHS",
+     "name": "Hyderabad",
+     "lat": 17.2406,
+     "lon": 78.4289,
+     "tmax": {
+      "low": 27.33,
+      "forecast": 28.65,
+      "high": 29.93,
+      "corrected": 28.61,
+      "average": 28.56,
+      "models": {
+       "cma_grapes_global": 27.0,
+       "ecmwf_ifs025": 27.9,
+       "gem_seamless": 30.4,
+       "gfs_seamless": 30.4,
+       "icon_seamless": 28.8,
+       "jma_seamless": 26.8,
+       "meteofrance_seamless": 28.4,
+       "ukmo_seamless": 28.8
+      },
+      "test": {
+       "dayahead": 0.77,
+       "best": 1.03,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 15.59,
+      "forecast": 17.38,
+      "high": 19.18,
+      "corrected": 17.31,
+      "average": 17.96,
+      "models": {
+       "cma_grapes_global": 19.1,
+       "ecmwf_ifs025": 17.6,
+       "gem_seamless": 16.2,
+       "gfs_seamless": 17.1,
+       "icon_seamless": 17.5,
+       "jma_seamless": 20.3,
+       "meteofrance_seamless": 18.0,
+       "ukmo_seamless": 17.9
+      },
+      "test": {
+       "dayahead": 0.83,
+       "best": 0.98,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VOMM",
+     "name": "Chennai",
+     "lat": 12.9944,
+     "lon": 80.1805,
+     "tmax": {
+      "low": 28.23,
+      "forecast": 29.54,
+      "high": 30.45,
+      "corrected": 29.72,
+      "average": 29.12,
+      "models": {
+       "cma_grapes_global": 27.8,
+       "ecmwf_ifs025": 28.0,
+       "gem_seamless": 29.6,
+       "gfs_seamless": 30.6,
+       "icon_seamless": 29.0,
+       "jma_seamless": 29.8,
+       "meteofrance_seamless": 29.8,
+       "ukmo_seamless": 28.4
+      },
+      "test": {
+       "dayahead": 0.77,
+       "best": 1.04,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 24.47,
+      "forecast": 25.49,
+      "high": 26.38,
+      "corrected": 25.34,
+      "average": 24.74,
+      "models": {
+       "cma_grapes_global": 24.2,
+       "ecmwf_ifs025": 24.5,
+       "gem_seamless": 25.1,
+       "gfs_seamless": 23.7,
+       "icon_seamless": 25.0,
+       "jma_seamless": 25.3,
+       "meteofrance_seamless": 25.2,
+       "ukmo_seamless": 24.9
+      },
+      "test": {
+       "dayahead": 0.76,
+       "best": 0.9,
+       "best_model": "ukmo_seamless"
+      }
+     }
+    },
+    {
+     "id": "VOBL",
+     "name": "Bengaluru",
+     "lat": 13.1979,
+     "lon": 77.7063,
+     "tmax": {
+      "low": 27.62,
+      "forecast": 28.89,
+      "high": 30.18,
+      "corrected": 29.01,
+      "average": 28.45,
+      "models": {
+       "cma_grapes_global": 25.8,
+       "ecmwf_ifs025": 27.8,
+       "gem_seamless": 29.9,
+       "gfs_seamless": 29.6,
+       "icon_seamless": 29.9,
+       "jma_seamless": 27.1,
+       "meteofrance_seamless": 28.7,
+       "ukmo_seamless": 28.8
+      },
+      "test": {
+       "dayahead": 0.73,
+       "best": 0.92,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 17.33,
+      "forecast": 18.56,
+      "high": 20.1,
+      "corrected": 18.59,
+      "average": 18.55,
+      "models": {
+       "cma_grapes_global": 19.0,
+       "ecmwf_ifs025": 18.5,
+       "gem_seamless": 17.8,
+       "gfs_seamless": 16.4,
+       "icon_seamless": 18.6,
+       "jma_seamless": 20.7,
+       "meteofrance_seamless": 19.4,
+       "ukmo_seamless": 18.0
+      },
+      "test": {
+       "dayahead": 0.62,
+       "best": 0.81,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VABB",
+     "name": "Mumbai",
+     "lat": 19.1005,
+     "lon": 72.8585,
+     "tmax": {
+      "low": 28.87,
+      "forecast": 30.32,
+      "high": 31.65,
+      "corrected": 30.35,
+      "average": 29.12,
+      "models": {
+       "cma_grapes_global": 26.7,
+       "ecmwf_ifs025": 31.6,
+       "gem_seamless": 29.7,
+       "gfs_seamless": 30.7,
+       "icon_seamless": 28.4,
+       "jma_seamless": 29.1,
+       "meteofrance_seamless": 25.4,
+       "ukmo_seamless": 31.4
+      },
+      "test": {
+       "dayahead": 0.66,
+       "best": 0.89,
+       "best_model": "gfs_seamless"
+      }
+     },
+     "tmin": {
+      "low": 21.01,
+      "forecast": 22.25,
+      "high": 23.19,
+      "corrected": 22.14,
+      "average": 20.38,
+      "models": {
+       "cma_grapes_global": 18.1,
+       "ecmwf_ifs025": 20.5,
+       "gem_seamless": 18.3,
+       "gfs_seamless": 23.0,
+       "icon_seamless": 18.7,
+       "jma_seamless": 20.8,
+       "meteofrance_seamless": 22.7,
+       "ukmo_seamless": 20.9
+      },
+      "test": {
+       "dayahead": 0.7,
+       "best": 0.86,
+       "best_model": "gfs_seamless"
+      }
+     }
+    },
+    {
+     "id": "VIDP",
+     "name": "Delhi",
+     "lat": 28.5667,
+     "lon": 77.1167,
+     "tmax": {
+      "low": 11.77,
+      "forecast": 17.2,
+      "high": 19.51,
+      "corrected": 17.78,
+      "average": 18.01,
+      "models": {
+       "cma_grapes_global": 18.5,
+       "ecmwf_ifs025": 17.4,
+       "gem_seamless": 14.0,
+       "gfs_seamless": 21.9,
+       "icon_seamless": 17.1,
+       "jma_seamless": 20.0,
+       "meteofrance_seamless": 16.4,
+       "ukmo_seamless": 18.8
+      },
+      "test": {
+       "dayahead": 1.02,
+       "best": 1.28,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 8.55,
+      "forecast": 9.98,
+      "high": 11.85,
+      "corrected": 10.28,
+      "average": 10.29,
+      "models": {
+       "cma_grapes_global": 10.6,
+       "ecmwf_ifs025": 8.0,
+       "gem_seamless": 5.8,
+       "gfs_seamless": 15.1,
+       "icon_seamless": 9.2,
+       "jma_seamless": 13.8,
+       "meteofrance_seamless": 8.4,
+       "ukmo_seamless": 11.4
+      },
+      "test": {
+       "dayahead": 0.95,
+       "best": 1.37,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VECC",
+     "name": "Kolkata",
+     "lat": 22.6547,
+     "lon": 88.4467,
+     "tmax": {
+      "low": 26.11,
+      "forecast": 27.79,
+      "high": 29.02,
+      "corrected": 28.06,
+      "average": 27.61,
+      "models": {
+       "cma_grapes_global": 26.5,
+       "ecmwf_ifs025": 26.9,
+       "gem_seamless": 28.7,
+       "gfs_seamless": 30.7,
+       "icon_seamless": 28.8,
+       "jma_seamless": 24.5,
+       "meteofrance_seamless": 29.3,
+       "ukmo_seamless": 25.5
+      },
+      "test": {
+       "dayahead": 0.89,
+       "best": 1.07,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 16.9,
+      "forecast": 18.38,
+      "high": 19.67,
+      "corrected": 18.52,
+      "average": 17.29,
+      "models": {
+       "cma_grapes_global": 19.0,
+       "ecmwf_ifs025": 16.7,
+       "gem_seamless": 14.5,
+       "gfs_seamless": 19.4,
+       "icon_seamless": 18.3,
+       "jma_seamless": 15.5,
+       "meteofrance_seamless": 18.0,
+       "ukmo_seamless": 16.9
+      },
+      "test": {
+       "dayahead": 1.03,
+       "best": 1.14,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VAAH",
+     "name": "Ahmedabad",
+     "lat": 23.0772,
+     "lon": 72.6346,
+     "tmax": {
+      "low": 23.82,
+      "forecast": 25.2,
+      "high": 26.54,
+      "corrected": 25.5,
+      "average": 27.02,
+      "models": {
+       "cma_grapes_global": 25.3,
+       "ecmwf_ifs025": 26.7,
+       "gem_seamless": 27.8,
+       "gfs_seamless": 28.9,
+       "icon_seamless": 26.1,
+       "jma_seamless": 26.8,
+       "meteofrance_seamless": 26.9,
+       "ukmo_seamless": 27.7
+      },
+      "test": {
+       "dayahead": 0.73,
+       "best": 1.31,
+       "best_model": "cma_grapes_global"
+      }
+     },
+     "tmin": {
+      "low": 11.73,
+      "forecast": 13.12,
+      "high": 14.83,
+      "corrected": 13.11,
+      "average": 13.55,
+      "models": {
+       "cma_grapes_global": 15.7,
+       "ecmwf_ifs025": 13.8,
+       "gem_seamless": 10.0,
+       "gfs_seamless": 17.6,
+       "icon_seamless": 13.5,
+       "jma_seamless": 13.6,
+       "meteofrance_seamless": 13.6,
+       "ukmo_seamless": 10.6
+      },
+      "test": {
+       "dayahead": 0.75,
+       "best": 0.86,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VIJP",
+     "name": "Jaipur",
+     "lat": 26.8242,
+     "lon": 75.8122,
+     "tmax": {
+      "low": 13.43,
+      "forecast": 18.59,
+      "high": 21.07,
+      "corrected": 19.41,
+      "average": 19.73,
+      "models": {
+       "cma_grapes_global": 20.9,
+       "ecmwf_ifs025": 19.0,
+       "gem_seamless": 17.4,
+       "gfs_seamless": 22.2,
+       "icon_seamless": 18.8,
+       "jma_seamless": 20.6,
+       "meteofrance_seamless": 19.5,
+       "ukmo_seamless": 19.4
+      },
+      "test": {
+       "dayahead": 0.86,
+       "best": 1.22,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 8.01,
+      "forecast": 9.78,
+      "high": 11.84,
+      "corrected": 10.16,
+      "average": 10.1,
+      "models": {
+       "cma_grapes_global": 12.1,
+       "ecmwf_ifs025": 7.9,
+       "gem_seamless": 6.3,
+       "gfs_seamless": 12.7,
+       "icon_seamless": 8.5,
+       "jma_seamless": 12.7,
+       "meteofrance_seamless": 9.8,
+       "ukmo_seamless": 10.8
+      },
+      "test": {
+       "dayahead": 1.04,
+       "best": 1.32,
+       "best_model": "ukmo_seamless"
+      }
+     }
+    },
+    {
+     "id": "VILK",
+     "name": "Lucknow",
+     "lat": 26.7606,
+     "lon": 80.8893,
+     "tmax": {
+      "low": 16.82,
+      "forecast": 21.49,
+      "high": 23.33,
+      "corrected": 22.32,
+      "average": 22.82,
+      "models": {
+       "cma_grapes_global": 22.7,
+       "ecmwf_ifs025": 19.7,
+       "gem_seamless": 22.3,
+       "gfs_seamless": 26.4,
+       "icon_seamless": 22.9,
+       "jma_seamless": 24.2,
+       "meteofrance_seamless": 22.5,
+       "ukmo_seamless": 21.9
+      },
+      "test": {
+       "dayahead": 1.01,
+       "best": 1.26,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 13.19,
+      "forecast": 14.74,
+      "high": 15.93,
+      "corrected": 14.3,
+      "average": 15.52,
+      "models": {
+       "cma_grapes_global": 17.2,
+       "ecmwf_ifs025": 14.1,
+       "gem_seamless": 14.6,
+       "gfs_seamless": 18.9,
+       "icon_seamless": 15.8,
+       "jma_seamless": 13.8,
+       "meteofrance_seamless": 15.3,
+       "ukmo_seamless": 14.5
+      },
+      "test": {
+       "dayahead": 0.83,
+       "best": 1.06,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VEPT",
+     "name": "Patna",
+     "lat": 25.5913,
+     "lon": 85.088,
+     "tmax": {
+      "low": 23.62,
+      "forecast": 25.79,
+      "high": 26.76,
+      "corrected": 25.68,
+      "average": 25.75,
+      "models": {
+       "cma_grapes_global": 25.5,
+       "ecmwf_ifs025": 25.2,
+       "gem_seamless": 24.9,
+       "gfs_seamless": 29.6,
+       "icon_seamless": 25.8,
+       "jma_seamless": 25.9,
+       "meteofrance_seamless": 26.4,
+       "ukmo_seamless": 22.7
+      },
+      "test": {
+       "dayahead": 1.05,
+       "best": 1.15,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 14.08,
+      "forecast": 15.32,
+      "high": 16.93,
+      "corrected": 15.53,
+      "average": 15.94,
+      "models": {
+       "cma_grapes_global": 17.6,
+       "ecmwf_ifs025": 14.4,
+       "gem_seamless": 11.1,
+       "gfs_seamless": 20.4,
+       "icon_seamless": 15.3,
+       "jma_seamless": 15.6,
+       "meteofrance_seamless": 16.6,
+       "ukmo_seamless": 16.5
+      },
+      "test": {
+       "dayahead": 0.76,
+       "best": 1.05,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VANP",
+     "name": "Nagpur",
+     "lat": 21.0922,
+     "lon": 79.0472,
+     "tmax": {
+      "low": 27.95,
+      "forecast": 28.98,
+      "high": 30.2,
+      "corrected": 29.06,
+      "average": 29.65,
+      "models": {
+       "cma_grapes_global": 29.7,
+       "ecmwf_ifs025": 28.9,
+       "gem_seamless": 30.5,
+       "gfs_seamless": 30.8,
+       "icon_seamless": 29.6,
+       "jma_seamless": 29.9,
+       "meteofrance_seamless": 28.8,
+       "ukmo_seamless": 29.0
+      },
+      "test": {
+       "dayahead": 0.78,
+       "best": 1.04,
+       "best_model": "cma_grapes_global"
+      }
+     },
+     "tmin": {
+      "low": 13.85,
+      "forecast": 15.64,
+      "high": 17.34,
+      "corrected": 15.58,
+      "average": 17.25,
+      "models": {
+       "cma_grapes_global": 19.4,
+       "ecmwf_ifs025": 17.8,
+       "gem_seamless": 13.4,
+       "gfs_seamless": 19.7,
+       "icon_seamless": 15.4,
+       "jma_seamless": 17.5,
+       "meteofrance_seamless": 17.0,
+       "ukmo_seamless": 17.8
+      },
+      "test": {
+       "dayahead": 0.98,
+       "best": 1.53,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VABP",
+     "name": "Bhopal",
+     "lat": 23.2875,
+     "lon": 77.3374,
+     "tmax": {
+      "low": 21.16,
+      "forecast": 24.18,
+      "high": 26.1,
+      "corrected": 24.79,
+      "average": 25.52,
+      "models": {
+       "cma_grapes_global": 27.0,
+       "ecmwf_ifs025": 24.2,
+       "gem_seamless": 24.4,
+       "gfs_seamless": 29.2,
+       "icon_seamless": 24.4,
+       "jma_seamless": 25.5,
+       "meteofrance_seamless": 25.9,
+       "ukmo_seamless": 23.6
+      },
+      "test": {
+       "dayahead": 0.85,
+       "best": 1.07,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 13.75,
+      "forecast": 15.18,
+      "high": 16.95,
+      "corrected": 15.16,
+      "average": 16.78,
+      "models": {
+       "cma_grapes_global": 17.9,
+       "ecmwf_ifs025": 15.9,
+       "gem_seamless": 13.8,
+       "gfs_seamless": 19.8,
+       "icon_seamless": 17.1,
+       "jma_seamless": 16.1,
+       "meteofrance_seamless": 17.8,
+       "ukmo_seamless": 15.8
+      },
+      "test": {
+       "dayahead": 0.93,
+       "best": 1.28,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VEBS",
+     "name": "Bhubaneswar",
+     "lat": 20.2444,
+     "lon": 85.8178,
+     "tmax": {
+      "low": 27.6,
+      "forecast": 29.0,
+      "high": 30.07,
+      "corrected": 28.9,
+      "average": 29.06,
+      "models": {
+       "cma_grapes_global": 28.8,
+       "ecmwf_ifs025": 29.0,
+       "gem_seamless": 30.9,
+       "gfs_seamless": 30.9,
+       "icon_seamless": 30.3,
+       "jma_seamless": 26.3,
+       "meteofrance_seamless": 29.3,
+       "ukmo_seamless": 27.0
+      },
+      "test": {
+       "dayahead": 0.99,
+       "best": 1.15,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 17.8,
+      "forecast": 19.25,
+      "high": 20.31,
+      "corrected": 18.94,
+      "average": 19.29,
+      "models": {
+       "cma_grapes_global": 18.4,
+       "ecmwf_ifs025": 18.6,
+       "gem_seamless": 18.4,
+       "gfs_seamless": 19.9,
+       "icon_seamless": 19.0,
+       "jma_seamless": 19.8,
+       "meteofrance_seamless": 19.7,
+       "ukmo_seamless": 20.5
+      },
+      "test": {
+       "dayahead": 0.82,
+       "best": 0.94,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VEGT",
+     "name": "Guwahati",
+     "lat": 26.1061,
+     "lon": 91.5859,
+     "tmax": {
+      "low": 22.01,
+      "forecast": 25.23,
+      "high": 26.64,
+      "corrected": 25.72,
+      "average": 25.18,
+      "models": {
+       "cma_grapes_global": 25.9,
+       "ecmwf_ifs025": 26.1,
+       "gem_seamless": 23.1,
+       "gfs_seamless": 27.8,
+       "icon_seamless": 23.3,
+       "jma_seamless": 25.1,
+       "meteofrance_seamless": 26.2,
+       "ukmo_seamless": 23.9
+      },
+      "test": {
+       "dayahead": 0.98,
+       "best": 1.28,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 14.18,
+      "forecast": 15.52,
+      "high": 16.91,
+      "corrected": 15.87,
+      "average": 15.4,
+      "models": {
+       "cma_grapes_global": 16.7,
+       "ecmwf_ifs025": 15.2,
+       "gem_seamless": 12.8,
+       "gfs_seamless": 16.3,
+       "icon_seamless": 16.3,
+       "jma_seamless": 15.3,
+       "meteofrance_seamless": 16.3,
+       "ukmo_seamless": 14.3
+      },
+      "test": {
+       "dayahead": 0.61,
+       "best": 0.81,
+       "best_model": "ukmo_seamless"
+      }
+     }
+    },
+    {
+     "id": "VOCI",
+     "name": "Kochi",
+     "lat": 10.15,
+     "lon": 76.4,
+     "tmax": {
+      "low": 33.81,
+      "forecast": 34.8,
+      "high": 35.92,
+      "corrected": 34.98,
+      "average": 34.54,
+      "models": {
+       "cma_grapes_global": 34.8,
+       "ecmwf_ifs025": 35.8,
+       "gem_seamless": 35.2,
+       "gfs_seamless": 35.2,
+       "icon_seamless": 35.9,
+       "jma_seamless": 31.6,
+       "meteofrance_seamless": 34.4,
+       "ukmo_seamless": 33.4
+      },
+      "test": {
+       "dayahead": 0.8,
+       "best": 1.24,
+       "best_model": "gfs_seamless"
+      }
+     },
+     "tmin": {
+      "low": 22.44,
+      "forecast": 23.8,
+      "high": 25.02,
+      "corrected": 23.82,
+      "average": 23.3,
+      "models": {
+       "cma_grapes_global": 24.7,
+       "ecmwf_ifs025": 23.6,
+       "gem_seamless": 23.4,
+       "gfs_seamless": 22.6,
+       "icon_seamless": 22.0,
+       "jma_seamless": 22.1,
+       "meteofrance_seamless": 25.1,
+       "ukmo_seamless": 22.9
+      },
+      "test": {
+       "dayahead": 0.68,
+       "best": 0.82,
+       "best_model": "gem_seamless"
+      }
+     }
+    },
+    {
+     "id": "VOTV",
+     "name": "Thiruvananthapuram",
+     "lat": 8.4667,
+     "lon": 76.95,
+     "tmax": {
+      "low": 31.31,
+      "forecast": 32.26,
+      "high": 33.73,
+      "corrected": 32.42,
+      "average": 32.75,
+      "models": {
+       "cma_grapes_global": 31.7,
+       "ecmwf_ifs025": 33.5,
+       "gem_seamless": 30.9,
+       "gfs_seamless": 33.5,
+       "icon_seamless": 33.5,
+       "jma_seamless": 30.1,
+       "meteofrance_seamless": 35.2,
+       "ukmo_seamless": 33.6
+      },
+      "test": {
+       "dayahead": 0.64,
+       "best": 0.95,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 24.77,
+      "forecast": 25.97,
+      "high": 26.83,
+      "corrected": 25.87,
+      "average": 24.34,
+      "models": {
+       "cma_grapes_global": 23.4,
+       "ecmwf_ifs025": 24.5,
+       "gem_seamless": 24.8,
+       "gfs_seamless": 22.9,
+       "icon_seamless": 25.5,
+       "jma_seamless": 23.4,
+       "meteofrance_seamless": 26.2,
+       "ukmo_seamless": 24.0
+      },
+      "test": {
+       "dayahead": 0.64,
+       "best": 0.88,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VIAR",
+     "name": "Amritsar",
+     "lat": 31.6333,
+     "lon": 74.8667,
+     "tmax": {
+      "low": 10.59,
+      "forecast": 13.75,
+      "high": 15.56,
+      "corrected": 14.2,
+      "average": 15.08,
+      "models": {
+       "cma_grapes_global": 15.7,
+       "ecmwf_ifs025": 14.4,
+       "gem_seamless": 14.2,
+       "gfs_seamless": 17.1,
+       "icon_seamless": 14.4,
+       "jma_seamless": 15.8,
+       "meteofrance_seamless": 14.1,
+       "ukmo_seamless": 14.9
+      },
+      "test": {
+       "dayahead": 1.17,
+       "best": 1.32,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 2.31,
+      "forecast": 4.13,
+      "high": 6.47,
+      "corrected": 4.06,
+      "average": 5.28,
+      "models": {
+       "cma_grapes_global": 5.4,
+       "ecmwf_ifs025": 4.2,
+       "gem_seamless": 1.1,
+       "gfs_seamless": 7.0,
+       "icon_seamless": 5.0,
+       "jma_seamless": 8.8,
+       "meteofrance_seamless": 4.5,
+       "ukmo_seamless": 6.2
+      },
+      "test": {
+       "dayahead": 1.15,
+       "best": 1.4,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VOMD",
+     "name": "Madurai",
+     "lat": 9.8345,
+     "lon": 78.0934,
+     "tmax": {
+      "low": 31.5,
+      "forecast": 33.1,
+      "high": 34.5,
+      "corrected": 33.73,
+      "average": 31.89,
+      "models": {
+       "cma_grapes_global": 31.7,
+       "ecmwf_ifs025": 30.6,
+       "gem_seamless": 32.3,
+       "gfs_seamless": 32.6,
+       "icon_seamless": 32.3,
+       "jma_seamless": 30.0,
+       "meteofrance_seamless": 33.5,
+       "ukmo_seamless": 32.1
+      },
+      "test": {
+       "dayahead": 0.82,
+       "best": 1.13,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 24.07,
+      "forecast": 25.16,
+      "high": 26.4,
+      "corrected": 25.4,
+      "average": 23.81,
+      "models": {
+       "cma_grapes_global": 23.0,
+       "ecmwf_ifs025": 23.1,
+       "gem_seamless": 22.7,
+       "gfs_seamless": 22.6,
+       "icon_seamless": 24.5,
+       "jma_seamless": 24.7,
+       "meteofrance_seamless": 26.3,
+       "ukmo_seamless": 23.6
+      },
+      "test": {
+       "dayahead": 0.76,
+       "best": 0.93,
+       "best_model": "jma_seamless"
+      }
+     }
+    },
+    {
+     "id": "VERC",
+     "name": "Ranchi",
+     "lat": 23.3142,
+     "lon": 85.3217,
+     "tmax": {
+      "low": 24.47,
+      "forecast": 25.5,
+      "high": 26.88,
+      "corrected": 25.88,
+      "average": 25.89,
+      "models": {
+       "cma_grapes_global": 26.8,
+       "ecmwf_ifs025": 25.4,
+       "gem_seamless": 26.5,
+       "gfs_seamless": 26.9,
+       "icon_seamless": 25.5,
+       "jma_seamless": 24.5,
+       "meteofrance_seamless": 27.2,
+       "ukmo_seamless": 24.3
+      },
+      "test": {
+       "dayahead": 0.78,
+       "best": 0.95,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 12.5,
+      "forecast": 13.86,
+      "high": 15.59,
+      "corrected": 13.63,
+      "average": 15.61,
+      "models": {
+       "cma_grapes_global": 15.1,
+       "ecmwf_ifs025": 16.4,
+       "gem_seamless": 14.9,
+       "gfs_seamless": 18.4,
+       "icon_seamless": 14.5,
+       "jma_seamless": 14.0,
+       "meteofrance_seamless": 17.3,
+       "ukmo_seamless": 14.3
+      },
+      "test": {
+       "dayahead": 0.82,
+       "best": 1.21,
+       "best_model": "ukmo_seamless"
+      }
+     }
+    },
+    {
+     "id": "VEBN",
+     "name": "Varanasi",
+     "lat": 25.4524,
+     "lon": 82.8593,
+     "tmax": {
+      "low": 22.12,
+      "forecast": 25.69,
+      "high": 27.35,
+      "corrected": 26.08,
+      "average": 26.08,
+      "models": {
+       "cma_grapes_global": 27.7,
+       "ecmwf_ifs025": 25.7,
+       "gem_seamless": 25.3,
+       "gfs_seamless": 29.8,
+       "icon_seamless": 25.6,
+       "jma_seamless": 26.1,
+       "meteofrance_seamless": 26.3,
+       "ukmo_seamless": 22.1
+      },
+      "test": {
+       "dayahead": 1.1,
+       "best": 1.32,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 12.93,
+      "forecast": 14.74,
+      "high": 16.2,
+      "corrected": 14.78,
+      "average": 15.18,
+      "models": {
+       "cma_grapes_global": 17.6,
+       "ecmwf_ifs025": 15.4,
+       "gem_seamless": 13.1,
+       "gfs_seamless": 17.8,
+       "icon_seamless": 13.7,
+       "jma_seamless": 13.8,
+       "meteofrance_seamless": 14.3,
+       "ukmo_seamless": 15.7
+      },
+      "test": {
+       "dayahead": 0.9,
+       "best": 1.12,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
+    },
+    {
+     "id": "VAID",
+     "name": "Indore",
+     "lat": 22.7218,
+     "lon": 75.8011,
+     "tmax": {
+      "low": 23.51,
+      "forecast": 25.96,
+      "high": 27.34,
+      "corrected": 26.0,
+      "average": 26.39,
+      "models": {
+       "cma_grapes_global": 26.9,
+       "ecmwf_ifs025": 25.3,
+       "gem_seamless": 27.2,
+       "gfs_seamless": 28.8,
+       "icon_seamless": 25.6,
+       "jma_seamless": 26.8,
+       "meteofrance_seamless": 25.6,
+       "ukmo_seamless": 24.9
+      },
+      "test": {
+       "dayahead": 0.81,
+       "best": 0.96,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 13.41,
+      "forecast": 14.96,
+      "high": 16.79,
+      "corrected": 15.05,
+      "average": 16.44,
+      "models": {
+       "cma_grapes_global": 18.2,
+       "ecmwf_ifs025": 16.0,
+       "gem_seamless": 14.5,
+       "gfs_seamless": 18.3,
+       "icon_seamless": 15.7,
+       "jma_seamless": 16.2,
+       "meteofrance_seamless": 17.2,
+       "ukmo_seamless": 15.4
+      },
+      "test": {
+       "dayahead": 0.88,
+       "best": 1.12,
+       "best_model": "icon_seamless"
+      }
+     }
+    },
+    {
+     "id": "VOCB",
+     "name": "Coimbatore",
+     "lat": 11.03,
+     "lon": 77.0434,
+     "tmax": {
+      "low": 30.94,
+      "forecast": 31.76,
+      "high": 33.16,
+      "corrected": 32.2,
+      "average": 31.19,
+      "models": {
+       "cma_grapes_global": 30.4,
+       "ecmwf_ifs025": 30.8,
+       "gem_seamless": 31.4,
+       "gfs_seamless": 30.8,
+       "icon_seamless": 32.2,
+       "jma_seamless": 29.1,
+       "meteofrance_seamless": 32.6,
+       "ukmo_seamless": 32.2
+      },
+      "test": {
+       "dayahead": 0.74,
+       "best": 0.98,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 21.88,
+      "forecast": 23.06,
+      "high": 24.47,
+      "corrected": 23.08,
+      "average": 21.84,
+      "models": {
+       "cma_grapes_global": 22.0,
+       "ecmwf_ifs025": 23.2,
+       "gem_seamless": 20.8,
+       "gfs_seamless": 20.0,
+       "icon_seamless": 22.1,
+       "jma_seamless": 23.3,
+       "meteofrance_seamless": 24.0,
+       "ukmo_seamless": 19.3
+      },
+      "test": {
+       "dayahead": 0.67,
+       "best": 0.89,
+       "best_model": "jma_seamless"
+      }
+     }
     }
-   }
+   ]
   },
   {
-   "id": "VOMM",
-   "name": "Chennai",
-   "lat": 12.9944,
-   "lon": 80.1805,
-   "tmax": {
-    "low": 28.89,
-    "forecast": 29.9,
-    "high": 30.79,
-    "corrected": 29.87,
-    "average": 29.28,
-    "models": {
-     "cma_grapes_global": 28.8,
-     "ecmwf_ifs025": 30.0,
-     "gem_seamless": 29.1,
-     "gfs_seamless": 29.3,
-     "icon_seamless": 29.2,
-     "jma_seamless": 28.2,
-     "meteofrance_seamless": 29.8,
-     "ukmo_seamless": 29.6
+   "day": "2026-12-30",
+   "ahead": 3,
+   "places": [
+    {
+     "id": "VOVZ",
+     "name": "Visakhapatnam",
+     "lat": 17.7222,
+     "lon": 83.2228,
+     "tmax": {
+      "low": 28.82,
+      "forecast": 30.07,
+      "high": 30.96,
+      "corrected": 30.24,
+      "average": 29.64,
+      "models": {
+       "cma_grapes_global": 28.0,
+       "ecmwf_ifs025": 30.1,
+       "gem_seamless": 30.0,
+       "gfs_seamless": 30.7,
+       "icon_seamless": 29.4,
+       "jma_seamless": 29.1,
+       "meteofrance_seamless": 31.2,
+       "ukmo_seamless": 28.6
+      },
+      "test": {
+       "dayahead": 0.92,
+       "best": 1.25,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 20.8,
+      "forecast": 22.43,
+      "high": 23.69,
+      "corrected": 22.23,
+      "average": 22.67,
+      "models": {
+       "cma_grapes_global": 21.5,
+       "ecmwf_ifs025": 22.5,
+       "gem_seamless": 22.9,
+       "gfs_seamless": 21.3,
+       "icon_seamless": 23.5,
+       "jma_seamless": 23.8,
+       "meteofrance_seamless": 23.4,
+       "ukmo_seamless": 22.5
+      },
+      "test": {
+       "dayahead": 0.83,
+       "best": 0.97,
+       "best_model": "cma_grapes_global"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.69,
-     "best": 0.87,
-     "best_model": "ukmo_seamless"
-    }
-   },
-   "tmin": {
-    "low": 23.27,
-    "forecast": 24.51,
-    "high": 25.46,
-    "corrected": 24.16,
-    "average": 23.58,
-    "models": {
-     "cma_grapes_global": 22.5,
-     "ecmwf_ifs025": 24.8,
-     "gem_seamless": 22.8,
-     "gfs_seamless": 21.9,
-     "icon_seamless": 22.9,
-     "jma_seamless": 25.1,
-     "meteofrance_seamless": 24.5,
-     "ukmo_seamless": 24.1
+    {
+     "id": "VOBZ",
+     "name": "Vijayawada",
+     "lat": 16.5304,
+     "lon": 80.7968,
+     "tmax": {
+      "low": 30.03,
+      "forecast": 31.07,
+      "high": 32.12,
+      "corrected": 31.37,
+      "average": 31.99,
+      "models": {
+       "cma_grapes_global": 31.4,
+       "ecmwf_ifs025": 31.5,
+       "gem_seamless": 33.3,
+       "gfs_seamless": 32.2,
+       "icon_seamless": 32.0,
+       "jma_seamless": 31.6,
+       "meteofrance_seamless": 32.5,
+       "ukmo_seamless": 31.4
+      },
+      "test": {
+       "dayahead": 1.04,
+       "best": 1.35,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 21.51,
+      "forecast": 22.96,
+      "high": 24.09,
+      "corrected": 22.85,
+      "average": 22.95,
+      "models": {
+       "cma_grapes_global": 23.0,
+       "ecmwf_ifs025": 22.8,
+       "gem_seamless": 22.6,
+       "gfs_seamless": 21.4,
+       "icon_seamless": 23.0,
+       "jma_seamless": 24.2,
+       "meteofrance_seamless": 23.5,
+       "ukmo_seamless": 23.1
+      },
+      "test": {
+       "dayahead": 0.9,
+       "best": 1.03,
+       "best_model": "ukmo_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.71,
-     "best": 0.85,
-     "best_model": "meteofrance_seamless"
-    }
-   }
-  },
-  {
-   "id": "VOBL",
-   "name": "Bengaluru",
-   "lat": 13.1979,
-   "lon": 77.7063,
-   "tmax": {
-    "low": 27.59,
-    "forecast": 29.11,
-    "high": 30.3,
-    "corrected": 29.09,
-    "average": 28.36,
-    "models": {
-     "cma_grapes_global": 26.1,
-     "ecmwf_ifs025": 27.2,
-     "gem_seamless": 29.0,
-     "gfs_seamless": 28.5,
-     "icon_seamless": 30.2,
-     "jma_seamless": 27.9,
-     "meteofrance_seamless": 28.5,
-     "ukmo_seamless": 29.6
+    {
+     "id": "VOHS",
+     "name": "Hyderabad",
+     "lat": 17.2406,
+     "lon": 78.4289,
+     "tmax": {
+      "low": 27.04,
+      "forecast": 28.76,
+      "high": 30.12,
+      "corrected": 28.86,
+      "average": 28.95,
+      "models": {
+       "cma_grapes_global": 27.9,
+       "ecmwf_ifs025": 27.7,
+       "gem_seamless": 30.2,
+       "gfs_seamless": 31.1,
+       "icon_seamless": 29.5,
+       "jma_seamless": 27.7,
+       "meteofrance_seamless": 29.0,
+       "ukmo_seamless": 28.5
+      },
+      "test": {
+       "dayahead": 0.85,
+       "best": 1.06,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 17.12,
+      "forecast": 18.9,
+      "high": 20.32,
+      "corrected": 18.48,
+      "average": 19.23,
+      "models": {
+       "cma_grapes_global": 19.7,
+       "ecmwf_ifs025": 20.1,
+       "gem_seamless": 17.9,
+       "gfs_seamless": 18.9,
+       "icon_seamless": 19.1,
+       "jma_seamless": 20.0,
+       "meteofrance_seamless": 18.0,
+       "ukmo_seamless": 20.1
+      },
+      "test": {
+       "dayahead": 0.85,
+       "best": 0.98,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.67,
-     "best": 0.92,
-     "best_model": "ecmwf_ifs025"
-    }
-   },
-   "tmin": {
-    "low": 15.64,
-    "forecast": 16.76,
-    "high": 18.15,
-    "corrected": 16.62,
-    "average": 16.62,
-    "models": {
-     "cma_grapes_global": 16.6,
-     "ecmwf_ifs025": 16.4,
-     "gem_seamless": 16.2,
-     "gfs_seamless": 15.1,
-     "icon_seamless": 16.4,
-     "jma_seamless": 18.8,
-     "meteofrance_seamless": 18.3,
-     "ukmo_seamless": 15.2
+    {
+     "id": "VOMM",
+     "name": "Chennai",
+     "lat": 12.9944,
+     "lon": 80.1805,
+     "tmax": {
+      "low": 29.07,
+      "forecast": 30.14,
+      "high": 31.01,
+      "corrected": 30.34,
+      "average": 29.71,
+      "models": {
+       "cma_grapes_global": 28.8,
+       "ecmwf_ifs025": 28.4,
+       "gem_seamless": 29.9,
+       "gfs_seamless": 30.2,
+       "icon_seamless": 29.6,
+       "jma_seamless": 30.5,
+       "meteofrance_seamless": 30.5,
+       "ukmo_seamless": 29.8
+      },
+      "test": {
+       "dayahead": 0.79,
+       "best": 1.02,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 24.09,
+      "forecast": 25.6,
+      "high": 26.8,
+      "corrected": 25.5,
+      "average": 24.86,
+      "models": {
+       "cma_grapes_global": 23.7,
+       "ecmwf_ifs025": 24.3,
+       "gem_seamless": 26.0,
+       "gfs_seamless": 24.3,
+       "icon_seamless": 24.9,
+       "jma_seamless": 25.3,
+       "meteofrance_seamless": 25.8,
+       "ukmo_seamless": 24.6
+      },
+      "test": {
+       "dayahead": 0.81,
+       "best": 0.89,
+       "best_model": "ukmo_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.56,
-     "best": 0.72,
-     "best_model": "icon_seamless"
-    }
-   }
-  },
-  {
-   "id": "VABB",
-   "name": "Mumbai",
-   "lat": 19.1005,
-   "lon": 72.8585,
-   "tmax": {
-    "low": 28.15,
-    "forecast": 29.2,
-    "high": 30.4,
-    "corrected": 29.25,
-    "average": 28.1,
-    "models": {
-     "cma_grapes_global": 26.8,
-     "ecmwf_ifs025": 30.2,
-     "gem_seamless": 28.1,
-     "gfs_seamless": 29.5,
-     "icon_seamless": 27.5,
-     "jma_seamless": 28.1,
-     "meteofrance_seamless": 24.4,
-     "ukmo_seamless": 30.1
+    {
+     "id": "VOBL",
+     "name": "Bengaluru",
+     "lat": 13.1979,
+     "lon": 77.7063,
+     "tmax": {
+      "low": 26.7,
+      "forecast": 28.48,
+      "high": 29.72,
+      "corrected": 28.72,
+      "average": 28.34,
+      "models": {
+       "cma_grapes_global": 26.9,
+       "ecmwf_ifs025": 26.8,
+       "gem_seamless": 30.3,
+       "gfs_seamless": 29.1,
+       "icon_seamless": 29.8,
+       "jma_seamless": 26.8,
+       "meteofrance_seamless": 28.9,
+       "ukmo_seamless": 28.1
+      },
+      "test": {
+       "dayahead": 0.79,
+       "best": 0.99,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 18.23,
+      "forecast": 19.62,
+      "high": 20.81,
+      "corrected": 19.41,
+      "average": 19.33,
+      "models": {
+       "cma_grapes_global": 18.0,
+       "ecmwf_ifs025": 19.6,
+       "gem_seamless": 20.0,
+       "gfs_seamless": 18.2,
+       "icon_seamless": 18.8,
+       "jma_seamless": 20.8,
+       "meteofrance_seamless": 20.2,
+       "ukmo_seamless": 19.0
+      },
+      "test": {
+       "dayahead": 0.67,
+       "best": 0.82,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.61,
-     "best": 0.86,
-     "best_model": "gfs_seamless"
-    }
-   },
-   "tmin": {
-    "low": 21.25,
-    "forecast": 22.78,
-    "high": 23.81,
-    "corrected": 22.97,
-    "average": 21.22,
-    "models": {
-     "cma_grapes_global": 20.1,
-     "ecmwf_ifs025": 21.1,
-     "gem_seamless": 19.9,
-     "gfs_seamless": 22.6,
-     "icon_seamless": 20.6,
-     "jma_seamless": 21.9,
-     "meteofrance_seamless": 22.4,
-     "ukmo_seamless": 21.2
+    {
+     "id": "VABB",
+     "name": "Mumbai",
+     "lat": 19.1005,
+     "lon": 72.8585,
+     "tmax": {
+      "low": 30.45,
+      "forecast": 32.44,
+      "high": 33.56,
+      "corrected": 32.33,
+      "average": 31.12,
+      "models": {
+       "cma_grapes_global": 28.0,
+       "ecmwf_ifs025": 33.1,
+       "gem_seamless": 31.8,
+       "gfs_seamless": 33.2,
+       "icon_seamless": 32.9,
+       "jma_seamless": 30.8,
+       "meteofrance_seamless": 26.7,
+       "ukmo_seamless": 32.5
+      },
+      "test": {
+       "dayahead": 0.73,
+       "best": 0.89,
+       "best_model": "gfs_seamless"
+      }
+     },
+     "tmin": {
+      "low": 21.94,
+      "forecast": 23.5,
+      "high": 24.32,
+      "corrected": 23.09,
+      "average": 21.3,
+      "models": {
+       "cma_grapes_global": 18.4,
+       "ecmwf_ifs025": 22.7,
+       "gem_seamless": 18.1,
+       "gfs_seamless": 24.7,
+       "icon_seamless": 19.9,
+       "jma_seamless": 20.6,
+       "meteofrance_seamless": 23.8,
+       "ukmo_seamless": 22.2
+      },
+      "test": {
+       "dayahead": 0.72,
+       "best": 0.9,
+       "best_model": "gfs_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.67,
-     "best": 0.85,
-     "best_model": "meteofrance_seamless"
-    }
-   }
-  },
-  {
-   "id": "VIDP",
-   "name": "Delhi",
-   "lat": 28.5667,
-   "lon": 77.1167,
-   "tmax": {
-    "low": 14.62,
-    "forecast": 18.92,
-    "high": 20.89,
-    "corrected": 19.04,
-    "average": 19.15,
-    "models": {
-     "cma_grapes_global": 19.1,
-     "ecmwf_ifs025": 20.0,
-     "gem_seamless": 16.2,
-     "gfs_seamless": 23.4,
-     "icon_seamless": 17.7,
-     "jma_seamless": 20.9,
-     "meteofrance_seamless": 17.1,
-     "ukmo_seamless": 18.9
+    {
+     "id": "VIDP",
+     "name": "Delhi",
+     "lat": 28.5667,
+     "lon": 77.1167,
+     "tmax": {
+      "low": 11.13,
+      "forecast": 16.55,
+      "high": 18.77,
+      "corrected": 17.04,
+      "average": 17.24,
+      "models": {
+       "cma_grapes_global": 18.8,
+       "ecmwf_ifs025": 16.2,
+       "gem_seamless": 16.0,
+       "gfs_seamless": 19.7,
+       "icon_seamless": 15.8,
+       "jma_seamless": 18.4,
+       "meteofrance_seamless": 15.7,
+       "ukmo_seamless": 17.3
+      },
+      "test": {
+       "dayahead": 1.15,
+       "best": 1.41,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 4.96,
+      "forecast": 6.63,
+      "high": 8.39,
+      "corrected": 6.93,
+      "average": 6.95,
+      "models": {
+       "cma_grapes_global": 8.0,
+       "ecmwf_ifs025": 5.5,
+       "gem_seamless": 3.0,
+       "gfs_seamless": 11.2,
+       "icon_seamless": 5.3,
+       "jma_seamless": 9.6,
+       "meteofrance_seamless": 5.8,
+       "ukmo_seamless": 7.2
+      },
+      "test": {
+       "dayahead": 1.01,
+       "best": 1.44,
+       "best_model": "icon_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.89,
-     "best": 1.14,
-     "best_model": "icon_seamless"
-    }
-   },
-   "tmin": {
-    "low": 13.27,
-    "forecast": 14.59,
-    "high": 15.96,
-    "corrected": 14.55,
-    "average": 14.5,
-    "models": {
-     "cma_grapes_global": 13.2,
-     "ecmwf_ifs025": 13.7,
-     "gem_seamless": 11.3,
-     "gfs_seamless": 18.1,
-     "icon_seamless": 14.4,
-     "jma_seamless": 16.5,
-     "meteofrance_seamless": 14.1,
-     "ukmo_seamless": 14.6
+    {
+     "id": "VECC",
+     "name": "Kolkata",
+     "lat": 22.6547,
+     "lon": 88.4467,
+     "tmax": {
+      "low": 26.26,
+      "forecast": 28.05,
+      "high": 29.56,
+      "corrected": 28.56,
+      "average": 28.24,
+      "models": {
+       "cma_grapes_global": 26.7,
+       "ecmwf_ifs025": 27.5,
+       "gem_seamless": 28.7,
+       "gfs_seamless": 31.2,
+       "icon_seamless": 28.1,
+       "jma_seamless": 27.8,
+       "meteofrance_seamless": 30.3,
+       "ukmo_seamless": 25.6
+      },
+      "test": {
+       "dayahead": 0.96,
+       "best": 1.12,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 16.52,
+      "forecast": 18.43,
+      "high": 19.96,
+      "corrected": 18.63,
+      "average": 17.39,
+      "models": {
+       "cma_grapes_global": 18.5,
+       "ecmwf_ifs025": 17.0,
+       "gem_seamless": 15.9,
+       "gfs_seamless": 20.2,
+       "icon_seamless": 17.1,
+       "jma_seamless": 16.2,
+       "meteofrance_seamless": 17.8,
+       "ukmo_seamless": 16.4
+      },
+      "test": {
+       "dayahead": 1.09,
+       "best": 1.13,
+       "best_model": "icon_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.86,
-     "best": 1.23,
-     "best_model": "icon_seamless"
-    }
-   }
-  },
-  {
-   "id": "VECC",
-   "name": "Kolkata",
-   "lat": 22.6547,
-   "lon": 88.4467,
-   "tmax": {
-    "low": 25.28,
-    "forecast": 26.6,
-    "high": 27.81,
-    "corrected": 26.72,
-    "average": 26.31,
-    "models": {
-     "cma_grapes_global": 25.6,
-     "ecmwf_ifs025": 26.4,
-     "gem_seamless": 27.4,
-     "gfs_seamless": 29.3,
-     "icon_seamless": 27.4,
-     "jma_seamless": 22.5,
-     "meteofrance_seamless": 27.6,
-     "ukmo_seamless": 24.8
+    {
+     "id": "VAAH",
+     "name": "Ahmedabad",
+     "lat": 23.0772,
+     "lon": 72.6346,
+     "tmax": {
+      "low": 22.1,
+      "forecast": 24.61,
+      "high": 25.99,
+      "corrected": 24.73,
+      "average": 26.39,
+      "models": {
+       "cma_grapes_global": 24.6,
+       "ecmwf_ifs025": 26.0,
+       "gem_seamless": 26.0,
+       "gfs_seamless": 28.5,
+       "icon_seamless": 25.4,
+       "jma_seamless": 28.1,
+       "meteofrance_seamless": 25.8,
+       "ukmo_seamless": 26.7
+      },
+      "test": {
+       "dayahead": 0.77,
+       "best": 1.46,
+       "best_model": "cma_grapes_global"
+      }
+     },
+     "tmin": {
+      "low": 12.88,
+      "forecast": 14.86,
+      "high": 16.56,
+      "corrected": 15.06,
+      "average": 15.51,
+      "models": {
+       "cma_grapes_global": 16.3,
+       "ecmwf_ifs025": 16.0,
+       "gem_seamless": 12.3,
+       "gfs_seamless": 17.5,
+       "icon_seamless": 14.2,
+       "jma_seamless": 16.9,
+       "meteofrance_seamless": 16.4,
+       "ukmo_seamless": 14.5
+      },
+      "test": {
+       "dayahead": 0.83,
+       "best": 0.91,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.81,
-     "best": 0.99,
-     "best_model": "icon_seamless"
-    }
-   },
-   "tmin": {
-    "low": 16.31,
-    "forecast": 17.77,
-    "high": 18.77,
-    "corrected": 17.79,
-    "average": 16.81,
-    "models": {
-     "cma_grapes_global": 18.4,
-     "ecmwf_ifs025": 15.9,
-     "gem_seamless": 15.3,
-     "gfs_seamless": 19.5,
-     "icon_seamless": 17.0,
-     "jma_seamless": 15.4,
-     "meteofrance_seamless": 16.9,
-     "ukmo_seamless": 16.1
+    {
+     "id": "VIJP",
+     "name": "Jaipur",
+     "lat": 26.8242,
+     "lon": 75.8122,
+     "tmax": {
+      "low": 12.78,
+      "forecast": 17.9,
+      "high": 20.16,
+      "corrected": 18.61,
+      "average": 19.02,
+      "models": {
+       "cma_grapes_global": 21.2,
+       "ecmwf_ifs025": 18.0,
+       "gem_seamless": 17.6,
+       "gfs_seamless": 21.1,
+       "icon_seamless": 18.4,
+       "jma_seamless": 19.4,
+       "meteofrance_seamless": 18.9,
+       "ukmo_seamless": 17.6
+      },
+      "test": {
+       "dayahead": 0.99,
+       "best": 1.26,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 3.78,
+      "forecast": 6.57,
+      "high": 8.46,
+      "corrected": 6.97,
+      "average": 6.92,
+      "models": {
+       "cma_grapes_global": 9.8,
+       "ecmwf_ifs025": 5.7,
+       "gem_seamless": 2.7,
+       "gfs_seamless": 8.5,
+       "icon_seamless": 5.7,
+       "jma_seamless": 8.8,
+       "meteofrance_seamless": 7.2,
+       "ukmo_seamless": 7.0
+      },
+      "test": {
+       "dayahead": 1.13,
+       "best": 1.27,
+       "best_model": "ukmo_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 1.36,
-     "best": 1.37,
-     "best_model": "icon_seamless"
-    }
-   }
-  },
-  {
-   "id": "VAAH",
-   "name": "Ahmedabad",
-   "lat": 23.0772,
-   "lon": 72.6346,
-   "tmax": {
-    "low": 22.61,
-    "forecast": 23.9,
-    "high": 25.3,
-    "corrected": 24.34,
-    "average": 25.71,
-    "models": {
-     "cma_grapes_global": 25.0,
-     "ecmwf_ifs025": 25.1,
-     "gem_seamless": 26.6,
-     "gfs_seamless": 27.3,
-     "icon_seamless": 25.2,
-     "jma_seamless": 25.0,
-     "meteofrance_seamless": 26.2,
-     "ukmo_seamless": 25.8
+    {
+     "id": "VILK",
+     "name": "Lucknow",
+     "lat": 26.7606,
+     "lon": 80.8893,
+     "tmax": {
+      "low": 15.84,
+      "forecast": 20.44,
+      "high": 22.82,
+      "corrected": 21.44,
+      "average": 22.09,
+      "models": {
+       "cma_grapes_global": 24.1,
+       "ecmwf_ifs025": 20.4,
+       "gem_seamless": 21.6,
+       "gfs_seamless": 24.8,
+       "icon_seamless": 22.0,
+       "jma_seamless": 23.1,
+       "meteofrance_seamless": 20.4,
+       "ukmo_seamless": 20.3
+      },
+      "test": {
+       "dayahead": 1.11,
+       "best": 1.36,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 9.72,
+      "forecast": 11.53,
+      "high": 13.59,
+      "corrected": 11.83,
+      "average": 13.11,
+      "models": {
+       "cma_grapes_global": 16.7,
+       "ecmwf_ifs025": 10.8,
+       "gem_seamless": 9.7,
+       "gfs_seamless": 15.1,
+       "icon_seamless": 11.9,
+       "jma_seamless": 15.8,
+       "meteofrance_seamless": 13.1,
+       "ukmo_seamless": 11.8
+      },
+      "test": {
+       "dayahead": 0.89,
+       "best": 1.13,
+       "best_model": "icon_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.72,
-     "best": 1.17,
-     "best_model": "cma_grapes_global"
-    }
-   },
-   "tmin": {
-    "low": 9.93,
-    "forecast": 11.25,
-    "high": 13.45,
-    "corrected": 11.5,
-    "average": 12.02,
-    "models": {
-     "cma_grapes_global": 14.6,
-     "ecmwf_ifs025": 12.0,
-     "gem_seamless": 6.2,
-     "gfs_seamless": 15.6,
-     "icon_seamless": 12.0,
-     "jma_seamless": 14.1,
-     "meteofrance_seamless": 12.1,
-     "ukmo_seamless": 9.6
+    {
+     "id": "VEPT",
+     "name": "Patna",
+     "lat": 25.5913,
+     "lon": 85.088,
+     "tmax": {
+      "low": 21.29,
+      "forecast": 25.15,
+      "high": 26.69,
+      "corrected": 25.44,
+      "average": 25.66,
+      "models": {
+       "cma_grapes_global": 26.6,
+       "ecmwf_ifs025": 23.5,
+       "gem_seamless": 24.0,
+       "gfs_seamless": 29.3,
+       "icon_seamless": 25.0,
+       "jma_seamless": 27.9,
+       "meteofrance_seamless": 25.3,
+       "ukmo_seamless": 23.7
+      },
+      "test": {
+       "dayahead": 1.19,
+       "best": 1.34,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 13.32,
+      "forecast": 15.21,
+      "high": 16.87,
+      "corrected": 15.4,
+      "average": 15.81,
+      "models": {
+       "cma_grapes_global": 17.2,
+       "ecmwf_ifs025": 14.4,
+       "gem_seamless": 12.8,
+       "gfs_seamless": 18.7,
+       "icon_seamless": 15.6,
+       "jma_seamless": 14.7,
+       "meteofrance_seamless": 16.3,
+       "ukmo_seamless": 16.8
+      },
+      "test": {
+       "dayahead": 0.81,
+       "best": 1.12,
+       "best_model": "icon_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.68,
-     "best": 0.86,
-     "best_model": "ecmwf_ifs025"
-    }
-   }
-  },
-  {
-   "id": "VIJP",
-   "name": "Jaipur",
-   "lat": 26.8242,
-   "lon": 75.8122,
-   "tmax": {
-    "low": 15.61,
-    "forecast": 20.01,
-    "high": 21.75,
-    "corrected": 20.26,
-    "average": 20.5,
-    "models": {
-     "cma_grapes_global": 20.5,
-     "ecmwf_ifs025": 21.2,
-     "gem_seamless": 18.8,
-     "gfs_seamless": 23.5,
-     "icon_seamless": 18.3,
-     "jma_seamless": 22.5,
-     "meteofrance_seamless": 18.4,
-     "ukmo_seamless": 20.1
+    {
+     "id": "VANP",
+     "name": "Nagpur",
+     "lat": 21.0922,
+     "lon": 79.0472,
+     "tmax": {
+      "low": 27.6,
+      "forecast": 29.01,
+      "high": 30.33,
+      "corrected": 29.22,
+      "average": 29.96,
+      "models": {
+       "cma_grapes_global": 29.9,
+       "ecmwf_ifs025": 29.2,
+       "gem_seamless": 30.6,
+       "gfs_seamless": 31.4,
+       "icon_seamless": 29.4,
+       "jma_seamless": 30.6,
+       "meteofrance_seamless": 29.4,
+       "ukmo_seamless": 29.2
+      },
+      "test": {
+       "dayahead": 0.83,
+       "best": 1.09,
+       "best_model": "cma_grapes_global"
+      }
+     },
+     "tmin": {
+      "low": 14.91,
+      "forecast": 17.18,
+      "high": 18.87,
+      "corrected": 17.03,
+      "average": 18.74,
+      "models": {
+       "cma_grapes_global": 21.0,
+       "ecmwf_ifs025": 18.8,
+       "gem_seamless": 18.4,
+       "gfs_seamless": 20.4,
+       "icon_seamless": 15.4,
+       "jma_seamless": 18.9,
+       "meteofrance_seamless": 18.0,
+       "ukmo_seamless": 19.0
+      },
+      "test": {
+       "dayahead": 1.05,
+       "best": 1.61,
+       "best_model": "icon_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.78,
-     "best": 1.11,
-     "best_model": "icon_seamless"
-    }
-   },
-   "tmin": {
-    "low": 12.26,
-    "forecast": 13.79,
-    "high": 15.38,
-    "corrected": 13.9,
-    "average": 13.78,
-    "models": {
-     "cma_grapes_global": 14.5,
-     "ecmwf_ifs025": 13.6,
-     "gem_seamless": 10.1,
-     "gfs_seamless": 15.1,
-     "icon_seamless": 14.2,
-     "jma_seamless": 13.8,
-     "meteofrance_seamless": 14.0,
-     "ukmo_seamless": 14.7
+    {
+     "id": "VABP",
+     "name": "Bhopal",
+     "lat": 23.2875,
+     "lon": 77.3374,
+     "tmax": {
+      "low": 17.35,
+      "forecast": 21.23,
+      "high": 23.32,
+      "corrected": 21.88,
+      "average": 22.83,
+      "models": {
+       "cma_grapes_global": 24.0,
+       "ecmwf_ifs025": 22.2,
+       "gem_seamless": 22.2,
+       "gfs_seamless": 25.3,
+       "icon_seamless": 22.3,
+       "jma_seamless": 21.9,
+       "meteofrance_seamless": 23.5,
+       "ukmo_seamless": 21.2
+      },
+      "test": {
+       "dayahead": 0.89,
+       "best": 1.16,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 11.71,
+      "forecast": 13.3,
+      "high": 15.31,
+      "corrected": 13.55,
+      "average": 15.14,
+      "models": {
+       "cma_grapes_global": 16.4,
+       "ecmwf_ifs025": 14.1,
+       "gem_seamless": 11.7,
+       "gfs_seamless": 16.4,
+       "icon_seamless": 14.2,
+       "jma_seamless": 16.2,
+       "meteofrance_seamless": 16.0,
+       "ukmo_seamless": 16.1
+      },
+      "test": {
+       "dayahead": 0.98,
+       "best": 1.36,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
     },
-    "test": {
-     "dayahead": 1.09,
-     "best": 1.34,
-     "best_model": "ukmo_seamless"
-    }
-   }
-  },
-  {
-   "id": "VILK",
-   "name": "Lucknow",
-   "lat": 26.7606,
-   "lon": 80.8893,
-   "tmax": {
-    "low": 19.51,
-    "forecast": 22.97,
-    "high": 25.12,
-    "corrected": 23.84,
-    "average": 24.2,
-    "models": {
-     "cma_grapes_global": 25.5,
-     "ecmwf_ifs025": 23.7,
-     "gem_seamless": 23.3,
-     "gfs_seamless": 28.2,
-     "icon_seamless": 23.4,
-     "jma_seamless": 24.7,
-     "meteofrance_seamless": 22.8,
-     "ukmo_seamless": 23.5
+    {
+     "id": "VEBS",
+     "name": "Bhubaneswar",
+     "lat": 20.2444,
+     "lon": 85.8178,
+     "tmax": {
+      "low": 27.93,
+      "forecast": 29.7,
+      "high": 31.07,
+      "corrected": 29.75,
+      "average": 29.98,
+      "models": {
+       "cma_grapes_global": 30.2,
+       "ecmwf_ifs025": 29.5,
+       "gem_seamless": 31.8,
+       "gfs_seamless": 31.8,
+       "icon_seamless": 31.1,
+       "jma_seamless": 27.9,
+       "meteofrance_seamless": 30.6,
+       "ukmo_seamless": 26.9
+      },
+      "test": {
+       "dayahead": 1.05,
+       "best": 1.25,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 16.78,
+      "forecast": 18.83,
+      "high": 20.29,
+      "corrected": 18.7,
+      "average": 19.06,
+      "models": {
+       "cma_grapes_global": 18.6,
+       "ecmwf_ifs025": 18.5,
+       "gem_seamless": 19.3,
+       "gfs_seamless": 20.1,
+       "icon_seamless": 16.9,
+       "jma_seamless": 19.4,
+       "meteofrance_seamless": 18.5,
+       "ukmo_seamless": 21.2
+      },
+      "test": {
+       "dayahead": 0.88,
+       "best": 1.02,
+       "best_model": "icon_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.92,
-     "best": 1.12,
-     "best_model": "ecmwf_ifs025"
-    }
-   },
-   "tmin": {
-    "low": 13.22,
-    "forecast": 14.78,
-    "high": 16.08,
-    "corrected": 14.28,
-    "average": 15.45,
-    "models": {
-     "cma_grapes_global": 16.4,
-     "ecmwf_ifs025": 15.3,
-     "gem_seamless": 13.9,
-     "gfs_seamless": 18.2,
-     "icon_seamless": 16.2,
-     "jma_seamless": 13.2,
-     "meteofrance_seamless": 16.0,
-     "ukmo_seamless": 14.4
+    {
+     "id": "VEGT",
+     "name": "Guwahati",
+     "lat": 26.1061,
+     "lon": 91.5859,
+     "tmax": {
+      "low": 20.19,
+      "forecast": 24.89,
+      "high": 26.3,
+      "corrected": 25.42,
+      "average": 24.88,
+      "models": {
+       "cma_grapes_global": 25.3,
+       "ecmwf_ifs025": 25.4,
+       "gem_seamless": 22.9,
+       "gfs_seamless": 27.7,
+       "icon_seamless": 23.6,
+       "jma_seamless": 24.6,
+       "meteofrance_seamless": 26.6,
+       "ukmo_seamless": 22.9
+      },
+      "test": {
+       "dayahead": 1.08,
+       "best": 1.32,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 12.86,
+      "forecast": 14.79,
+      "high": 16.31,
+      "corrected": 15.06,
+      "average": 14.48,
+      "models": {
+       "cma_grapes_global": 15.1,
+       "ecmwf_ifs025": 13.3,
+       "gem_seamless": 11.5,
+       "gfs_seamless": 15.8,
+       "icon_seamless": 15.7,
+       "jma_seamless": 13.3,
+       "meteofrance_seamless": 15.0,
+       "ukmo_seamless": 16.1
+      },
+      "test": {
+       "dayahead": 0.62,
+       "best": 0.85,
+       "best_model": "ukmo_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.77,
-     "best": 0.95,
-     "best_model": "icon_seamless"
-    }
-   }
-  },
-  {
-   "id": "VEPT",
-   "name": "Patna",
-   "lat": 25.5913,
-   "lon": 85.088,
-   "tmax": {
-    "low": 20.09,
-    "forecast": 23.77,
-    "high": 25.97,
-    "corrected": 24.57,
-    "average": 24.41,
-    "models": {
-     "cma_grapes_global": 25.0,
-     "ecmwf_ifs025": 23.4,
-     "gem_seamless": 23.1,
-     "gfs_seamless": 28.9,
-     "icon_seamless": 23.8,
-     "jma_seamless": 25.7,
-     "meteofrance_seamless": 24.2,
-     "ukmo_seamless": 21.7
+    {
+     "id": "VOCI",
+     "name": "Kochi",
+     "lat": 10.15,
+     "lon": 76.4,
+     "tmax": {
+      "low": 33.24,
+      "forecast": 34.61,
+      "high": 35.99,
+      "corrected": 34.94,
+      "average": 34.47,
+      "models": {
+       "cma_grapes_global": 34.3,
+       "ecmwf_ifs025": 35.0,
+       "gem_seamless": 36.4,
+       "gfs_seamless": 34.9,
+       "icon_seamless": 36.4,
+       "jma_seamless": 30.8,
+       "meteofrance_seamless": 34.0,
+       "ukmo_seamless": 34.0
+      },
+      "test": {
+       "dayahead": 0.83,
+       "best": 1.28,
+       "best_model": "gfs_seamless"
+      }
+     },
+     "tmin": {
+      "low": 23.44,
+      "forecast": 24.79,
+      "high": 25.99,
+      "corrected": 24.83,
+      "average": 24.29,
+      "models": {
+       "cma_grapes_global": 25.4,
+       "ecmwf_ifs025": 24.9,
+       "gem_seamless": 24.0,
+       "gfs_seamless": 22.7,
+       "icon_seamless": 24.1,
+       "jma_seamless": 22.8,
+       "meteofrance_seamless": 26.1,
+       "ukmo_seamless": 24.3
+      },
+      "test": {
+       "dayahead": 0.71,
+       "best": 0.9,
+       "best_model": "ukmo_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.92,
-     "best": 1.08,
-     "best_model": "icon_seamless"
-    }
-   },
-   "tmin": {
-    "low": 14.9,
-    "forecast": 16.2,
-    "high": 17.65,
-    "corrected": 16.19,
-    "average": 16.7,
-    "models": {
-     "cma_grapes_global": 17.9,
-     "ecmwf_ifs025": 15.8,
-     "gem_seamless": 13.0,
-     "gfs_seamless": 19.3,
-     "icon_seamless": 16.8,
-     "jma_seamless": 16.2,
-     "meteofrance_seamless": 17.1,
-     "ukmo_seamless": 17.5
+    {
+     "id": "VOTV",
+     "name": "Thiruvananthapuram",
+     "lat": 8.4667,
+     "lon": 76.95,
+     "tmax": {
+      "low": 30.84,
+      "forecast": 32.01,
+      "high": 33.65,
+      "corrected": 32.44,
+      "average": 32.67,
+      "models": {
+       "cma_grapes_global": 33.7,
+       "ecmwf_ifs025": 31.6,
+       "gem_seamless": 31.1,
+       "gfs_seamless": 34.1,
+       "icon_seamless": 32.4,
+       "jma_seamless": 30.2,
+       "meteofrance_seamless": 34.6,
+       "ukmo_seamless": 33.7
+      },
+      "test": {
+       "dayahead": 0.66,
+       "best": 0.92,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 24.79,
+      "forecast": 26.44,
+      "high": 27.37,
+      "corrected": 26.21,
+      "average": 24.68,
+      "models": {
+       "cma_grapes_global": 23.4,
+       "ecmwf_ifs025": 23.8,
+       "gem_seamless": 25.8,
+       "gfs_seamless": 23.6,
+       "icon_seamless": 25.9,
+       "jma_seamless": 23.2,
+       "meteofrance_seamless": 25.7,
+       "ukmo_seamless": 26.0
+      },
+      "test": {
+       "dayahead": 0.66,
+       "best": 0.9,
+       "best_model": "icon_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.72,
-     "best": 1.0,
-     "best_model": "icon_seamless"
-    }
-   }
-  },
-  {
-   "id": "VANP",
-   "name": "Nagpur",
-   "lat": 21.0922,
-   "lon": 79.0472,
-   "tmax": {
-    "low": 26.16,
-    "forecast": 27.1,
-    "high": 28.18,
-    "corrected": 27.23,
-    "average": 27.65,
-    "models": {
-     "cma_grapes_global": 27.2,
-     "ecmwf_ifs025": 27.7,
-     "gem_seamless": 29.3,
-     "gfs_seamless": 28.3,
-     "icon_seamless": 27.9,
-     "jma_seamless": 27.7,
-     "meteofrance_seamless": 27.1,
-     "ukmo_seamless": 27.2
+    {
+     "id": "VIAR",
+     "name": "Amritsar",
+     "lat": 31.6333,
+     "lon": 74.8667,
+     "tmax": {
+      "low": 8.44,
+      "forecast": 13.31,
+      "high": 15.72,
+      "corrected": 14.08,
+      "average": 14.98,
+      "models": {
+       "cma_grapes_global": 15.4,
+       "ecmwf_ifs025": 14.2,
+       "gem_seamless": 14.2,
+       "gfs_seamless": 18.0,
+       "icon_seamless": 13.7,
+       "jma_seamless": 16.8,
+       "meteofrance_seamless": 12.9,
+       "ukmo_seamless": 14.6
+      },
+      "test": {
+       "dayahead": 1.31,
+       "best": 1.4,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 0.21,
+      "forecast": 2.85,
+      "high": 5.44,
+      "corrected": 2.96,
+      "average": 4.1,
+      "models": {
+       "cma_grapes_global": 5.3,
+       "ecmwf_ifs025": 4.0,
+       "gem_seamless": -2.1,
+       "gfs_seamless": 6.0,
+       "icon_seamless": 3.7,
+       "jma_seamless": 7.9,
+       "meteofrance_seamless": 2.9,
+       "ukmo_seamless": 5.1
+      },
+      "test": {
+       "dayahead": 1.19,
+       "best": 1.41,
+       "best_model": "ecmwf_ifs025"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.66,
-     "best": 0.96,
-     "best_model": "ukmo_seamless"
-    }
-   },
-   "tmin": {
-    "low": 13.52,
-    "forecast": 15.3,
-    "high": 17.23,
-    "corrected": 15.18,
-    "average": 16.92,
-    "models": {
-     "cma_grapes_global": 19.3,
-     "ecmwf_ifs025": 17.5,
-     "gem_seamless": 13.7,
-     "gfs_seamless": 18.5,
-     "icon_seamless": 14.5,
-     "jma_seamless": 18.1,
-     "meteofrance_seamless": 16.8,
-     "ukmo_seamless": 17.0
+    {
+     "id": "VOMD",
+     "name": "Madurai",
+     "lat": 9.8345,
+     "lon": 78.0934,
+     "tmax": {
+      "low": 31.52,
+      "forecast": 32.92,
+      "high": 34.08,
+      "corrected": 33.46,
+      "average": 31.68,
+      "models": {
+       "cma_grapes_global": 31.1,
+       "ecmwf_ifs025": 30.4,
+       "gem_seamless": 31.6,
+       "gfs_seamless": 33.0,
+       "icon_seamless": 33.0,
+       "jma_seamless": 29.9,
+       "meteofrance_seamless": 33.2,
+       "ukmo_seamless": 31.2
+      },
+      "test": {
+       "dayahead": 0.87,
+       "best": 1.17,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 24.26,
+      "forecast": 25.5,
+      "high": 26.76,
+      "corrected": 25.75,
+      "average": 24.28,
+      "models": {
+       "cma_grapes_global": 23.2,
+       "ecmwf_ifs025": 23.2,
+       "gem_seamless": 24.1,
+       "gfs_seamless": 23.3,
+       "icon_seamless": 24.3,
+       "jma_seamless": 25.0,
+       "meteofrance_seamless": 26.4,
+       "ukmo_seamless": 24.7
+      },
+      "test": {
+       "dayahead": 0.79,
+       "best": 0.99,
+       "best_model": "jma_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.9,
-     "best": 1.49,
-     "best_model": "icon_seamless"
-    }
-   }
-  },
-  {
-   "id": "VABP",
-   "name": "Bhopal",
-   "lat": 23.2875,
-   "lon": 77.3374,
-   "tmax": {
-    "low": 24.26,
-    "forecast": 25.86,
-    "high": 27.24,
-    "corrected": 26.07,
-    "average": 26.61,
-    "models": {
-     "cma_grapes_global": 26.3,
-     "ecmwf_ifs025": 25.6,
-     "gem_seamless": 27.6,
-     "gfs_seamless": 28.6,
-     "icon_seamless": 26.1,
-     "jma_seamless": 24.9,
-     "meteofrance_seamless": 26.4,
-     "ukmo_seamless": 27.1
+    {
+     "id": "VERC",
+     "name": "Ranchi",
+     "lat": 23.3142,
+     "lon": 85.3217,
+     "tmax": {
+      "low": 24.53,
+      "forecast": 25.54,
+      "high": 27.04,
+      "corrected": 26.03,
+      "average": 26.16,
+      "models": {
+       "cma_grapes_global": 26.6,
+       "ecmwf_ifs025": 24.6,
+       "gem_seamless": 25.9,
+       "gfs_seamless": 27.5,
+       "icon_seamless": 25.9,
+       "jma_seamless": 26.6,
+       "meteofrance_seamless": 27.4,
+       "ukmo_seamless": 24.8
+      },
+      "test": {
+       "dayahead": 0.93,
+       "best": 1.1,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 11.15,
+      "forecast": 13.02,
+      "high": 14.75,
+      "corrected": 13.09,
+      "average": 15.02,
+      "models": {
+       "cma_grapes_global": 15.9,
+       "ecmwf_ifs025": 15.4,
+       "gem_seamless": 12.8,
+       "gfs_seamless": 17.2,
+       "icon_seamless": 13.3,
+       "jma_seamless": 14.1,
+       "meteofrance_seamless": 16.8,
+       "ukmo_seamless": 14.7
+      },
+      "test": {
+       "dayahead": 0.9,
+       "best": 1.12,
+       "best_model": "ukmo_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.78,
-     "best": 0.94,
-     "best_model": "icon_seamless"
-    }
-   },
-   "tmin": {
-    "low": 14.92,
-    "forecast": 16.26,
-    "high": 17.84,
-    "corrected": 16.06,
-    "average": 17.61,
-    "models": {
-     "cma_grapes_global": 18.1,
-     "ecmwf_ifs025": 17.2,
-     "gem_seamless": 14.8,
-     "gfs_seamless": 18.6,
-     "icon_seamless": 18.7,
-     "jma_seamless": 16.9,
-     "meteofrance_seamless": 18.6,
-     "ukmo_seamless": 18.0
+    {
+     "id": "VEBN",
+     "name": "Varanasi",
+     "lat": 25.4524,
+     "lon": 82.8593,
+     "tmax": {
+      "low": 19.14,
+      "forecast": 24.04,
+      "high": 25.7,
+      "corrected": 24.65,
+      "average": 24.65,
+      "models": {
+       "cma_grapes_global": 27.7,
+       "ecmwf_ifs025": 21.7,
+       "gem_seamless": 23.9,
+       "gfs_seamless": 27.6,
+       "icon_seamless": 24.7,
+       "jma_seamless": 26.2,
+       "meteofrance_seamless": 23.1,
+       "ukmo_seamless": 22.3
+      },
+      "test": {
+       "dayahead": 1.24,
+       "best": 1.36,
+       "best_model": "ecmwf_ifs025"
+      }
+     },
+     "tmin": {
+      "low": 11.79,
+      "forecast": 14.1,
+      "high": 15.98,
+      "corrected": 14.62,
+      "average": 14.95,
+      "models": {
+       "cma_grapes_global": 17.3,
+       "ecmwf_ifs025": 12.6,
+       "gem_seamless": 13.1,
+       "gfs_seamless": 17.1,
+       "icon_seamless": 13.9,
+       "jma_seamless": 15.2,
+       "meteofrance_seamless": 15.0,
+       "ukmo_seamless": 15.4
+      },
+      "test": {
+       "dayahead": 0.99,
+       "best": 1.16,
+       "best_model": "ukmo_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.86,
-     "best": 1.26,
-     "best_model": "ecmwf_ifs025"
-    }
-   }
-  },
-  {
-   "id": "VEBS",
-   "name": "Bhubaneswar",
-   "lat": 20.2444,
-   "lon": 85.8178,
-   "tmax": {
-    "low": 26.3,
-    "forecast": 27.61,
-    "high": 28.83,
-    "corrected": 27.57,
-    "average": 27.61,
-    "models": {
-     "cma_grapes_global": 26.8,
-     "ecmwf_ifs025": 27.4,
-     "gem_seamless": 30.2,
-     "gfs_seamless": 29.7,
-     "icon_seamless": 28.6,
-     "jma_seamless": 25.6,
-     "meteofrance_seamless": 27.4,
-     "ukmo_seamless": 25.3
+    {
+     "id": "VAID",
+     "name": "Indore",
+     "lat": 22.7218,
+     "lon": 75.8011,
+     "tmax": {
+      "low": 22.99,
+      "forecast": 24.85,
+      "high": 26.22,
+      "corrected": 24.81,
+      "average": 25.38,
+      "models": {
+       "cma_grapes_global": 25.7,
+       "ecmwf_ifs025": 23.8,
+       "gem_seamless": 25.8,
+       "gfs_seamless": 27.3,
+       "icon_seamless": 24.8,
+       "jma_seamless": 26.1,
+       "meteofrance_seamless": 24.1,
+       "ukmo_seamless": 25.4
+      },
+      "test": {
+       "dayahead": 0.88,
+       "best": 1.09,
+       "best_model": "ukmo_seamless"
+      }
+     },
+     "tmin": {
+      "low": 11.78,
+      "forecast": 13.58,
+      "high": 15.78,
+      "corrected": 13.95,
+      "average": 15.35,
+      "models": {
+       "cma_grapes_global": 17.1,
+       "ecmwf_ifs025": 14.2,
+       "gem_seamless": 12.7,
+       "gfs_seamless": 14.9,
+       "icon_seamless": 14.0,
+       "jma_seamless": 18.0,
+       "meteofrance_seamless": 16.6,
+       "ukmo_seamless": 15.3
+      },
+      "test": {
+       "dayahead": 0.92,
+       "best": 1.16,
+       "best_model": "icon_seamless"
+      }
+     }
     },
-    "test": {
-     "dayahead": 0.87,
-     "best": 1.02,
-     "best_model": "icon_seamless"
+    {
+     "id": "VOCB",
+     "name": "Coimbatore",
+     "lat": 11.03,
+     "lon": 77.0434,
+     "tmax": {
+      "low": 30.16,
+      "forecast": 31.52,
+      "high": 32.69,
+      "corrected": 31.66,
+      "average": 30.75,
+      "models": {
+       "cma_grapes_global": 30.1,
+       "ecmwf_ifs025": 30.4,
+       "gem_seamless": 31.1,
+       "gfs_seamless": 30.2,
+       "icon_seamless": 31.8,
+       "jma_seamless": 29.6,
+       "meteofrance_seamless": 30.0,
+       "ukmo_seamless": 32.8
+      },
+      "test": {
+       "dayahead": 0.75,
+       "best": 1.0,
+       "best_model": "icon_seamless"
+      }
+     },
+     "tmin": {
+      "low": 22.17,
+      "forecast": 23.17,
+      "high": 24.46,
+      "corrected": 23.41,
+      "average": 22.16,
+      "models": {
+       "cma_grapes_global": 22.0,
+       "ecmwf_ifs025": 21.3,
+       "gem_seamless": 22.3,
+       "gfs_seamless": 20.9,
+       "icon_seamless": 22.9,
+       "jma_seamless": 23.6,
+       "meteofrance_seamless": 23.8,
+       "ukmo_seamless": 20.5
+      },
+      "test": {
+       "dayahead": 0.68,
+       "best": 0.91,
+       "best_model": "jma_seamless"
+      }
+     }
     }
-   },
-   "tmin": {
-    "low": 16.68,
-    "forecast": 17.69,
-    "high": 19.02,
-    "corrected": 17.55,
-    "average": 17.91,
-    "models": {
-     "cma_grapes_global": 17.5,
-     "ecmwf_ifs025": 17.8,
-     "gem_seamless": 17.0,
-     "gfs_seamless": 18.5,
-     "icon_seamless": 17.4,
-     "jma_seamless": 17.9,
-     "meteofrance_seamless": 18.2,
-     "ukmo_seamless": 19.0
-    },
-    "test": {
-     "dayahead": 0.76,
-     "best": 0.89,
-     "best_model": "icon_seamless"
-    }
-   }
-  },
-  {
-   "id": "VEGT",
-   "name": "Guwahati",
-   "lat": 26.1061,
-   "lon": 91.5859,
-   "tmax": {
-    "low": 21.49,
-    "forecast": 24.77,
-    "high": 26.2,
-    "corrected": 25.03,
-    "average": 24.46,
-    "models": {
-     "cma_grapes_global": 24.7,
-     "ecmwf_ifs025": 25.2,
-     "gem_seamless": 21.9,
-     "gfs_seamless": 27.2,
-     "icon_seamless": 23.1,
-     "jma_seamless": 24.7,
-     "meteofrance_seamless": 25.2,
-     "ukmo_seamless": 23.7
-    },
-    "test": {
-     "dayahead": 0.9,
-     "best": 1.22,
-     "best_model": "ecmwf_ifs025"
-    }
-   },
-   "tmin": {
-    "low": 14.92,
-    "forecast": 15.97,
-    "high": 17.29,
-    "corrected": 16.26,
-    "average": 15.89,
-    "models": {
-     "cma_grapes_global": 16.3,
-     "ecmwf_ifs025": 15.3,
-     "gem_seamless": 13.7,
-     "gfs_seamless": 17.2,
-     "icon_seamless": 17.6,
-     "jma_seamless": 14.8,
-     "meteofrance_seamless": 16.7,
-     "ukmo_seamless": 15.5
-    },
-    "test": {
-     "dayahead": 0.6,
-     "best": 0.67,
-     "best_model": "ukmo_seamless"
-    }
-   }
-  },
-  {
-   "id": "VOCI",
-   "name": "Kochi",
-   "lat": 10.15,
-   "lon": 76.4,
-   "tmax": {
-    "low": 33.25,
-    "forecast": 34.26,
-    "high": 35.21,
-    "corrected": 34.31,
-    "average": 33.89,
-    "models": {
-     "cma_grapes_global": 34.3,
-     "ecmwf_ifs025": 35.1,
-     "gem_seamless": 34.0,
-     "gfs_seamless": 34.4,
-     "icon_seamless": 35.7,
-     "jma_seamless": 30.8,
-     "meteofrance_seamless": 33.5,
-     "ukmo_seamless": 33.1
-    },
-    "test": {
-     "dayahead": 0.77,
-     "best": 1.13,
-     "best_model": "cma_grapes_global"
-    }
-   },
-   "tmin": {
-    "low": 23.08,
-    "forecast": 24.16,
-    "high": 25.3,
-    "corrected": 24.19,
-    "average": 23.8,
-    "models": {
-     "cma_grapes_global": 24.7,
-     "ecmwf_ifs025": 23.5,
-     "gem_seamless": 24.8,
-     "gfs_seamless": 23.4,
-     "icon_seamless": 23.1,
-     "jma_seamless": 23.0,
-     "meteofrance_seamless": 24.6,
-     "ukmo_seamless": 23.3
-    },
-    "test": {
-     "dayahead": 0.66,
-     "best": 0.82,
-     "best_model": "gem_seamless"
-    }
-   }
-  },
-  {
-   "id": "VOTV",
-   "name": "Thiruvananthapuram",
-   "lat": 8.4667,
-   "lon": 76.95,
-   "tmax": {
-    "low": 30.88,
-    "forecast": 32.25,
-    "high": 34.19,
-    "corrected": 32.64,
-    "average": 33.01,
-    "models": {
-     "cma_grapes_global": 33.7,
-     "ecmwf_ifs025": 33.6,
-     "gem_seamless": 29.9,
-     "gfs_seamless": 34.5,
-     "icon_seamless": 32.8,
-     "jma_seamless": 30.7,
-     "meteofrance_seamless": 35.3,
-     "ukmo_seamless": 33.7
-    },
-    "test": {
-     "dayahead": 0.62,
-     "best": 0.91,
-     "best_model": "icon_seamless"
-    }
-   },
-   "tmin": {
-    "low": 24.0,
-    "forecast": 25.24,
-    "high": 25.91,
-    "corrected": 25.08,
-    "average": 23.58,
-    "models": {
-     "cma_grapes_global": 22.9,
-     "ecmwf_ifs025": 24.0,
-     "gem_seamless": 24.4,
-     "gfs_seamless": 22.5,
-     "icon_seamless": 24.4,
-     "jma_seamless": 21.9,
-     "meteofrance_seamless": 25.0,
-     "ukmo_seamless": 23.5
-    },
-    "test": {
-     "dayahead": 0.61,
-     "best": 0.83,
-     "best_model": "icon_seamless"
-    }
-   }
-  },
-  {
-   "id": "VIAR",
-   "name": "Amritsar",
-   "lat": 31.6333,
-   "lon": 74.8667,
-   "tmax": {
-    "low": 11.01,
-    "forecast": 15.28,
-    "high": 17.03,
-    "corrected": 15.59,
-    "average": 16.4,
-    "models": {
-     "cma_grapes_global": 15.9,
-     "ecmwf_ifs025": 15.6,
-     "gem_seamless": 15.7,
-     "gfs_seamless": 19.6,
-     "icon_seamless": 15.9,
-     "jma_seamless": 17.7,
-     "meteofrance_seamless": 15.6,
-     "ukmo_seamless": 15.4
-    },
-    "test": {
-     "dayahead": 1.1,
-     "best": 1.29,
-     "best_model": "ecmwf_ifs025"
-    }
-   },
-   "tmin": {
-    "low": 4.66,
-    "forecast": 6.33,
-    "high": 8.41,
-    "corrected": 6.49,
-    "average": 7.79,
-    "models": {
-     "cma_grapes_global": 7.5,
-     "ecmwf_ifs025": 6.4,
-     "gem_seamless": 3.7,
-     "gfs_seamless": 9.5,
-     "icon_seamless": 7.9,
-     "jma_seamless": 12.0,
-     "meteofrance_seamless": 6.3,
-     "ukmo_seamless": 8.6
-    },
-    "test": {
-     "dayahead": 1.1,
-     "best": 1.32,
-     "best_model": "ecmwf_ifs025"
-    }
-   }
-  },
-  {
-   "id": "VOMD",
-   "name": "Madurai",
-   "lat": 9.8345,
-   "lon": 78.0934,
-   "tmax": {
-    "low": 31.95,
-    "forecast": 33.28,
-    "high": 34.6,
-    "corrected": 33.81,
-    "average": 31.96,
-    "models": {
-     "cma_grapes_global": 31.5,
-     "ecmwf_ifs025": 31.3,
-     "gem_seamless": 32.4,
-     "gfs_seamless": 32.7,
-     "icon_seamless": 30.4,
-     "jma_seamless": 29.2,
-     "meteofrance_seamless": 32.8,
-     "ukmo_seamless": 33.9
-    },
-    "test": {
-     "dayahead": 0.75,
-     "best": 1.09,
-     "best_model": "icon_seamless"
-    }
-   },
-   "tmin": {
-    "low": 22.34,
-    "forecast": 23.61,
-    "high": 24.68,
-    "corrected": 23.63,
-    "average": 22.1,
-    "models": {
-     "cma_grapes_global": 21.6,
-     "ecmwf_ifs025": 22.6,
-     "gem_seamless": 20.6,
-     "gfs_seamless": 21.9,
-     "icon_seamless": 22.3,
-     "jma_seamless": 22.3,
-     "meteofrance_seamless": 23.2,
-     "ukmo_seamless": 22.3
-    },
-    "test": {
-     "dayahead": 0.7,
-     "best": 0.89,
-     "best_model": "jma_seamless"
-    }
-   }
-  },
-  {
-   "id": "VERC",
-   "name": "Ranchi",
-   "lat": 23.3142,
-   "lon": 85.3217,
-   "tmax": {
-    "low": 23.48,
-    "forecast": 24.93,
-    "high": 26.57,
-    "corrected": 25.51,
-    "average": 25.31,
-    "models": {
-     "cma_grapes_global": 25.2,
-     "ecmwf_ifs025": 24.1,
-     "gem_seamless": 25.5,
-     "gfs_seamless": 27.2,
-     "icon_seamless": 22.5,
-     "jma_seamless": 25.5,
-     "meteofrance_seamless": 25.6,
-     "ukmo_seamless": 25.5
-    },
-    "test": {
-     "dayahead": 0.74,
-     "best": 0.91,
-     "best_model": "ecmwf_ifs025"
-    }
-   },
-   "tmin": {
-    "low": 12.2,
-    "forecast": 13.32,
-    "high": 14.74,
-    "corrected": 13.26,
-    "average": 15.29,
-    "models": {
-     "cma_grapes_global": 16.4,
-     "ecmwf_ifs025": 15.6,
-     "gem_seamless": 14.5,
-     "gfs_seamless": 17.4,
-     "icon_seamless": 15.3,
-     "jma_seamless": 14.2,
-     "meteofrance_seamless": 16.1,
-     "ukmo_seamless": 12.8
-    },
-    "test": {
-     "dayahead": 0.79,
-     "best": 1.04,
-     "best_model": "ukmo_seamless"
-    }
-   }
-  },
-  {
-   "id": "VEBN",
-   "name": "Varanasi",
-   "lat": 25.4524,
-   "lon": 82.8593,
-   "tmax": {
-    "low": 22.7,
-    "forecast": 24.84,
-    "high": 26.64,
-    "corrected": 25.34,
-    "average": 25.34,
-    "models": {
-     "cma_grapes_global": 25.1,
-     "ecmwf_ifs025": 25.3,
-     "gem_seamless": 25.5,
-     "gfs_seamless": 28.7,
-     "icon_seamless": 24.6,
-     "jma_seamless": 25.1,
-     "meteofrance_seamless": 25.3,
-     "ukmo_seamless": 24.0
-    },
-    "test": {
-     "dayahead": 1.01,
-     "best": 1.19,
-     "best_model": "icon_seamless"
-    }
-   },
-   "tmin": {
-    "low": 14.11,
-    "forecast": 15.43,
-    "high": 17.2,
-    "corrected": 15.68,
-    "average": 16.14,
-    "models": {
-     "cma_grapes_global": 17.8,
-     "ecmwf_ifs025": 16.4,
-     "gem_seamless": 13.4,
-     "gfs_seamless": 16.3,
-     "icon_seamless": 15.7,
-     "jma_seamless": 18.0,
-     "meteofrance_seamless": 16.2,
-     "ukmo_seamless": 15.3
-    },
-    "test": {
-     "dayahead": 0.84,
-     "best": 0.99,
-     "best_model": "ecmwf_ifs025"
-    }
-   }
-  },
-  {
-   "id": "VAID",
-   "name": "Indore",
-   "lat": 22.7218,
-   "lon": 75.8011,
-   "tmax": {
-    "low": 25.33,
-    "forecast": 26.79,
-    "high": 28.1,
-    "corrected": 26.99,
-    "average": 27.21,
-    "models": {
-     "cma_grapes_global": 26.5,
-     "ecmwf_ifs025": 26.4,
-     "gem_seamless": 28.1,
-     "gfs_seamless": 27.3,
-     "icon_seamless": 26.4,
-     "jma_seamless": 26.7,
-     "meteofrance_seamless": 28.4,
-     "ukmo_seamless": 27.9
-    },
-    "test": {
-     "dayahead": 0.74,
-     "best": 0.91,
-     "best_model": "ukmo_seamless"
-    }
-   },
-   "tmin": {
-    "low": 14.0,
-    "forecast": 15.23,
-    "high": 17.21,
-    "corrected": 15.23,
-    "average": 16.56,
-    "models": {
-     "cma_grapes_global": 18.6,
-     "ecmwf_ifs025": 15.9,
-     "gem_seamless": 15.1,
-     "gfs_seamless": 16.5,
-     "icon_seamless": 16.3,
-     "jma_seamless": 16.3,
-     "meteofrance_seamless": 17.7,
-     "ukmo_seamless": 16.1
-    },
-    "test": {
-     "dayahead": 0.85,
-     "best": 1.07,
-     "best_model": "icon_seamless"
-    }
-   }
-  },
-  {
-   "id": "VOCB",
-   "name": "Coimbatore",
-   "lat": 11.03,
-   "lon": 77.0434,
-   "tmax": {
-    "low": 30.76,
-    "forecast": 31.65,
-    "high": 32.75,
-    "corrected": 31.89,
-    "average": 30.7,
-    "models": {
-     "cma_grapes_global": 29.6,
-     "ecmwf_ifs025": 30.2,
-     "gem_seamless": 30.8,
-     "gfs_seamless": 30.0,
-     "icon_seamless": 31.7,
-     "jma_seamless": 30.0,
-     "meteofrance_seamless": 31.6,
-     "ukmo_seamless": 31.8
-    },
-    "test": {
-     "dayahead": 0.72,
-     "best": 0.88,
-     "best_model": "ukmo_seamless"
-    }
-   },
-   "tmin": {
-    "low": 20.6,
-    "forecast": 21.66,
-    "high": 22.81,
-    "corrected": 21.65,
-    "average": 20.6,
-    "models": {
-     "cma_grapes_global": 20.4,
-     "ecmwf_ifs025": 21.1,
-     "gem_seamless": 19.7,
-     "gfs_seamless": 19.5,
-     "icon_seamless": 20.0,
-     "jma_seamless": 22.8,
-     "meteofrance_seamless": 22.3,
-     "ukmo_seamless": 19.0
-    },
-    "test": {
-     "dayahead": 0.64,
-     "best": 0.85,
-     "best_model": "jma_seamless"
-    }
-   }
+   ]
   }
  ],
  "record": {}

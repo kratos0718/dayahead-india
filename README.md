@@ -1,7 +1,7 @@
 # DayAhead India
 
-Tomorrow's highest and lowest temperature at 24 Indian airports, how wrong each forecast was, and an open benchmark for
-testing your own. **[See tomorrow's forecast](https://kratos0718.github.io/dayahead-india/)** or read
+The highest and lowest temperature at 24 Indian airports for the next three days, how wrong each forecast was, and an open
+benchmark for testing your own. **[See the forecast](https://kratos0718.github.io/dayahead-india/)** or read
 [how it was tested](https://www.abhinavbuilds.online/writing/correcting-weather-forecasts-india/).
 
 Big weather models often disagree about India. On 10 June 2026 the day-ahead forecasts for Visakhapatnam's high ran
@@ -36,10 +36,34 @@ looks at a forecast, and it changed 16 of the 16,652 values in the 2026 test. I 
 0.78 °C for the high and 0.77 °C for the low, against 0.84 and 0.81 for the simple correction. The table above is
 the first run, as the rules promised.
 
+## Two and three days ahead
+
+Later I asked whether the same model still helps further ahead. The [rules](PROTOCOL.md#two-and-three-days-ahead-rules-written-before-collecting-any-of-it)
+were published before I collected the data, and nothing in the model was changed. Average miss in 2026, in °C:
+
+| Forecast made | High: DayAhead | Simple correction | Best single model | Low: DayAhead | Simple correction | Best single model |
+|---|---|---|---|---|---|---|
+| 1 day before | **0.78** | 0.84 | 1.15 | **0.77** | 0.81 | 1.14 |
+| 2 days before | **0.86** | 0.94 | 1.28 | **0.82** | 0.86 | 1.19 |
+| 3 days before | **0.93** | 1.02 | 1.36 | **0.87** | 0.92 | 1.23 |
+
+DayAhead's forecast from three days before is closer than the best single model's from one day before. Most of that is the
+airport correction, not the machine learning: the simple correction manages it too. The gain over the simple correction
+is 0.07 °C (95% interval 0.05 to 0.10) and 0.09 °C (0.06 to 0.11) for the high two and three days ahead, and 0.04 °C (0.03 to 0.05) and
+0.05 °C (0.03 to 0.07) for the low. The 80% range caught 83 to 84% of the measurements.
+
+**Hot days.** When the simple correction said 40 °C or more (231 to 241 airport-days), DayAhead missed by 0.77, 0.89 and
+0.95 °C at one, two and three days. That is about the same as on other days, and it ran 0.2 to 0.3 °C too warm. On those days it was
+not clearly better than the simple correction: all three intervals include zero.
+
+All three rows use the repaired measurements. While writing this test I noticed that the first one trained on
+one day too many: for the 1st of each month it could learn from the day before, which isn't over when the forecast is made.
+That is fixed. It moved the averages by 0.001 °C.
+
 ## The live record
 
-A test on past data can always hide a mistake. So every evening GitHub runs `daily.py`, which adds a forecast for the
-next day to [`data/live.csv`](data/live.csv) before that day starts. A forecast is never changed after it is made (there is
+A test on past data can always hide a mistake. So every evening GitHub runs `daily.py`, which adds forecasts for the
+next three days to [`data/live.csv`](data/live.csv) before those days start. A forecast is never changed after it is made (there is
 a test for that), and the commit shows when it was published. The page scores it once the airports have reported.
 
 ## Beat it
@@ -50,16 +74,22 @@ The data, the rules and the scoring are open, so any forecast can be measured th
 ```bash
 python score.py --days days.csv        # the airports and days to forecast
 python score.py my_forecast.csv        # columns: station, date, target, forecast
+python score.py my_forecast.csv 3      # the same, for forecasts made three days before
 ```
 
 | Forecast | High | Low | Better than the reference by |
 |---|---|---|---|
-| **DayAhead** | **0.79** | **0.78** | 0.05 and 0.03 |
-| Reference: average of the models, minus its error over the last 30 days | 0.84 | 0.81 | |
+| **DayAhead, 1 day before** | **0.79** | **0.78** | 0.05 and 0.03 |
+| Reference, 1 day before: average of the models, minus its error over the last 30 days | 0.84 | 0.81 | |
+| **DayAhead, 2 days before** | **0.86** | **0.82** | 0.07 and 0.04 |
+| Reference, 2 days before | 0.94 | 0.86 | |
+| **DayAhead, 3 days before** | **0.93** | **0.87** | 0.09 and 0.05 |
+| Reference, 3 days before | 1.02 | 0.92 | |
 
-These are scored on the repaired measurements, so the lows differ a little from the first run above.
+These are scored on the repaired measurements. The one-day rows score the forecasts from the first run.
 
-1. Use only what was known the evening before: forecasts made 24 hours ahead, and measurements up to two days before.
+1. Use only what was known when the forecast is made: model forecasts from 24, 48 or 72 hours before each hour, and
+   measurements up to the day before it is made.
 2. Choose your version on 2025, not on 2026.
 3. Forecast every airport and day. The scorer refuses a file with gaps, because leaving out hard days would lower the error.
 4. An improvement counts when its 95% interval, resampled by whole weeks, stays above zero.
@@ -69,17 +99,18 @@ without code can't be checked. Forecasts published before the day starts, like t
 
 ## How it works
 
-1. `collect.py` gets what each model said 24 hours ahead ([Open-Meteo](https://open-meteo.com/), February 2024 onwards)
+1. `collect.py` gets what each model said 24, 48 and 72 hours ahead ([Open-Meteo](https://open-meteo.com/), February 2024 onwards)
    and what the airports measured ([Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/)).
 2. `model.py` starts from the average of the models minus its recent error. Boosted trees, one linear model for all
    airports and one per airport then predict what is still wrong, and their answers are averaged.
-3. Measurements from the evening before are off limits, because that day isn't over when the forecast is made.
+3. Measurements from the day the forecast is made are off limits, because that day isn't over yet.
 
 ```bash
 pip install -r requirements.txt
 pytest -q
 python model.py choose    # the 2025 comparison
-python daily.py           # forecast tomorrow
+python model.py ahead 3   # the 2026 test, three days ahead
+python daily.py           # forecast the next three days
 ```
 
 ## Limits
@@ -90,7 +121,7 @@ python daily.py           # forecast tomorrow
   and the runway, which is exactly the part that is easy to correct.
 - In the test, the forecast for 18:00 to midnight could use model runs from up to a few hours after the evening
   forecast is made. The high is almost never in those hours. The low sometimes is.
-- Temperature only, one day ahead. For warnings, follow the [India Meteorological Department](https://mausam.imd.gov.in/).
+- Temperature only, up to three days ahead. For warnings, follow the [India Meteorological Department](https://mausam.imd.gov.in/).
 
-The [data](data/README.md) is free to use: about 192,000 forecasts matched with what the airports measured. Forecast data
+The [data](data/README.md) is free to use: about 578,000 forecasts matched with what the airports measured. Forecast data
 from Open-Meteo.com, CC BY 4.0. Code under the MIT licence.

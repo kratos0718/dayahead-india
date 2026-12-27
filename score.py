@@ -1,6 +1,7 @@
 """Score any forecast on the 2026 benchmark.
 
-    python score.py my_forecast.csv
+    python score.py my_forecast.csv        # made one day ahead
+    python score.py my_forecast.csv 3      # made three days ahead
 
 The file needs the columns station, date, target (tmax or tmin) and forecast, with one row for every airport and day
 in the benchmark. `python score.py --days days.csv` writes the list to fill in.
@@ -17,11 +18,11 @@ import model
 KEY = ["station", "date", "target"]
 
 
-def benchmark() -> pd.DataFrame:
+def benchmark(ahead: int = 1) -> pd.DataFrame:
     """Every airport and day of 2026 with a measurement, and the reference: the models' average minus its recent error."""
     parts = []
     for target in model.TARGETS:
-        t = model.table(target)[0]
+        t = model.table(target, ahead)[0]
         t = t[t["date"].between(*model.PERIODS["cleaned"])].dropna(subset=["observed"])
         parts.append(t[["station", "date", "observed", "corrected"]].assign(target=target))
     return pd.concat(parts, ignore_index=True)
@@ -49,7 +50,7 @@ if __name__ == "__main__":
         benchmark()[KEY].to_csv(sys.argv[2], index=False)
     else:
         try:
-            result = score(pd.read_csv(sys.argv[1]), benchmark())
+            result = score(pd.read_csv(sys.argv[1]), benchmark(int(sys.argv[2]) if len(sys.argv) > 2 else 1))
         except ValueError as error:
             sys.exit(str(error))
         for target, r in result.items():

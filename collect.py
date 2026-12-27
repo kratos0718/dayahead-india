@@ -1,8 +1,8 @@
-"""Collect day-ahead forecasts and airport measurements.
+"""Collect forecasts made one, two and three days ahead, and airport measurements.
 
-    python collect.py 2024-02-01 2026-12-26      # fills data/forecasts.csv and data/observed.csv
+    python collect.py 2024-02-01 2026-12-26      # fills data/forecasts*.csv and data/observed.csv
 
-Forecasts: Open-Meteo Previous Runs API. "previous_day1" is what a model said 24 hours before each hour, so
+Forecasts: Open-Meteo Previous Runs API. "previous_day2" is what a model said 48 hours before each hour, so
 nothing here was known only afterwards. Measurements: airport weather reports (METAR) from the Iowa
 Environmental Mesonet. Airports report whole degrees, usually every 30 minutes.
 Days are Indian days (midnight to midnight, UTC+5:30).
@@ -25,6 +25,7 @@ DATA = Path(__file__).parent / "data"
 MODELS = ["ecmwf_ifs025", "gfs_seamless", "icon_seamless", "jma_seamless", "gem_seamless",
           "meteofrance_seamless", "ukmo_seamless", "cma_grapes_global"]
 STATIONS = json.loads((DATA / "stations.json").read_text())  # id -> name, lat, lon
+FORECASTS = {1: "forecasts.csv", 2: "forecasts_day2.csv", 3: "forecasts_day3.csv"}  # days ahead -> file
 IST = timedelta(hours=5, minutes=30)
 # Small airports close at night. A day's high counts if the airport reported in at least 6 of the 8 hours from
 # 10:00 to 17:59, and its low if it reported in at least 4 of the 6 hours from 03:00 to 08:59.
@@ -47,23 +48,26 @@ def get(url: str, params: dict, tries: int = 5) -> str:
     raise AssertionError
 
 
-def forecasts(stations: list[str], start: date, end: date) -> list[dict]:
-    """Highest and lowest temperature each model predicted for each day, one day ahead."""
+def forecasts(stations: list[str], start: date, tomorrow: date) -> dict[int, list[dict]]:
+    """Highest and lowest temperature each model predicted for each day, by how many days ahead it was made."""
+    end = {ahead: tomorrow + timedelta(days=ahead - 1) for ahead in FORECASTS}
     answer = json.loads(get("https://previous-runs-api.open-meteo.com/v1/forecast", {
         "latitude": ",".join(str(STATIONS[s]["lat"]) for s in stations),
         "longitude": ",".join(str(STATIONS[s]["lon"]) for s in stations),
-        "hourly": "temperature_2m_previous_day1", "models": ",".join(MODELS),
-        "start_date": start, "end_date": end, "timezone": "Asia/Kolkata"}))
-    rows = []
+        "hourly": ",".join(f"temperature_2m_previous_day{ahead}" for ahead in FORECASTS), "models": ",".join(MODELS),
+        "start_date": start, "end_date": max(end.values()), "timezone": "Asia/Kolkata"}))
+    rows = {ahead: [] for ahead in FORECASTS}
     # One airport comes back as an object, several as a list in the same order.
     for station, place in zip(stations, answer if isinstance(answer, list) else [answer], strict=True):
         hourly = place["hourly"]
-        for model in MODELS:
-            days = defaultdict(list)
-            for t, value in zip(hourly["time"], hourly[f"temperature_2m_previous_day1_{model}"]):
-                days[t[:10]].append(value)
-            rows += [{"station": station, "date": day, "model": model, "tmax": max(v), "tmin": min(v)}
-                     for day, v in days.items() if None not in v and POSSIBLE[0] < min(v) and max(v) < POSSIBLE[1]]
+        for ahead in FORECASTS:
+            for model in MODELS:
+                days = defaultdict(list)
+                for t, value in zip(hourly["time"], hourly[f"temperature_2m_previous_day{ahead}_{model}"]):
+                    days[t[:10]].append(value)
+                rows[ahead] += [{"station": station, "date": day, "model": model, "tmax": max(v), "tmin": min(v)}
+                                for day, v in days.items() if day <= end[ahead].isoformat() and None not in v
+                                and POSSIBLE[0] < min(v) and max(v) < POSSIBLE[1]]
     return rows
 
 
@@ -115,13 +119,14 @@ def save(name: str, rows: list[dict], key: tuple[str, ...]) -> None:
         writer.writerows(merged[k] for k in sorted(merged))
 
 
-def collect(stations: list[str], start: date, last_forecast: date, last_measured: date) -> None:
-    f, o = forecasts(stations, start, last_forecast), observed(stations, start, last_measured)
-    if f:
-        save("forecasts.csv", f, ("station", "date", "model"))
+def collect(stations: list[str], start: date, tomorrow: date, last_measured: date) -> None:
+    f, o = forecasts(stations, start, tomorrow), observed(stations, start, last_measured)
+    for ahead, rows in f.items():
+        if rows:
+            save(FORECASTS[ahead], rows, ("station", "date", "model"))
     if o:
         save("observed.csv", o, ("station", "date"))
-    print(len(stations), "airports:", len(f), "forecasts,", len(o), "measured days", flush=True)
+    print(len(stations), "airports:", sum(map(len, f.values())), "forecasts,", len(o), "measured days", flush=True)
 
 
 if __name__ == "__main__":

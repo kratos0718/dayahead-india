@@ -3,10 +3,11 @@ const NAMES = { ecmwf_ifs025: 'ECMWF, Europe', gfs_seamless: 'GFS, USA', icon_se
 const $ = id => document.getElementById(id);
 const deg = x => `${x.toFixed(1)}°`;
 const long = d => new Date(d + 'T00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
-let data, target = 'tmax', city = 'VOVZ';
+const AHEAD = { 1: 'One day before', 2: 'Two days before', 3: 'Three days before' };
+let data, today, target = 'tmax', city = 'VOVZ';
 
 function drawMap() {
-  const p = data.places, lat = p.map(c => c.lat), lon = p.map(c => c.lon);
+  const p = today.places, lat = p.map(c => c.lat), lon = p.map(c => c.lon);
   const [n, s, e, w] = [Math.max(...lat), Math.min(...lat), Math.max(...lon), Math.min(...lon)];
   $('map').replaceChildren(...p.map(c => {
     const b = document.createElement('button');
@@ -45,13 +46,13 @@ function spread(labels) {
 }
 
 function drawCity() {
-  const c = data.places.find(x => x.id === city) || data.places[0], f = c[target];
+  const c = today.places.find(x => x.id === city) || today.places[0], f = c[target];
   const said = Object.entries(f.models).sort((a, b) => a[1] - b[1]);
   $('name').textContent = c.name;
   $('big').textContent = deg(f.forecast);
   $('said').textContent = `Eight in ten times it should land between ${deg(f.low)} and ${deg(f.high)}. ` +
     `The ${said.length} weather models say anything from ${deg(said[0][1])} to ${deg(said.at(-1)[1])}.`;
-  $('missed').textContent = `In 2026 DayAhead missed ${c.name}’s ${target === 'tmax' ? 'high' : 'low'} by ${f.test.dayahead.toFixed(2)}° on average. The best weather model here, ${NAMES[f.test.best_model]}, missed by ${f.test.best.toFixed(2)}°.`;
+  $('missed').textContent = `${AHEAD[today.ahead]}, DayAhead missed ${c.name}’s ${target === 'tmax' ? 'high' : 'low'} by ${f.test.dayahead.toFixed(2)}° on average in 2026. The best weather model here, ${NAMES[f.test.best_model]}, missed by ${f.test.best.toFixed(2)}°.`;
   const values = [...said.map(x => x[1]), f.low, f.high], lo = Math.floor(Math.min(...values)) - .5, hi = Math.ceil(Math.max(...values)) + .5;
   const W = $('strip').parentElement.clientWidth < 600 ? 343 : 720, left = W < 600 ? 130 : 190;
   const x = v => left + (v - lo) / (hi - lo) * (W - left - 20), step = Math.ceil((hi - lo) / (W < 600 ? 4 : 9));
@@ -70,12 +71,30 @@ function drawScore() {
   $('rows').innerHTML = Object.keys(h.error).sort((a, b) => h.error[a] - h.error[b]).map(k =>
     `<tr${k === 'dayahead' ? ' class="us"' : ''}><th scope="row">${label[k]}</th><td class="num">${h.error[k].toFixed(2)}°</td><td class="num">${l.error[k].toFixed(2)}°</td></tr>`).join('');
   $('verdict').textContent = data.verdict;
-  const r = data.record.tmax;
-  $('live').textContent = r ? `Live since ${long(data.live_since)}: ${r.forecasts} forecasts of the high checked over ${r.days} ${r.days === 1 ? 'day' : 'days'}. DayAhead missed by ${r.error.forecast.toFixed(2)}° on average, the plain average by ${r.error.average.toFixed(2)}°.`
+  const near = { 1: Object.fromEntries(['highest', 'lowest'].map(t => [t, { error: data.test[t].error }])), ...data.further };
+  $('further').innerHTML = Object.entries(near).map(([a, x]) => `<tr><th scope="row">${AHEAD[a]}</th>` +
+    ['highest', 'lowest'].flatMap(t => ['dayahead', 'average_corrected'].map(k => `<td class="num">${x[t].error[k].toFixed(2)}°</td>`)).join('') + '</tr>').join('');
+  const r = data.record[1]?.tmax;
+  $('live').textContent = r ? `Live since ${long(data.live_since)}: ${r.forecasts} forecasts of the next day’s high checked over ${r.days} ${r.days === 1 ? 'day' : 'days'}. DayAhead missed by ${r.error.forecast.toFixed(2)}° on average, the plain average by ${r.error.average.toFixed(2)}°.`
     : `The live record starts with the forecast for ${long(data.live_since)}. The first score appears once the airports have measured that day.`;
 }
 
+const dayName = (d, weekday, month) => new Date(d + 'T00:00').toLocaleDateString('en-GB', { weekday, day: 'numeric', month });
+
+function drawDays() {
+  $('day').textContent = `${dayName(today.day, 'long', 'long')}, °C`;
+  $('days').replaceChildren(...data.days.map(d => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = dayName(d.day, 'short');
+    b.setAttribute('aria-pressed', d === today);
+    b.onclick = () => { today = d; draw(); $('days').querySelector('[aria-pressed="true"]').focus(); };
+    return b;
+  }));
+}
+
 function draw() {
+  drawDays();
   document.querySelectorAll('[data-t]').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === target));
   drawMap(); drawCity();
 }
@@ -86,7 +105,6 @@ document.fonts?.ready.then(() => data && draw());
 document.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { target = b.dataset.t; draw(); });
 fetch('data.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
   data = d;
-  const day = new Date(d.day + 'T00:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
-  $('day').textContent = `${day}, °C`;
+  today = d.days[0];
   draw(); drawScore();
 }).catch(() => { $('day').textContent = 'The forecast could not be loaded. Please reload the page.'; });

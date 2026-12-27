@@ -1,16 +1,17 @@
 # The data
 
-What eight weather models said a day ahead, and what 24 Indian airports then measured. February 2024 to now, one row
+What eight weather models said one, two and three days ahead, and what 24 Indian airports then measured. February 2024 to now, one row
 per airport and day, updated every evening.
 
 | File | Rows | Columns |
 |---|---|---|
 | `forecasts.csv` | about 192,000 | `station`, `date`, `model`, `tmax`, `tmin`: highest and lowest temperature (°C) the model predicted for that day, 24 hours before each hour |
+| `forecasts_day2.csv`, `forecasts_day3.csv` | about 194,000 and 192,000 | the same, 48 and 72 hours before |
 | `observed.csv` | about 24,700 | `station`, `date`, `tmax`, `tmin`: highest and lowest temperature the airport reported. Empty if it reported too few hours |
 | `stations.json` | 24 | airport code, city, latitude, longitude |
-| `live.csv` | grows daily | DayAhead's own forecasts, with the time each was made (`issued`) |
-| `test_tmax.csv`, `test_tmin.csv` | about 8,300 each | every forecast in the 2026 test, next to the measurement |
-| `result_test.json`, `result_cleaned.json` | | scores of the first run, and of the run after the repairs below |
+| `live.csv` | grows daily | DayAhead's own forecasts, with the time each was made (`issued`) and how many days ahead (`ahead`) |
+| `test_tmax.csv`, `test_tmin.csv` | about 8,300 each | every forecast in the 2026 test, next to the measurement. `_day2` and `_day3` for two and three days ahead |
+| `result_test.json`, `result_cleaned.json` | | scores of the first run, and of the run after the repairs below. `result_day2.json` and `result_day3.json` for further ahead |
 
 A day runs from midnight to midnight in India (UTC+5:30).
 
@@ -32,7 +33,7 @@ print((both["tmax_forecast"] - both["tmax_measured"]).abs().groupby(both["model"
   from 03:00 to 08:59.
 - **Whole degrees.** Airports round to 1 °C.
 - **Models change.** The UK model starts in August 2024, and all of them are upgraded from time to time.
-- `test_*.csv` holds the measurements as they were in the first run, before the typing mistakes were removed.
+- `test_tmax.csv` and `test_tmin.csv` hold the measurements as they were in the first run, before the typing mistakes were removed.
 
 ## Sources
 
