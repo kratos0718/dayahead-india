@@ -1,0 +1,122 @@
+{
+ "VOVZ": {
+  "name": "Visakhapatnam",
+  "lat": 17.7222,
+  "lon": 83.2228
+ },
+ "VOBZ": {
+  "name": "Vijayawada",
+  "lat": 16.5304,
+  "lon": 80.7968
+ },
+ "VOHS": {
+  "name": "Hyderabad",
+  "lat": 17.2406,
+  "lon": 78.4289
+ },
+ "VOMM": {
+  "name": "Chennai",
+  "lat": 12.9944,
+  "lon": 80.1805
+ },
+ "VOBL": {
+  "name": "Bengaluru",
+  "lat": 13.1979,
+  "lon": 77.7063
+ },
+ "VABB": {
+  "name": "Mumbai",
+  "lat": 19.1005,
+  "lon": 72.8585
+ },
+ "VIDP": {
+  "name": "Delhi",
+  "lat": 28.5667,
+  "lon": 77.1167
+ },
+ "VECC": {
+  "name": "Kolkata",
+  "lat": 22.6547,
+  "lon": 88.4467
+ },
+ "VAAH": {
+  "name": "Ahmedabad",
+  "lat": 23.0772,
+  "lon": 72.6346
+ },
+ "VIJP": {
+  "name": "Jaipur",
+  "lat": 26.8242,
+  "lon": 75.8122
+ },
+ "VILK": {
+  "name": "Lucknow",
+  "lat": 26.7606,
+  "lon": 80.8893
+ },
+ "VEPT": {
+  "name": "Patna",
+  "lat": 25.5913,
+  "lon": 85.088
+ },
+ "VANP": {
+  "name": "Nagpur",
+  "lat": 21.0922,
+  "lon": 79.0472
+ },
+ "VABP": {
+  "name": "Bhopal",
+  "lat": 23.2875,
+  "lon": 77.3374
+ },
+ "VEBS": {
+  "name": "Bhubaneswar",
+  "lat": 20.2444,
+  "lon": 85.8178
+ },
+ "VEGT": {
+  "name": "Guwahati",
+  "lat": 26.1061,
+  "lon": 91.5859
+ },
+ "VOCI": {
+  "name": "Kochi",
+  "lat": 10.15,
+  "lon": 76.4
+ },
+ "VOTV": {
+  "name": "Thiruvananthapuram",
+  "lat": 8.4667,
+  "lon": 76.95
+ },
+ "VIAR": {
+  "name": "Amritsar",
+  "lat": 31.6333,
+  "lon": 74.8667
+ },
+ "VISR": {
+  "name": "Srinagar",
+  "lat": 33.9871,
+  "lon": 74.7742
+ },
+ "VOMD": {
+  "name": "Madurai",
+  "lat": 9.8345,
+  "lon": 78.0934
+ },
+ "VAPO": {
+  "name": "Pune",
+  "lat": 18.5814,
+  "lon": 73.9048
+ },
+ "VERC": {
+  "name": "Ranchi",
+  "lat": 23.3142,
+  "lon": 85.3217
+ },
+ "VIJO": {
+  "name": "Jodhpur",
+  "lat": 26.3,
+  "lon": 73.0167
+ }
+}
