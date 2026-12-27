@@ -1,7 +1,10 @@
-"""The two promises that matter: no peeking at the future, and forecasts are never rewritten."""
+"""The promises that matter: no peeking at the future, no rewritten forecasts, and only typing mistakes removed."""
+
+from datetime import datetime, timedelta
 
 import pandas as pd
 
+import collect
 import daily
 import model
 
@@ -33,3 +36,11 @@ def test_a_published_forecast_is_never_changed(tmp_path, monkeypatch):
         return pd.DataFrame({"station": ["VOVZ"], "date": pd.to_datetime(["2026-12-28"]), "target": ["tmax"], "forecast": [value]})
     daily.add_once(made(29.0))
     assert daily.add_once(made(35.0))["forecast"].tolist() == [29.0]
+
+
+def test_a_typo_is_dropped_but_a_storm_stays():
+    def kept(*temperatures):
+        start = datetime(2026, 7, 4)
+        return [t for _, t in collect.without_typos([(start + timedelta(minutes=30 * i), t) for i, t in enumerate(temperatures)])]
+    assert kept(27, 26, 2, 26, 26) == [27, 26, 26, 26]
+    assert kept(37, 37, 25, 24, 25) == [37, 37, 25, 24, 25]

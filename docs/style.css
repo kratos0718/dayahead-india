@@ -2,7 +2,7 @@
  * hero: head left, board right · nav: edge-aligned wordmark and links · footer: credits line · imagery: the product · signature: India set as 24 forecasts at their true positions · wayfind: platform
  * axes: light/mono/cool · posture: committed · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the board carries the page so other sections stay plain */
-/* Hallmark · waive 64: mono is the theme's material */
+/* Hallmark · waive 64 · Wayfind sets every glyph in Chivo Mono · the mono is the theme's material */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -25,6 +25,9 @@ a:hover { color: var(--color-accent); }
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: var(--space-sm) var(--space-lg); border: var(--rule-bar) solid var(--color-ink); font: 800 var(--text-sm)/1 var(--font-body); color: inherit; background: none; text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) steps(1); }
 .btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
 .btn--primary:hover { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-accent-ink); }
+.btn:active, .cells button:active, .map button:active { transform: translateY(1px); }
+.map button:active { transform: translate(-50%, calc(-50% + 1px)); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
 .cells { display: inline-flex; }
 .cells button { min-height: 44px; padding: var(--space-xs) var(--space-md); border: var(--rule-bar) solid var(--color-paper); background: none; color: var(--color-paper); font: 800 var(--text-sm)/1 var(--font-body); cursor: pointer; }
 .cells button + button { margin-left: calc(-1 * var(--rule-bar)); }
@@ -33,7 +36,7 @@ a:hover { color: var(--color-accent); }
 .plate { background: var(--color-ink); color: var(--color-paper); --color-focus: var(--color-accent-2); }
 .plate header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); padding: var(--space-md); border-bottom: var(--rule-bar) solid var(--color-paper); }
 .plate header p { font-weight: 800; }
-.map { position: relative; height: min(33rem, 66svh); margin: var(--space-lg) var(--space-xl) var(--space-lg) var(--space-md); }
+.map { position: relative; height: min(32rem, 62svh); margin: var(--space-xl) var(--space-md) var(--space-xl); }
 .map button { position: absolute; transform: translate(-50%, -50%); display: grid; justify-items: center; min-width: 44px; min-height: 40px; align-content: center; padding: var(--space-2xs); border: 0; background: none; color: var(--color-accent-2); font: 800 var(--text-xl)/1 var(--font-body); letter-spacing: var(--tracking-display); cursor: pointer; }
 .map button small { font-size: 0.6875rem; line-height: 1.2; letter-spacing: 0; color: var(--color-paper); white-space: nowrap; }
 .map button:hover, .map button[aria-pressed="true"] { background: var(--color-accent-2); color: var(--color-ink); z-index: var(--z-raised); }
@@ -61,14 +64,14 @@ tbody th, td { border-bottom: var(--rule-hair) solid var(--color-ink-rule); font
 td.num, th.num { text-align: right; padding-right: 0; padding-left: var(--space-md); white-space: nowrap; }
 td.num { font-weight: 800; font-size: var(--text-lg); color: var(--color-accent-2); }
 tr.us th, tr.us td { background: var(--color-accent-2); color: var(--color-ink); font-weight: 800; }
-tr.us th { padding-left: var(--space-sm); } tr.us td:last-child { padding-right: var(--space-sm); }
+tr > :first-child { padding-left: var(--space-sm); } tr > .num:last-child { padding-right: var(--space-sm); }
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
 .two > div { border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-md); display: grid; gap: var(--space-sm); align-content: start; }
 footer { border-top: var(--rule-bar) solid var(--color-ink); padding-block: var(--space-lg) var(--space-xl); font-size: var(--text-sm); }
 footer .container { display: grid; gap: var(--space-sm); }
 @media (max-width: 60rem) {
   .hero, .city, .two { grid-template-columns: minmax(0, 1fr); }
-  .map { height: 32rem; margin-inline: var(--space-lg) var(--space-xl); }
+  .map { height: 32rem; margin-inline: var(--space-xs); }
 }
 @media (max-width: 40rem) {
   .nav nav { gap: var(--space-md); }

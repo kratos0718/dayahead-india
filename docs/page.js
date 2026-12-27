@@ -2,6 +2,7 @@ const NAMES = { ecmwf_ifs025: 'ECMWF, Europe', gfs_seamless: 'GFS, USA', icon_se
   gem_seamless: 'GEM, Canada', meteofrance_seamless: 'Météo-France', ukmo_seamless: 'Met Office, UK', cma_grapes_global: 'CMA, China' };
 const $ = id => document.getElementById(id);
 const deg = x => `${x.toFixed(1)}°`;
+const long = d => new Date(d + 'T00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 let data, target = 'tmax', city = 'VOVZ';
 
 function drawMap() {
@@ -19,6 +20,28 @@ function drawMap() {
     b.onclick = () => { city = c.id; draw(); };
     return b;
   }));
+  spread([...$('map').children]);
+}
+
+// Cities sit where they are in India, then move just enough that no two labels overlap.
+function spread(labels) {
+  const W = $('map').clientWidth, H = $('map').clientHeight;
+  const box = labels.map(b => ({ b, x: b.offsetLeft, y: b.offsetTop, w: b.offsetWidth + 2, h: b.offsetHeight - 4 }));
+  const inside = o => { o.x = Math.min(W - o.w / 2, Math.max(o.w / 2, o.x)); o.y = Math.min(H, Math.max(0, o.y)); };
+  box.forEach(inside);
+  for (let round = 0; round < 200; round++) {
+    let moved = false;
+    for (let i = 0; i < box.length; i++) for (let j = i + 1; j < box.length; j++) {
+      const p = box[i], q = box[j], dx = q.x - p.x, dy = q.y - p.y;
+      const ox = (p.w + q.w) / 2 - Math.abs(dx), oy = (p.h + q.h) / 2 - Math.abs(dy);
+      if (ox <= 0 || oy <= 0) continue;
+      moved = true;
+      if (ox < oy) { const s = (dx < 0 ? -1 : 1) * ox / 2; p.x -= s; q.x += s; } else { const s = (dy < 0 ? -1 : 1) * oy / 2; p.y -= s; q.y += s; }
+      inside(p); inside(q);
+    }
+    if (!moved) break;
+  }
+  for (const o of box) { o.b.style.left = `${o.x}px`; o.b.style.top = `${o.y}px`; }
 }
 
 function drawCity() {
@@ -29,13 +52,14 @@ function drawCity() {
   $('said').textContent = `Eight in ten times it should land between ${deg(f.low)} and ${deg(f.high)}. ` +
     `The ${said.length} weather models say anything from ${deg(said[0][1])} to ${deg(said.at(-1)[1])}.`;
   const values = [...said.map(x => x[1]), f.low, f.high], lo = Math.floor(Math.min(...values)) - .5, hi = Math.ceil(Math.max(...values)) + .5;
-  const x = v => 190 + (v - lo) / (hi - lo) * 510, step = hi - lo > 9 ? 2 : 1;
+  const W = $('strip').parentElement.clientWidth < 600 ? 343 : 720, left = W < 600 ? 130 : 190;
+  const x = v => left + (v - lo) / (hi - lo) * (W - left - 20), step = Math.ceil((hi - lo) / (W < 600 ? 4 : 9));
   const bottom = 34 + said.length * 30;
   let svg = '';
   for (let v = Math.ceil(lo); v <= hi; v += step) svg += `<line class="axis" x1="${x(v)}" x2="${x(v)}" y1="30" y2="${bottom}"/><text x="${x(v)}" y="${bottom + 22}" text-anchor="middle">${v}°</text>`;
   svg += `<rect class="range" x="${x(f.low)}" y="30" width="${x(f.high) - x(f.low)}" height="${bottom - 30}"/><line class="mark" x1="${x(f.forecast)}" x2="${x(f.forecast)}" y1="22" y2="${bottom}"/><text class="us" x="${x(f.forecast)}" y="14" text-anchor="middle">Repu ${deg(f.forecast)}</text>`;
   said.forEach(([m, v], i) => { const y = 50 + i * 30; svg += `<text class="name" x="0" y="${y + 5}">${NAMES[m]}</text><circle class="dot" cx="${x(v)}" cy="${y}" r="6"><title>${NAMES[m]}: ${deg(v)}</title></circle>`; });
-  $('strip').setAttribute('viewBox', `0 0 720 ${bottom + 30}`);
+  $('strip').setAttribute('viewBox', `0 0 ${W} ${bottom + 30}`);
   $('strip').innerHTML = svg;
 }
 
@@ -46,8 +70,8 @@ function drawScore() {
     `<tr${k === 'repu' ? ' class="us"' : ''}><th scope="row">${label[k]}</th><td class="num">${h.error[k].toFixed(2)}°</td><td class="num">${l.error[k].toFixed(2)}°</td></tr>`).join('');
   $('verdict').textContent = data.verdict;
   const r = data.record.tmax;
-  $('live').textContent = r ? `Live since ${data.live_since}: ${r.forecasts} forecasts of the high checked over ${r.days} ${r.days === 1 ? 'day' : 'days'}. Repu missed by ${r.error.forecast.toFixed(2)}° on average, the plain average by ${r.error.average.toFixed(2)}°.`
-    : `The live record starts with the forecast for ${data.live_since}. The first score appears once the airports have measured that day.`;
+  $('live').textContent = r ? `Live since ${long(data.live_since)}: ${r.forecasts} forecasts of the high checked over ${r.days} ${r.days === 1 ? 'day' : 'days'}. Repu missed by ${r.error.forecast.toFixed(2)}° on average, the plain average by ${r.error.average.toFixed(2)}°.`
+    : `The live record starts with the forecast for ${long(data.live_since)}. The first score appears once the airports have measured that day.`;
 }
 
 function draw() {
@@ -55,6 +79,9 @@ function draw() {
   drawMap(); drawCity();
 }
 
+let width = innerWidth;
+addEventListener('resize', () => { if (data && innerWidth !== width) { width = innerWidth; draw(); } });
+document.fonts?.ready.then(() => data && draw());
 document.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { target = b.dataset.t; draw(); });
 fetch('data.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
   data = d;

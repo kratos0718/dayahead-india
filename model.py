@@ -2,6 +2,7 @@
 
     python model.py choose     # July to December 2025, for picking a version
     python model.py test       # 2026, run once
+    python model.py cleaned    # 2026 again, after typing mistakes in the airport reports were removed
 """
 
 from __future__ import annotations
@@ -21,7 +22,8 @@ DATA = Path(__file__).parent / "data"
 TARGETS = {"tmax": "highest", "tmin": "lowest"}
 WINDOW, MIN_DAYS = 30, 10
 RANGE = (0.07, 0.93)
-PERIODS = {"choose": ("2025-07-01", "2025-12-31"), "test": ("2026-01-01", "2026-12-26")}
+PERIODS = {"choose": ("2025-07-01", "2025-12-31"), "test": ("2026-01-01", "2026-12-26"),
+           "cleaned": ("2026-01-01", "2026-12-26")}
 
 
 def table(target: str) -> tuple[pd.DataFrame, list[str]]:

@@ -29,6 +29,7 @@ STATIONS = json.loads((DATA / "stations.json").read_text())  # id -> name, lat, 
 IST = timedelta(hours=5, minutes=30)
 # Small airports close at night. A day's high counts if the airport reported in at least 6 of the 8 hours from
 # 10:00 to 17:59, and its low if it reported in at least 4 of the 6 hours from 03:00 to 08:59.
+JUMP = 6  # degrees
 ENOUGH = {"tmax": (range(10, 18), 6), "tmin": (range(3, 9), 4)}
 
 
@@ -62,6 +63,18 @@ def forecasts(station: str, start: date, end: date) -> list[dict]:
     return rows
 
 
+def without_typos(reports: list[tuple[datetime, float]]) -> list[tuple[datetime, float]]:
+    """Drop a reading that jumps away from both its neighbours and comes straight back, like 26, 2, 26.
+    A storm can cool the air this fast, but it doesn't warm up again by the next report."""
+    kept = []
+    for i, (when, t) in enumerate(reports):
+        near = [u for w, u in reports[max(i - 1, 0):i] + reports[i + 1:i + 2] if abs(w - when) <= timedelta(hours=3)]
+        if len(near) == 2 and (min(near) - t > JUMP or t - max(near) > JUMP):
+            continue
+        kept.append((when, t))
+    return kept
+
+
 def observed(station: str, start: date, end: date) -> list[dict]:
     """Highest and lowest temperature the airport reported on each day."""
     first, last = start - timedelta(days=1), end + timedelta(days=1)
@@ -69,11 +82,11 @@ def observed(station: str, start: date, end: date) -> list[dict]:
         "station": station, "data": "tmpc", "tz": "Etc/UTC", "format": "onlycomma", "missing": "M",
         "report_type": [3, 4], "year1": first.year, "month1": first.month, "day1": first.day,
         "year2": last.year, "month2": last.month, "day2": last.day})
+    reports = sorted((datetime.fromisoformat(row["valid"]) + IST, float(row["tmpc"]))
+                     for row in csv.DictReader(io.StringIO(text)) if row["tmpc"] != "M")
     days = defaultdict(list)
-    for row in csv.DictReader(io.StringIO(text)):
-        if row["tmpc"] != "M":
-            local = datetime.fromisoformat(row["valid"]) + IST
-            days[local.date()].append((local.hour, float(row["tmpc"])))
+    for local, temperature in without_typos(reports):
+        days[local.date()].append((local.hour, temperature))
     rows = []
     for day, reports in sorted(days.items()):
         hours, temperatures = {h for h, _ in reports}, [t for _, t in reports]

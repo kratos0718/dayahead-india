@@ -68,11 +68,11 @@ def verdict(test: dict) -> str:
     """One sentence about the 2026 test. It has to work for a bad result too."""
     error, (gain, low, high) = test["highest"]["error"], test["highest"]["gain_over_corrected"]
     single = min(v for k, v in error.items() if k in collect.MODELS)
-    text = (f"For the day's high, Repu missed by {error['repu']:.2f}° on average. "
+    text = (f"For the day’s high, Repu missed by {error['repu']:.2f}° on average. "
             f"The best single weather model missed by {single:.2f}°. ")
     if low > 0:
-        return text + f"Compared with the simple correction, it was {gain:.2f}° better (95% interval {low:.2f}° to {high:.2f}°)."
-    return text + "It was not clearly better than the simple correction."
+        return text + f"The simplest fix, the models’ average minus its recent error, was {gain:.2f}° worse than Repu (95% interval {low:.2f}° to {high:.2f}°)."
+    return text + "It was not clearly better than the simplest fix, the models’ average minus its recent error."
 
 
 if __name__ == "__main__":
