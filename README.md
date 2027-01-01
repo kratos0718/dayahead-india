@@ -64,7 +64,14 @@ That is fixed. On the repaired run ([`data/result_cleaned.json`](data/result_cle
 
 A test on past data can always hide a mistake. So GitHub is set to run `daily.py` every evening, which adds forecasts for the
 next three days to [`data/live.csv`](data/live.csv) before those days start. Whether a scheduled run has added rows is shown on its [run list](https://github.com/kratos0718/dayahead-india/actions/workflows/daily.yml).
-The first live rows, for 28 to 30 December, were committed by the author, not by the scheduled run. A forecast is never changed after it is made (there is
+The first live rows, for 28 to 30 December, were committed by the author, not by the scheduled run.
+
+The five scheduled runs from 28 December to 1 January started late, between 00:40 and 05:04 instead of 18:00, because GitHub delays
+scheduled jobs. At that hour the weather models' runs for the rest of the day don't exist yet, and Open-Meteo fills those
+hours with older ones. So these forecasts had less to work with than the ones in the test, and their score isn't a like-for-like check of it. They
+stay in the record, and `issued` shows the time of each. From 1 January the job only starts between 17:00 and 23:00 in India.
+
+A forecast is never changed after it is made (there is
 a test for that), and the commit shows when it was published. The page scores it once the airports have reported.
 
 ## Beat it
